@@ -1,0 +1,1 @@
+"""Defines lexical retrieval utilities."""

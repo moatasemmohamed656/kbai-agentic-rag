@@ -1,0 +1,1 @@
+"""Defines shared agent state."""

@@ -1,0 +1,1 @@
+"""Defines GUI smoke tests."""

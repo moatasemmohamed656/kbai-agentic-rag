@@ -1,0 +1,1 @@
+"""Defines application error types."""
