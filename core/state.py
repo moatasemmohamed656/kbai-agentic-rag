@@ -37,6 +37,8 @@ class AgentState:
     citations: list[str] = field(default_factory=list)
     verification: dict[str, Any] = field(default_factory=dict)
     final_status: str | None = None
+    resolved_question: str | None = None
+    pending_queries: list[str] = field(default_factory=list)
 
     def merge(self, updates: dict[str, Any]) -> None:
         """Apply updates only to declared state fields."""
