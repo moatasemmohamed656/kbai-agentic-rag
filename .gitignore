@@ -5,4 +5,5 @@ __pycache__/
 *.pyc
 .env
 .pytest_cache
+manual_check.py
 
