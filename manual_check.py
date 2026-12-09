@@ -1,15 +1,13 @@
-from agents.query_rewriter import QueryRewriterAgent, normalize_query
+from agents.planner import PlannerAgent
 from core.state import AgentState
-
-agent = QueryRewriterAgent(llm=None)  # fallback path only
 
 state = AgentState(
     session_id="s1",
-    question="What about its deadline?",
-    chat_history=[{"role": "user", "content": "What are the thesis requirements?"}],
+    question="What is the thesis deadline for masters students? What are the defense requirements?",
+    route="knowledge",
+    complexity="complex",
 )
-
-result = agent.execute(state)
-print("Output:", result.output)
-print("Summary:", result.decision_summary)
-print("Error:", result.error)
+result = PlannerAgent(llm=None).execute(state)
+print(result.output)
+print(result.decision_summary)
+print(result.error)
