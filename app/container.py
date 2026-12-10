@@ -7,6 +7,7 @@ from agents.generator import GeneratorAgent
 from agents.planner import PlannerAgent
 from agents.query_rewriter import QueryRewriterAgent
 from agents.retriever import RetrieverAgent
+from agents.reranker import RerankerAgent
 from agents.router import RouterAgent
 from agents.verifier import VerifierAgent
 from app.services import KnowledgeBaseService
@@ -54,6 +55,7 @@ def build_supervisor(
                 ),
                 "planner": PlannerAgent(configured_llm),
                 "query_rewriter": QueryRewriterAgent(configured_llm),
+                "reranker": RerankerAgent(top_k=configured_settings.top_k, llm=configured_llm),
                 "grader": GraderAgent(configured_llm),
                 "generator": GeneratorAgent(configured_llm),
                 "verifier": VerifierAgent(configured_llm),
