@@ -6,24 +6,35 @@ from agents.grader import GraderAgent
 from agents.generator import GeneratorAgent
 from agents.planner import PlannerAgent
 from agents.query_rewriter import QueryRewriterAgent
+from agents.retriever import RetrieverAgent
 from agents.router import RouterAgent
 from agents.verifier import VerifierAgent
+from app.services import KnowledgeBaseService
 from config.settings import Settings
 from core.base_agent import BaseAgent
 from orchestration.retry_policy import RetryPolicy
 from orchestration.supervisor import Supervisor
 
 
-def build_supervisor(settings: Settings | None = None, agents: dict[str, BaseAgent] | None = None) -> Supervisor:
+def build_supervisor(
+    settings: Settings | None = None,
+    agents: dict[str, BaseAgent] | None = None,
+    knowledge_base: KnowledgeBaseService | None = None,
+) -> Supervisor:
     """Build a Supervisor from settings and registered agents."""
     configured_settings = settings if settings is not None else Settings()
     if agents is None:
         llm = make_llm_client(configured_settings)
+        configured_knowledge_base = knowledge_base or KnowledgeBaseService(settings=configured_settings)
         configured_agents: dict[str, BaseAgent] = {
             "router": stubs.Router(),
             "planner": stubs.Planner(),
             "query_rewriter": stubs.QueryRewriter(),
-            "retriever": stubs.Retriever(),
+            "retriever": RetrieverAgent(
+                index=configured_knowledge_base,
+                top_k=configured_settings.top_k,
+                mode=configured_settings.retrieval_mode,
+            ),
             "reranker": stubs.Reranker(),
             "grader": stubs.Grader(),
             "generator": stubs.Generator(),
@@ -42,7 +53,7 @@ def build_supervisor(settings: Settings | None = None, agents: dict[str, BaseAge
                 "generator": GeneratorAgent(llm),
                 "verifier": VerifierAgent(llm),
             })
-        # Plug in RetrieverAgent once a search backend is configured; this branch has no RerankerAgent.
+        # Plug in RerankerAgent when its implementation is available on this branch.
     else:
         configured_agents = agents
     policy = RetryPolicy(

@@ -2,6 +2,7 @@
 
 import streamlit as st
 
+from core.errors import RagError
 from gui.components.cards import render_error
 from app.services import validate_upload
 
@@ -21,8 +22,12 @@ def render() -> None:
             if error is not None:
                 render_error(f"{uploaded_file.name}: {error}")
             else:
-                st.session_state.kb.add_document(uploaded_file.name, content)
-                st.success(f"Added {uploaded_file.name}.")
+                try:
+                    st.session_state.kb.add_document(uploaded_file.name, content)
+                except (RagError, OSError) as exc:
+                    render_error(f"{uploaded_file.name}: {exc}")
+                else:
+                    st.success(f"Added {uploaded_file.name}.")
 
     counts = st.session_state.kb.counts()
     metric_columns = st.columns(2)

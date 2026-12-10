@@ -34,8 +34,13 @@ def init_session_state() -> None:
     st.session_state.setdefault("last_events", None)
     st.session_state.setdefault("needs_rebuild", False)
     st.session_state.setdefault("eval_results", [])
-    st.session_state.setdefault("kb", KnowledgeBaseService())
-    st.session_state.setdefault("chat", ChatService(st.session_state.settings))
+    if "kb" not in st.session_state:
+        st.session_state.kb = KnowledgeBaseService(settings=st.session_state.settings)
+    if "chat" not in st.session_state:
+        st.session_state.chat = ChatService(
+            st.session_state.settings,
+            knowledge_base=st.session_state.kb,
+        )
     st.session_state.setdefault("evaluation", EvaluationService())
 
 

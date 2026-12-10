@@ -55,7 +55,10 @@ def render() -> None:
             ):
                 st.session_state.needs_rebuild = True
             st.session_state.settings = new_settings
-            st.session_state.chat = ChatService(new_settings)
+            st.session_state.chat = ChatService(
+                new_settings,
+                knowledge_base=st.session_state.kb,
+            )
             st.success("Settings saved.")
 
     if st.session_state.needs_rebuild:
