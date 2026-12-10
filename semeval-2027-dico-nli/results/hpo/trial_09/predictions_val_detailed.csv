@@ -1,0 +1,457 @@
+instance_id,pair_id,text1_lang,text2_lang,text1,text2,label,label_id,pred_label,confidence,prob_EQUIVALENCE,prob_FORWARD_ENTAILMENT,prob_BACKWARD_ENTAILMENT,prob_NEGATIVE_OTHER
+dico_phrasis_0000005__en-en__flipped,dico_phrasis_0000005,en,en,ballistic missiles,missiles,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.5336406,0.20428531,0.5336406,0.09201118,0.17006283
+dico_phrasis_0000005__en-en__original,dico_phrasis_0000005,en,en,missiles,ballistic missiles,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.29913405,0.27665377,0.29913405,0.20256488,0.22164723
+dico_phrasis_0000012__en-en__flipped,dico_phrasis_0000012,en,en,in any hospital bed,in hospital,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.53300023,0.19060469,0.53300023,0.09821074,0.17818435
+dico_phrasis_0000012__en-en__original,dico_phrasis_0000012,en,en,in hospital,in any hospital bed,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.33354414,0.292061,0.15724768,0.33354414,0.2171473
+dico_phrasis_0000013__en-en__flipped,dico_phrasis_0000013,en,en,as Sindh Assembly deputy speaker,Deputy Speaker of SA,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.43541273,0.17712937,0.2343148,0.43541273,0.15314306
+dico_phrasis_0000013__en-en__original,dico_phrasis_0000013,en,en,Deputy Speaker of SA,as Sindh Assembly deputy speaker,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.33631438,0.20558485,0.33631438,0.28766492,0.17043583
+dico_phrasis_0000015__en-en__flipped,dico_phrasis_0000015,en,en,in Gulf waters,into sea,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.33995464,0.30708596,0.33995464,0.13260913,0.22035028
+dico_phrasis_0000015__en-en__original,dico_phrasis_0000015,en,en,into sea,in Gulf waters,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.36773023,0.32357144,0.14742021,0.36773023,0.1612782
+dico_phrasis_0000017__en-en__flipped,dico_phrasis_0000017,en,en,at New Orleans Parade Shooting,in New Orleans shooting,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.2968755,0.28999838,0.2968755,0.23576702,0.17735904
+dico_phrasis_0000017__en-en__original,dico_phrasis_0000017,en,en,in New Orleans shooting,at New Orleans Parade Shooting,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.4160251,0.3067577,0.4160251,0.14732775,0.12988938
+dico_phrasis_0000038__en-en__flipped,dico_phrasis_0000038,en,en,A mother,A woman,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.5364816,0.1356438,0.5364816,0.17417008,0.15370457
+dico_phrasis_0000038__en-en__original,dico_phrasis_0000038,en,en,A woman,A mother,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.44724196,0.12322812,0.44724196,0.27526882,0.1542611
+dico_phrasis_0000044__en-en__flipped,dico_phrasis_0000044,en,en,UN Chemical Arms Experts,Chemical Arms Team,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.2916112,0.19143014,0.2916112,0.2504045,0.2665542
+dico_phrasis_0000044__en-en__original,dico_phrasis_0000044,en,en,Chemical Arms Team,UN Chemical Arms Experts,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.33970138,0.14789817,0.27617526,0.33970138,0.23622522
+dico_phrasis_0000049__en-en__flipped,dico_phrasis_0000049,en,en,humanitarian asylum,asylum,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.5425475,0.21878129,0.5425475,0.11328077,0.12539038
+dico_phrasis_0000049__en-en__original,dico_phrasis_0000049,en,en,asylum,humanitarian asylum,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.40385485,0.15328601,0.2803232,0.40385485,0.16253597
+dico_phrasis_0000057__en-en__flipped,dico_phrasis_0000057,en,en,historic Crusader castle,Crusader castle,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.40705842,0.40705842,0.12975475,0.36631292,0.09687387
+dico_phrasis_0000057__en-en__original,dico_phrasis_0000057,en,en,Crusader castle,historic Crusader castle,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5030731,0.29806095,0.112800226,0.5030731,0.08606566
+dico_phrasis_0000060__en-en__flipped,dico_phrasis_0000060,en,en,five men,Five people,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.49806523,0.12891698,0.49806523,0.2065123,0.16650543
+dico_phrasis_0000060__en-en__original,dico_phrasis_0000060,en,en,Five people,five men,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.5846361,0.10119844,0.5846361,0.19017461,0.12399092
+dico_phrasis_0000077__en-en__flipped,dico_phrasis_0000077,en,en,in Myrtle Beach shootings,in Miami shooting,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.3316498,0.17055206,0.3316498,0.32396716,0.17383099
+dico_phrasis_0000077__en-en__original,dico_phrasis_0000077,en,en,in Miami shooting,in Myrtle Beach shootings,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.44337705,0.14564022,0.26217964,0.44337705,0.14880306
+dico_phrasis_0000083__en-en__flipped,dico_phrasis_0000083,en,en,Canadian government,Canada,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.578387,0.16733687,0.578387,0.11796636,0.13630986
+dico_phrasis_0000083__en-en__original,dico_phrasis_0000083,en,en,Canada,Canadian government,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.3880776,0.17086825,0.3880776,0.3236183,0.11743592
+dico_phrasis_0000091__en-en__flipped,dico_phrasis_0000091,en,en,with riot police,with police,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.5090891,0.30877817,0.5090891,0.068095036,0.11403772
+dico_phrasis_0000091__en-en__original,dico_phrasis_0000091,en,en,with police,with riot police,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.34554508,0.34554508,0.30316094,0.18549961,0.16579434
+dico_phrasis_0000102__en-en__flipped,dico_phrasis_0000102,en,en,A little boy,A boy,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.72606444,0.052595936,0.72606444,0.1426916,0.07864802
+dico_phrasis_0000102__en-en__original,dico_phrasis_0000102,en,en,A boy,A little boy,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.64565605,0.039078772,0.23845321,0.64565605,0.076811984
+dico_phrasis_0000124__en-en__flipped,dico_phrasis_0000124,en,en,A young woman,A person,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.6466145,0.101117335,0.6466145,0.11105566,0.14121251
+dico_phrasis_0000124__en-en__original,dico_phrasis_0000124,en,en,A person,A young woman,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.60583436,0.0720745,0.19707014,0.60583436,0.125021
+dico_phrasis_0000126__en-en__flipped,dico_phrasis_0000126,en,en,on a hill,on a mountain,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.36968186,0.12800841,0.36968186,0.22998944,0.27232024
+dico_phrasis_0000126__en-en__original,dico_phrasis_0000126,en,en,on a mountain,on a hill,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.41644123,0.132325,0.41644123,0.19442113,0.2568127
+dico_phrasis_0000129__en-en__flipped,dico_phrasis_0000129,en,en,A black dog,Dog,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.6861675,0.090005584,0.6861675,0.11049275,0.11333415
+dico_phrasis_0000129__en-en__original,dico_phrasis_0000129,en,en,Dog,A black dog,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.48890582,0.15279298,0.20580631,0.48890582,0.15249485
+dico_phrasis_0000132__en-en__flipped,dico_phrasis_0000132,en,en,A kid,The person,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.3759996,0.34436336,0.3759996,0.12350812,0.15612888
+dico_phrasis_0000132__en-en__original,dico_phrasis_0000132,en,en,The person,A kid,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.38416305,0.38416305,0.34978443,0.102591455,0.16346107
+dico_phrasis_0000136__en-en__flipped,dico_phrasis_0000136,en,en,by a tree,a tree,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.4922431,0.17862718,0.4922431,0.22057512,0.108554676
+dico_phrasis_0000136__en-en__original,dico_phrasis_0000136,en,en,a tree,by a tree,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5021496,0.2070905,0.18509166,0.5021496,0.10566823
+dico_phrasis_0000146__en-en__flipped,dico_phrasis_0000146,en,en,Two black dogs,A black dog,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.45732963,0.08426766,0.45732963,0.3527074,0.10569533
+dico_phrasis_0000146__en-en__original,dico_phrasis_0000146,en,en,A black dog,Two black dogs,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.44049227,0.08914254,0.35811767,0.44049227,0.11224741
+dico_phrasis_0000148__en-en__flipped,dico_phrasis_0000148,en,en,Several large dogs,Three dogs,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.537795,0.11999829,0.537795,0.16692683,0.17527983
+dico_phrasis_0000148__en-en__original,dico_phrasis_0000148,en,en,Three dogs,Several large dogs,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5527788,0.07658455,0.23543674,0.5527788,0.13519995
+dico_phrasis_0000150__en-en__flipped,dico_phrasis_0000150,en,en,A large white dog,A white dog,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.4934865,0.07479692,0.4934865,0.27306193,0.15865466
+dico_phrasis_0000150__en-en__original,dico_phrasis_0000150,en,en,A white dog,A large white dog,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5042008,0.073493235,0.28338397,0.5042008,0.13892193
+dico_phrasis_0000170__en-en__flipped,dico_phrasis_0000170,en,en,Five greyhounds,Three greyhounds,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.51105267,0.10902212,0.27569222,0.51105267,0.10423302
+dico_phrasis_0000170__en-en__original,dico_phrasis_0000170,en,en,Three greyhounds,Five greyhounds,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5538261,0.09968418,0.25554878,0.5538261,0.09094092
+dico_phrasis_0000171__en-en__flipped,dico_phrasis_0000171,en,en,on a sand track,on a track,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.51123905,0.19328795,0.51123905,0.11318513,0.1822879
+dico_phrasis_0000171__en-en__original,dico_phrasis_0000171,en,en,on a track,on a sand track,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.38016412,0.14571004,0.20190364,0.38016412,0.2722222
+dico_phrasis_0000176__en-en__flipped,dico_phrasis_0000176,en,en,Two girls,Two people,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.55789185,0.056108657,0.55789185,0.28943047,0.096569106
+dico_phrasis_0000176__en-en__original,dico_phrasis_0000176,en,en,Two people,Two girls,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.5501104,0.054468308,0.5501104,0.2944529,0.10096829
+dico_phrasis_0000186__en-en__flipped,dico_phrasis_0000186,en,en,a single black Frisbee,one Frisbee,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.34496057,0.29477242,0.34496057,0.2358177,0.124449365
+dico_phrasis_0000186__en-en__original,dico_phrasis_0000186,en,en,one Frisbee,a single black Frisbee,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.36180183,0.27197123,0.36180183,0.22203064,0.14419618
+dico_phrasis_0000189__en-en__flipped,dico_phrasis_0000189,en,en,along a colorful beach,along a beach,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.30131733,0.19631043,0.28927925,0.30131733,0.21309294
+dico_phrasis_0000189__en-en__original,dico_phrasis_0000189,en,en,along a beach,along a colorful beach,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.42976642,0.18775104,0.19908077,0.42976642,0.1834018
+dico_phrasis_0000194__en-en__flipped,dico_phrasis_0000194,en,en,Two black dogs,Two dogs,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.8021254,0.04525282,0.8021254,0.09267158,0.059950244
+dico_phrasis_0000194__en-en__original,dico_phrasis_0000194,en,en,Two dogs,Two black dogs,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5649571,0.056819227,0.2874269,0.5649571,0.090796866
+dico_phrasis_0000201__en-en__flipped,dico_phrasis_0000201,en,en,Two dogs,A dog,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.6498721,0.080708034,0.6498721,0.148735,0.12068476
+dico_phrasis_0000201__en-en__original,dico_phrasis_0000201,en,en,A dog,Two dogs,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.47786346,0.0738575,0.47786346,0.31216872,0.1361103
+dico_phrasis_0000209__en-en__flipped,dico_phrasis_0000209,en,en,a green and white playpen,green playpen,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.59743005,0.14079778,0.59743005,0.14640653,0.11536557
+dico_phrasis_0000209__en-en__original,dico_phrasis_0000209,en,en,green playpen,a green and white playpen,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.39329803,0.216776,0.24914244,0.39329803,0.1407836
+dico_phrasis_0000216__en-en__flipped,dico_phrasis_0000216,en,en,A young boy,A boy,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.74263513,0.047475073,0.74263513,0.12459253,0.085297264
+dico_phrasis_0000216__en-en__original,dico_phrasis_0000216,en,en,A boy,A young boy,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.66584545,0.03875685,0.20386618,0.66584545,0.09153145
+dico_phrasis_0000217__en-en__flipped,dico_phrasis_0000217,en,en,Women,A woman,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.48610038,0.14999978,0.48610038,0.22298807,0.14091177
+dico_phrasis_0000217__en-en__original,dico_phrasis_0000217,en,en,A woman,Women,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.5715492,0.12336499,0.5715492,0.17879522,0.12629052
+dico_phrasis_0000218__en-en__flipped,dico_phrasis_0000218,en,en,through the grass,on the grass,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.43582356,0.24711522,0.43582356,0.15388751,0.16317375
+dico_phrasis_0000218__en-en__original,dico_phrasis_0000218,en,en,on the grass,through the grass,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.31018114,0.2572748,0.22081222,0.31018114,0.21173184
+dico_phrasis_0000222__en-en__flipped,dico_phrasis_0000222,en,en,A brown dog,a dog,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.675193,0.09209412,0.675193,0.12441121,0.108301654
+dico_phrasis_0000222__en-en__original,dico_phrasis_0000222,en,en,a dog,A brown dog,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.60719043,0.074238285,0.17505339,0.60719043,0.14351788
+dico_phrasis_0000244__en-en__flipped,dico_phrasis_0000244,en,en,in Obama,Obama,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.4991191,0.18183127,0.4991191,0.17936221,0.13968742
+dico_phrasis_0000244__en-en__original,dico_phrasis_0000244,en,en,Obama,in Obama,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.44617292,0.18947579,0.44617292,0.24519989,0.1191513
+dico_phrasis_0000247__en-en__flipped,dico_phrasis_0000247,en,en,at protesters,protests,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.33659017,0.33104837,0.33659017,0.18844156,0.14391987
+dico_phrasis_0000247__en-en__original,dico_phrasis_0000247,en,en,protests,at protesters,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.4681188,0.4681188,0.18950686,0.18403544,0.1583389
+dico_phrasis_0000258__en-en__flipped,dico_phrasis_0000258,en,en,UN chief presses,UN presses,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.4705222,0.30142784,0.4705222,0.05279113,0.1752588
+dico_phrasis_0000258__en-en__original,dico_phrasis_0000258,en,en,UN presses,UN chief presses,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.38578337,0.25748956,0.14728734,0.38578337,0.20943975
+dico_phrasis_0000260__en-en__flipped,dico_phrasis_0000260,en,en,Taliban prison break,Pakistan jailbreak,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.48151457,0.19172041,0.22524099,0.48151457,0.10152407
+dico_phrasis_0000260__en-en__original,dico_phrasis_0000260,en,en,Pakistan jailbreak,Taliban prison break,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.3125717,0.29021302,0.28018746,0.3125717,0.11702786
+dico_phrasis_0000296__en-en__flipped,dico_phrasis_0000296,en,en,"Virginia 's ex-Gov . Bob McDonnell , wife",Ex-Virginia governor Bob McDonnell,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.33020738,0.33020738,0.30929366,0.21889411,0.14160496
+dico_phrasis_0000296__en-en__original,dico_phrasis_0000296,en,en,Ex-Virginia governor Bob McDonnell,"Virginia 's ex-Gov . Bob McDonnell , wife",BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.37191522,0.37191522,0.23479317,0.25350034,0.13979127
+dico_phrasis_0000302__en-en__flipped,dico_phrasis_0000302,en,en,in Virginia cemetery,in Virginia,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.61128646,0.11896709,0.61128646,0.13065979,0.13908662
+dico_phrasis_0000302__en-en__original,dico_phrasis_0000302,en,en,in Virginia,in Virginia cemetery,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.40987986,0.17941332,0.40987986,0.2101655,0.20054132
+dico_phrasis_0000320__en-en__flipped,dico_phrasis_0000320,en,en,11 foreign climbers,10 foreign tourists,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.3914257,0.11040669,0.34814122,0.3914257,0.15002641
+dico_phrasis_0000320__en-en__original,dico_phrasis_0000320,en,en,10 foreign tourists,11 foreign climbers,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.46775135,0.1263863,0.28094846,0.46775135,0.124913864
+dico_phrasis_0000324__en-en__flipped,dico_phrasis_0000324,en,en,SW Pakistan,Pakistan,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.5365505,0.17220508,0.5365505,0.10160555,0.18963888
+dico_phrasis_0000324__en-en__original,dico_phrasis_0000324,en,en,Pakistan,SW Pakistan,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.35476023,0.21256231,0.35476023,0.25403136,0.17864615
+dico_phrasis_0000341__en-en__flipped,dico_phrasis_0000341,en,en,Syria talks,talks,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.38702303,0.3091649,0.38702303,0.13506415,0.16874793
+dico_phrasis_0000341__en-en__original,dico_phrasis_0000341,en,en,talks,Syria talks,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.32729605,0.2860308,0.15430205,0.32729605,0.23237114
+dico_phrasis_0000343__en-en__flipped,dico_phrasis_0000343,en,en,short-range missiles,Missiles,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.6203514,0.14170161,0.6203514,0.09513397,0.142813
+dico_phrasis_0000343__en-en__original,dico_phrasis_0000343,en,en,Missiles,short-range missiles,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.44260705,0.17147546,0.18777801,0.44260705,0.19813952
+dico_phrasis_0000353__en-en__flipped,dico_phrasis_0000353,en,en,in Texas wind farm project,in Texas wind farm,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.38373303,0.15086016,0.38373303,0.3168856,0.1485213
+dico_phrasis_0000353__en-en__original,dico_phrasis_0000353,en,en,in Texas wind farm,in Texas wind farm project,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.37015727,0.15581878,0.37015727,0.31971937,0.1543045
+dico_phrasis_0000357__en-en__flipped,dico_phrasis_0000357,en,en,NSA whistleblower Edward Snowden,Whistleblower Edward Snowden,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.4697533,0.19524945,0.2827025,0.4697533,0.052294705
+dico_phrasis_0000357__en-en__original,dico_phrasis_0000357,en,en,Whistleblower Edward Snowden,NSA whistleblower Edward Snowden,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5059334,0.1910953,0.24417603,0.5059334,0.058795262
+dico_phrasis_0000358__en-en__flipped,dico_phrasis_0000358,en,en,on flight,flies,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.53168863,0.19258837,0.53168863,0.111013494,0.16470945
+dico_phrasis_0000358__en-en__original,dico_phrasis_0000358,en,en,flies,on flight,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.40421236,0.28273737,0.40421236,0.12136657,0.1916837
+dico_phrasis_0000359__en-en__flipped,dico_phrasis_0000359,en,en,in Afghan attack,in Afghanistan,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.44377097,0.16389316,0.44377097,0.19386919,0.19846666
+dico_phrasis_0000359__en-en__original,dico_phrasis_0000359,en,en,in Afghanistan,in Afghan attack,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.4737392,0.12406595,0.24195492,0.4737392,0.16024
+dico_phrasis_0000362__en-en__flipped,dico_phrasis_0000362,en,en,in face of Egypt govt threat,in Egypt,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.29801592,0.29801592,0.28673908,0.22682928,0.18841572
+dico_phrasis_0000362__en-en__original,dico_phrasis_0000362,en,en,in Egypt,in face of Egypt govt threat,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.37377635,0.21717182,0.23991823,0.37377635,0.16913359
+dico_phrasis_0000364__en-en__flipped,dico_phrasis_0000364,en,en,US drone strikes,US drones,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.69409,0.103167266,0.69409,0.1007774,0.10196534
+dico_phrasis_0000364__en-en__original,dico_phrasis_0000364,en,en,US drones,US drone strikes,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.4588576,0.082913876,0.27668524,0.4588576,0.18154323
+dico_phrasis_0000368__en-en__flipped,dico_phrasis_0000368,en,en,NATO troops,NATO 3 troops,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.47165778,0.10648162,0.23240696,0.47165778,0.18945365
+dico_phrasis_0000368__en-en__original,dico_phrasis_0000368,en,en,NATO 3 troops,NATO troops,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.36111137,0.13206933,0.3146595,0.36111137,0.19215974
+dico_phrasis_0000378__en-en__flipped,dico_phrasis_0000378,en,en,Miss America crown,Miss America,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.6823889,0.118581414,0.6823889,0.09640601,0.10262366
+dico_phrasis_0000378__en-en__original,dico_phrasis_0000378,en,en,Miss America,Miss America crown,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.4786522,0.12782496,0.26164022,0.4786522,0.13188255
+dico_phrasis_0000398__en-en__flipped,dico_phrasis_0000398,en,en,on ` Concrete ' Chemical Weapons Plans,chemical weapons,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.46547246,0.28789166,0.46547246,0.14675374,0.099882096
+dico_phrasis_0000398__en-en__original,dico_phrasis_0000398,en,en,chemical weapons,on ` Concrete ' Chemical Weapons Plans,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.37875873,0.25528184,0.24839604,0.37875873,0.117563374
+dico_phrasis_0000400__en-en__flipped,dico_phrasis_0000400,en,en,north Mali al-Qaida-linked rebels,al-Qaeda 's Mali allies,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.42131576,0.42131576,0.31065878,0.14250802,0.12551749
+dico_phrasis_0000400__en-en__original,dico_phrasis_0000400,en,en,al-Qaeda 's Mali allies,north Mali al-Qaida-linked rebels,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.37986237,0.37986237,0.18612717,0.28954902,0.14446136
+dico_phrasis_0000411__en-en__flipped,dico_phrasis_0000411,en,en,"mourn , celebrate",mourns,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.37032345,0.37032345,0.2097712,0.28393686,0.13596857
+dico_phrasis_0000411__en-en__original,dico_phrasis_0000411,en,en,mourns,"mourn , celebrate",BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.41310507,0.41310507,0.17187181,0.28503394,0.12998927
+dico_phrasis_0000414__en-en__flipped,dico_phrasis_0000414,en,en,Freed Pussy Riot pair,2 Pussy Riot Members,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.33676627,0.33676627,0.23032844,0.2669249,0.16598038
+dico_phrasis_0000414__en-en__original,dico_phrasis_0000414,en,en,2 Pussy Riot Members,Freed Pussy Riot pair,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.35565257,0.35565257,0.23947442,0.23188,0.17299302
+dico_phrasis_0000415__en-en__flipped,dico_phrasis_0000415,en,en,Singapore stocks,Stocks,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.41821074,0.17331767,0.26337612,0.41821074,0.14509544
+dico_phrasis_0000415__en-en__original,dico_phrasis_0000415,en,en,Stocks,Singapore stocks,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.49143893,0.17083481,0.18725923,0.49143893,0.15046701
+dico_phrasis_0000424__en-en__flipped,dico_phrasis_0000424,en,en,in Boston marathon bombing,in US marathon bomb,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.4048152,0.15245481,0.2623913,0.4048152,0.18033874
+dico_phrasis_0000424__en-en__original,dico_phrasis_0000424,en,en,in US marathon bomb,in Boston marathon bombing,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.3569831,0.15871999,0.3065389,0.3569831,0.17775795
+dico_phrasis_0000426__en-en__flipped,dico_phrasis_0000426,en,en,A black and white cat,A cat,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.6457516,0.0994168,0.6457516,0.1498264,0.10500506
+dico_phrasis_0000426__en-en__original,dico_phrasis_0000426,en,en,A cat,A black and white cat,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.6870217,0.08465768,0.14232983,0.6870217,0.085990846
+dico_phrasis_0000434__en-en__flipped,dico_phrasis_0000434,en,en,Several cardinals,Five birds,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.310572,0.20308226,0.310572,0.2808697,0.20547612
+dico_phrasis_0000434__en-en__original,dico_phrasis_0000434,en,en,Five birds,Several cardinals,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5002035,0.157396,0.1956913,0.5002035,0.14670922
+dico_phrasis_0000437__en-en__flipped,dico_phrasis_0000437,en,en,outside a bookstore,by a shop,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.34919164,0.24858308,0.34919164,0.217494,0.18473126
+dico_phrasis_0000437__en-en__original,dico_phrasis_0000437,en,en,by a shop,outside a bookstore,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.31438905,0.31194246,0.20223665,0.31438905,0.17143187
+dico_phrasis_0000448__en-en__flipped,dico_phrasis_0000448,en,en,on a blue sofa,on a sofa,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.5652964,0.11001662,0.5652964,0.0880562,0.23663068
+dico_phrasis_0000448__en-en__original,dico_phrasis_0000448,en,en,on a sofa,on a blue sofa,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.35831213,0.11781314,0.20596239,0.35831213,0.3179123
+dico_phrasis_0000461__en-en__flipped,dico_phrasis_0000461,en,en,on an icy branch,on a branch,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.51518226,0.1928859,0.51518226,0.0927286,0.19920321
+dico_phrasis_0000461__en-en__original,dico_phrasis_0000461,en,en,on a branch,on an icy branch,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.45677292,0.17817748,0.14205548,0.45677292,0.2229941
+dico_phrasis_0000468__en-en__flipped,dico_phrasis_0000468,en,en,Large white bird,A white bird,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.5488277,0.07544543,0.5488277,0.28752223,0.08820464
+dico_phrasis_0000468__en-en__original,dico_phrasis_0000468,en,en,A white bird,Large white bird,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5185523,0.06775408,0.3522433,0.5185523,0.06145028
+dico_phrasis_0000473__en-en__flipped,dico_phrasis_0000473,en,en,in grassy field,in a field,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.48807254,0.14259313,0.48807254,0.14626001,0.22307435
+dico_phrasis_0000473__en-en__original,dico_phrasis_0000473,en,en,in a field,in grassy field,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.37471604,0.17717627,0.22413589,0.37471604,0.22397178
+dico_phrasis_0000505__en-en__flipped,dico_phrasis_0000505,en,en,in a red canoe,a red canoe,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.60739917,0.120072104,0.60739917,0.15477906,0.1177497
+dico_phrasis_0000505__en-en__original,dico_phrasis_0000505,en,en,a red canoe,in a red canoe,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.45942575,0.17167486,0.2336228,0.45942575,0.13527654
+dico_phrasis_0000519__en-en__flipped,dico_phrasis_0000519,en,en,on the shelves and on the counter,on shelves,FORWARD_ENTAILMENT,1,NEGATIVE_OTHER,0.29853556,0.2843088,0.2061846,0.21097109,0.29853556
+dico_phrasis_0000519__en-en__original,dico_phrasis_0000519,en,en,on shelves,on the shelves and on the counter,BACKWARD_ENTAILMENT,2,NEGATIVE_OTHER,0.3248889,0.2633601,0.2273565,0.18439442,0.3248889
+dico_phrasis_0000530__en-en__flipped,dico_phrasis_0000530,en,en,Four women and two men,A woman,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.61007565,0.068448596,0.61007565,0.21379101,0.10768475
+dico_phrasis_0000530__en-en__original,dico_phrasis_0000530,en,en,A woman,Four women and two men,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.6558153,0.048633702,0.22139351,0.6558153,0.074157536
+dico_phrasis_0000531__en-en__flipped,dico_phrasis_0000531,en,en,on a white horse,a white horse,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.6996151,0.07788379,0.6996151,0.106039494,0.1164616
+dico_phrasis_0000531__en-en__original,dico_phrasis_0000531,en,en,a white horse,on a white horse,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.4571298,0.15492421,0.21911919,0.4571298,0.16882685
+dico_phrasis_0000546__en-en__flipped,dico_phrasis_0000546,en,en,Any blackbird,The black bird,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.54504675,0.17660551,0.54504675,0.19605802,0.08228975
+dico_phrasis_0000546__en-en__original,dico_phrasis_0000546,en,en,The black bird,Any blackbird,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.38405737,0.18319617,0.34968823,0.38405737,0.08305823
+dico_phrasis_0000551__en-en__flipped,dico_phrasis_0000551,en,en,Large green boat,on boat,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.7058856,0.10031159,0.7058856,0.11613644,0.077666335
+dico_phrasis_0000551__en-en__original,dico_phrasis_0000551,en,en,on boat,Large green boat,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.44910455,0.109414816,0.2933817,0.44910455,0.14809896
+dico_phrasis_0000558__en-en__flipped,dico_phrasis_0000558,en,en,A wooden table,A table,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.63794696,0.10829052,0.63794696,0.12960678,0.1241557
+dico_phrasis_0000558__en-en__original,dico_phrasis_0000558,en,en,A table,A wooden table,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.6548662,0.058578547,0.17208786,0.6548662,0.11446743
+dico_phrasis_0000570__en-en__flipped,dico_phrasis_0000570,en,en,on tracks,the tracks,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.48631236,0.48631236,0.28090683,0.0931776,0.13960321
+dico_phrasis_0000570__en-en__original,dico_phrasis_0000570,en,en,the tracks,on tracks,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.5784932,0.5784932,0.2184484,0.10331375,0.09974473
+dico_phrasis_0000586__en-en__flipped,dico_phrasis_0000586,en,en,All bicyclists,Three bicyclists,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.33322933,0.23652586,0.24332011,0.33322933,0.18692471
+dico_phrasis_0000586__en-en__original,dico_phrasis_0000586,en,en,Three bicyclists,All bicyclists,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.38812986,0.19823733,0.23541266,0.38812986,0.17822017
+dico_phrasis_0000587__en-en__flipped,dico_phrasis_0000587,en,en,on a brown horse,a brown horse,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.44325635,0.09040545,0.44325635,0.29875296,0.16758522
+dico_phrasis_0000587__en-en__original,dico_phrasis_0000587,en,en,a brown horse,on a brown horse,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.44053409,0.15830924,0.24651465,0.44053409,0.15464202
+dico_phrasis_0000594__en-en__flipped,dico_phrasis_0000594,en,en,A bulldog,A pug dog,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.33614692,0.15909499,0.33614692,0.3322307,0.1725274
+dico_phrasis_0000594__en-en__original,dico_phrasis_0000594,en,en,A pug dog,A bulldog,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.35894123,0.16724952,0.35894123,0.30225882,0.17155045
+dico_phrasis_0000603__en-en__flipped,dico_phrasis_0000603,en,en,in bathroom sink,in a sink,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.2897552,0.14699772,0.2897552,0.2827236,0.28052345
+dico_phrasis_0000603__en-en__original,dico_phrasis_0000603,en,en,in a sink,in bathroom sink,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.30723426,0.16946387,0.30723426,0.2641422,0.2591597
+dico_phrasis_0000613__en-en__flipped,dico_phrasis_0000613,en,en,An old Red London double decker bus,Red double decker bus,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.44816002,0.118287615,0.44816002,0.33961296,0.093939446
+dico_phrasis_0000613__en-en__original,dico_phrasis_0000613,en,en,Red double decker bus,An old Red London double decker bus,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.42519808,0.103388384,0.42519808,0.38866252,0.08275102
+dico_phrasis_0000625__en-en__flipped,dico_phrasis_0000625,en,en,in black and white lira,in black,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.42015734,0.3069437,0.42015734,0.121321216,0.15157765
+dico_phrasis_0000625__en-en__original,dico_phrasis_0000625,en,en,in black,in black and white lira,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.28565112,0.2132128,0.27097777,0.28565112,0.2301584
+dico_phrasis_0000633__en-en__flipped,dico_phrasis_0000633,en,en,Two eagles,Two animals,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.6854308,0.07571093,0.6854308,0.1453677,0.093490526
+dico_phrasis_0000633__en-en__original,dico_phrasis_0000633,en,en,Two animals,Two eagles,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.553206,0.057628185,0.2915191,0.553206,0.09764666
+dico_phrasis_0000668__en-en__flipped,dico_phrasis_0000668,en,en,in November,during November,EQUIVALENCE,0,NEGATIVE_OTHER,0.31535816,0.15958181,0.27993807,0.24512196,0.31535816
+dico_phrasis_0000668__en-en__original,dico_phrasis_0000668,en,en,during November,in November,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.45953628,0.10313896,0.45953628,0.16823052,0.26909423
+dico_phrasis_0000673__en-en__flipped,dico_phrasis_0000673,en,en,Red Cross members,Red Cross workers,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.6533638,0.12437742,0.14268649,0.6533638,0.07957225
+dico_phrasis_0000673__en-en__original,dico_phrasis_0000673,en,en,Red Cross workers,Red Cross members,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.6554411,0.12151111,0.1456785,0.6554411,0.07736927
+dico_phrasis_0000684__en-en__flipped,dico_phrasis_0000684,en,en,to Adolf Hitler,to Hitler,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.37333608,0.27528077,0.37333608,0.16246259,0.18892057
+dico_phrasis_0000684__en-en__original,dico_phrasis_0000684,en,en,to Hitler,to Adolf Hitler,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.5123599,0.17517495,0.10866243,0.5123599,0.20380269
+dico_phrasis_0000687__en-en__flipped,dico_phrasis_0000687,en,en,for mass rally,for mass march,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.28694344,0.24942254,0.27927178,0.28694344,0.1843622
+dico_phrasis_0000687__en-en__original,dico_phrasis_0000687,en,en,for mass march,for mass rally,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.3194953,0.25311208,0.3194953,0.23046117,0.19693147
+dico_phrasis_0000692__en-en__flipped,dico_phrasis_0000692,en,en,Israeli army,Israel Forces,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.5809258,0.14389952,0.5809258,0.12296364,0.15221098
+dico_phrasis_0000692__en-en__original,dico_phrasis_0000692,en,en,Israel Forces,Israeli army,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.46739805,0.12840496,0.29021403,0.46739805,0.1139829
+dico_phrasis_0000697__en-en__flipped,dico_phrasis_0000697,en,en,Paul Walker Fast and Furious star,' Fast &amp ; Furious ' star Paul Walker,EQUIVALENCE,0,EQUIVALENCE,0.3183314,0.3183314,0.2814757,0.2853504,0.11484251
+dico_phrasis_0000697__en-en__original,dico_phrasis_0000697,en,en,' Fast &amp ; Furious ' star Paul Walker,Paul Walker Fast and Furious star,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.3757941,0.3109364,0.3757941,0.180837,0.13243245
+dico_phrasis_0000717__en-en__flipped,dico_phrasis_0000717,en,en,Malaysia Airlines plane,an aircraft operated by Malaysia Airlines,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.407557,0.22463518,0.2631386,0.407557,0.104669295
+dico_phrasis_0000717__en-en__original,dico_phrasis_0000717,en,en,an aircraft operated by Malaysia Airlines,Malaysia Airlines plane,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.30512285,0.25668842,0.27164704,0.30512285,0.1665417
+dico_phrasis_0000722__en-en__flipped,dico_phrasis_0000722,en,en,is walking,moving on foot,EQUIVALENCE,0,EQUIVALENCE,0.7197585,0.7197585,0.07439469,0.09589855,0.10994822
+dico_phrasis_0000722__en-en__original,dico_phrasis_0000722,en,en,moving on foot,is walking,EQUIVALENCE,0,EQUIVALENCE,0.61325127,0.61325127,0.18951315,0.070436545,0.12679897
+dico_phrasis_0000740__en-en__flipped,dico_phrasis_0000740,en,en,are standing,stand,EQUIVALENCE,0,EQUIVALENCE,0.565252,0.565252,0.26389542,0.067509726,0.103342935
+dico_phrasis_0000740__en-en__original,dico_phrasis_0000740,en,en,stand,are standing,EQUIVALENCE,0,EQUIVALENCE,0.6534838,0.6534838,0.14285211,0.09488164,0.108782336
+dico_phrasis_0000750__en-en__flipped,dico_phrasis_0000750,en,en,Black dog,a canine with black fur,EQUIVALENCE,0,EQUIVALENCE,0.41943166,0.41943166,0.13327521,0.3266537,0.12063951
+dico_phrasis_0000750__en-en__original,dico_phrasis_0000750,en,en,a canine with black fur,Black dog,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.4571054,0.2554444,0.4571054,0.13671285,0.15073736
+dico_phrasis_0000759__en-en__flipped,dico_phrasis_0000759,en,en,in a plaid shirt,wearing a plaid-patterned shirt,EQUIVALENCE,0,EQUIVALENCE,0.46788076,0.46788076,0.19618788,0.17775016,0.15818113
+dico_phrasis_0000759__en-en__original,dico_phrasis_0000759,en,en,wearing a plaid-patterned shirt,in a plaid shirt,EQUIVALENCE,0,EQUIVALENCE,0.4451798,0.4451798,0.21675153,0.17365524,0.16441347
+dico_phrasis_0000763__en-en__flipped,dico_phrasis_0000763,en,en,A tan dog,A brown dog,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.510988,0.050005216,0.27164882,0.510988,0.16735798
+dico_phrasis_0000763__en-en__original,dico_phrasis_0000763,en,en,A brown dog,A tan dog,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.539999,0.042627722,0.26266098,0.539999,0.1547123
+dico_phrasis_0000767__en-en__flipped,dico_phrasis_0000767,en,en,is bounding,leaping in long bounds,EQUIVALENCE,0,EQUIVALENCE,0.62622696,0.62622696,0.09308033,0.13986665,0.14082603
+dico_phrasis_0000767__en-en__original,dico_phrasis_0000767,en,en,leaping in long bounds,is bounding,EQUIVALENCE,0,EQUIVALENCE,0.502735,0.502735,0.26804557,0.06098868,0.16823077
+dico_phrasis_0000771__en-en__flipped,dico_phrasis_0000771,en,en,in the car,inside an automobile,EQUIVALENCE,0,EQUIVALENCE,0.3384686,0.3384686,0.17697242,0.22095934,0.26359963
+dico_phrasis_0000771__en-en__original,dico_phrasis_0000771,en,en,inside an automobile,in the car,EQUIVALENCE,0,EQUIVALENCE,0.2982946,0.2982946,0.27858472,0.17846808,0.24465264
+dico_phrasis_0000780__en-en__flipped,dico_phrasis_0000780,en,en,are playing,play,EQUIVALENCE,0,EQUIVALENCE,0.5752344,0.5752344,0.24983314,0.07574965,0.09918285
+dico_phrasis_0000780__en-en__original,dico_phrasis_0000780,en,en,play,are playing,EQUIVALENCE,0,EQUIVALENCE,0.55598205,0.55598205,0.21964774,0.1122947,0.11207558
+dico_phrasis_0000789__en-en__flipped,dico_phrasis_0000789,en,en,are racing,competing in a race,EQUIVALENCE,0,EQUIVALENCE,0.47874457,0.47874457,0.088905446,0.29784042,0.13450965
+dico_phrasis_0000789__en-en__original,dico_phrasis_0000789,en,en,competing in a race,are racing,EQUIVALENCE,0,EQUIVALENCE,0.3987462,0.3987462,0.31115097,0.13149254,0.15861028
+dico_phrasis_0000827__en-en__flipped,dico_phrasis_0000827,en,en,to see,watching,EQUIVALENCE,0,EQUIVALENCE,0.6075614,0.6075614,0.18809891,0.07969471,0.124644905
+dico_phrasis_0000827__en-en__original,dico_phrasis_0000827,en,en,watching,to see,EQUIVALENCE,0,EQUIVALENCE,0.6329042,0.6329042,0.18617484,0.06315749,0.117763504
+dico_phrasis_0000838__en-en__flipped,dico_phrasis_0000838,en,en,through the shallow water,across water of little depth,EQUIVALENCE,0,EQUIVALENCE,0.4150723,0.4150723,0.15510118,0.22152224,0.20830421
+dico_phrasis_0000838__en-en__original,dico_phrasis_0000838,en,en,across water of little depth,through the shallow water,EQUIVALENCE,0,EQUIVALENCE,0.45830622,0.45830622,0.13079502,0.2179735,0.19292533
+dico_phrasis_0000843__en-en__flipped,dico_phrasis_0000843,en,en,A bunch,A crowd,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.4381103,0.25855976,0.4381103,0.14057653,0.16275342
+dico_phrasis_0000843__en-en__original,dico_phrasis_0000843,en,en,A crowd,A bunch,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.32707113,0.2708868,0.32707113,0.23136263,0.17067942
+dico_phrasis_0000848__en-en__flipped,dico_phrasis_0000848,en,en,moving back and forth,is swinging,EQUIVALENCE,0,EQUIVALENCE,0.569572,0.569572,0.17907615,0.071569316,0.17978254
+dico_phrasis_0000848__en-en__original,dico_phrasis_0000848,en,en,is swinging,moving back and forth,EQUIVALENCE,0,EQUIVALENCE,0.59508187,0.59508187,0.06808318,0.17780566,0.15902928
+dico_phrasis_0000858__en-en__flipped,dico_phrasis_0000858,en,en,over the hurdle,above a barrier,EQUIVALENCE,0,EQUIVALENCE,0.46661818,0.46661818,0.12172463,0.2179001,0.19375706
+dico_phrasis_0000858__en-en__original,dico_phrasis_0000858,en,en,above a barrier,over the hurdle,EQUIVALENCE,0,EQUIVALENCE,0.44168934,0.44168934,0.096648,0.266333,0.19532968
+dico_phrasis_0000861__en-en__flipped,dico_phrasis_0000861,en,en,At Olympics,at the Olympic Games,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.40782365,0.19567592,0.24908467,0.40782365,0.14741574
+dico_phrasis_0000861__en-en__original,dico_phrasis_0000861,en,en,at the Olympic Games,At Olympics,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.5569367,0.18294221,0.5569367,0.10024406,0.15987697
+dico_phrasis_0000868__en-en__flipped,dico_phrasis_0000868,en,en,retires,Announces Retirement,EQUIVALENCE,0,EQUIVALENCE,0.3976762,0.3976762,0.107452005,0.38846403,0.106407784
+dico_phrasis_0000868__en-en__original,dico_phrasis_0000868,en,en,Announces Retirement,retires,EQUIVALENCE,0,EQUIVALENCE,0.39987683,0.39987683,0.33673003,0.16915323,0.094239935
+dico_phrasis_0000871__en-en__flipped,dico_phrasis_0000871,en,en,Lance Armstrong in biopic,a biographical film about Lance Armstrong,EQUIVALENCE,0,EQUIVALENCE,0.40226072,0.40226072,0.24055296,0.19623777,0.16094856
+dico_phrasis_0000871__en-en__original,dico_phrasis_0000871,en,en,a biographical film about Lance Armstrong,Lance Armstrong in biopic,EQUIVALENCE,0,EQUIVALENCE,0.4089703,0.4089703,0.18469775,0.26664233,0.13968974
+dico_phrasis_0000873__en-en__flipped,dico_phrasis_0000873,en,en,in hospital,inside a hospital facility,EQUIVALENCE,0,EQUIVALENCE,0.3877969,0.3877969,0.09247035,0.27178547,0.24794726
+dico_phrasis_0000873__en-en__original,dico_phrasis_0000873,en,en,inside a hospital facility,in hospital,EQUIVALENCE,0,EQUIVALENCE,0.39678034,0.39678034,0.30362844,0.10431815,0.19527298
+dico_phrasis_0000878__en-en__flipped,dico_phrasis_0000878,en,en,Deal on `` fiscal cliff '',fiscal cliff deal,EQUIVALENCE,0,EQUIVALENCE,0.42354977,0.42354977,0.18092544,0.2459711,0.14955369
+dico_phrasis_0000878__en-en__original,dico_phrasis_0000878,en,en,fiscal cliff deal,Deal on `` fiscal cliff '',EQUIVALENCE,0,EQUIVALENCE,0.48354304,0.48354304,0.18497169,0.19642122,0.13506414
+dico_phrasis_0000884__en-en__flipped,dico_phrasis_0000884,en,en,after Fla. apartment shootout,After Florida Apartment Shooting,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.3082091,0.27412686,0.3082091,0.18766992,0.22999413
+dico_phrasis_0000884__en-en__original,dico_phrasis_0000884,en,en,After Florida Apartment Shooting,after Fla. apartment shootout,EQUIVALENCE,0,EQUIVALENCE,0.3098986,0.3098986,0.19336228,0.27779132,0.21894775
+dico_phrasis_0000960__en-en__flipped,dico_phrasis_0000960,en,en,Sees No Conclusive Evidence,Can not ` Conclusively Determine ',EQUIVALENCE,0,EQUIVALENCE,0.5017811,0.5017811,0.1358462,0.22028492,0.1420878
+dico_phrasis_0000960__en-en__original,dico_phrasis_0000960,en,en,Can not ` Conclusively Determine ',Sees No Conclusive Evidence,EQUIVALENCE,0,EQUIVALENCE,0.55827504,0.55827504,0.12168238,0.20881598,0.11122671
+dico_phrasis_0000974__en-en__flipped,dico_phrasis_0000974,en,en,close,end up,EQUIVALENCE,0,EQUIVALENCE,0.4542734,0.4542734,0.17772236,0.21374698,0.15425716
+dico_phrasis_0000974__en-en__original,dico_phrasis_0000974,en,en,end up,close,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.38025454,0.34219205,0.38025454,0.11240303,0.16515039
+dico_phrasis_0000978__en-en__flipped,dico_phrasis_0000978,en,en,US drone strike,Suspected U.S. drone strike,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.57382274,0.22017767,0.57382274,0.12803717,0.07796241
+dico_phrasis_0000978__en-en__original,dico_phrasis_0000978,en,en,Suspected U.S. drone strike,US drone strike,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.48654273,0.19353333,0.48654273,0.18794565,0.13197826
+dico_phrasis_0000987__en-en__flipped,dico_phrasis_0000987,en,en,the television series Doctor Who,Doctor Who,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.7212777,0.113013655,0.7212777,0.08414881,0.081559815
+dico_phrasis_0000987__en-en__original,dico_phrasis_0000987,en,en,Doctor Who,the television series Doctor Who,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.47783384,0.17951506,0.20222881,0.47783384,0.14042221
+dico_phrasis_0000997__en-en__flipped,dico_phrasis_0000997,en,en,given warning,with warning,EQUIVALENCE,0,EQUIVALENCE,0.48048005,0.48048005,0.35986292,0.05874601,0.100910984
+dico_phrasis_0000997__en-en__original,dico_phrasis_0000997,en,en,with warning,given warning,EQUIVALENCE,0,EQUIVALENCE,0.5484725,0.5484725,0.2935762,0.058261976,0.09968938
+dico_phrasis_0001018__en-en__flipped,dico_phrasis_0001018,en,en,Sex Assaults On Children,child sex abuse,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.40760976,0.25495115,0.40760976,0.2188179,0.1186212
+dico_phrasis_0001018__en-en__original,dico_phrasis_0001018,en,en,child sex abuse,Sex Assaults On Children,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.41567153,0.2024338,0.30589893,0.41567153,0.07599569
+dico_phrasis_0001021__en-en__flipped,dico_phrasis_0001021,en,en,"Red grapes , blueberries",a combination of blueberries and crimson grapes,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.33662635,0.244126,0.26943234,0.33662635,0.1498153
+dico_phrasis_0001021__en-en__original,dico_phrasis_0001021,en,en,a combination of blueberries and crimson grapes,"Red grapes , blueberries",EQUIVALENCE,0,EQUIVALENCE,0.29500845,0.29500845,0.25975677,0.2912869,0.15394777
+dico_phrasis_0001022__en-en__flipped,dico_phrasis_0001022,en,en,to acquire,Buys,EQUIVALENCE,0,EQUIVALENCE,0.55247235,0.55247235,0.15659474,0.16620658,0.12472635
+dico_phrasis_0001022__en-en__original,dico_phrasis_0001022,en,en,Buys,to acquire,EQUIVALENCE,0,EQUIVALENCE,0.5840488,0.5840488,0.14481446,0.13159777,0.13953897
+dico_phrasis_0001024__en-en__flipped,dico_phrasis_0001024,en,en,from gunshot,from shot,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.60717005,0.17025962,0.60717005,0.13054259,0.092027746
+dico_phrasis_0001024__en-en__original,dico_phrasis_0001024,en,en,from shot,from gunshot,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.41386533,0.27354828,0.41386533,0.20588101,0.10670541
+dico_phrasis_0001049__en-en__flipped,dico_phrasis_0001049,en,en,Philippines and rebels,the Philippines together with rebel groups,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.36118817,0.28965658,0.19888353,0.36118817,0.15027185
+dico_phrasis_0001049__en-en__original,dico_phrasis_0001049,en,en,the Philippines together with rebel groups,Philippines and rebels,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.3491696,0.27326462,0.20267677,0.3491696,0.17488901
+dico_phrasis_0001066__en-en__flipped,dico_phrasis_0001066,en,en,the other Taleban,the other Taliban,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.40077573,0.17706333,0.40077573,0.24379598,0.17836495
+dico_phrasis_0001066__en-en__original,dico_phrasis_0001066,en,en,the other Taliban,the other Taleban,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.40256447,0.22188342,0.22803424,0.40256447,0.14751782
+dico_phrasis_0001132__en-en__flipped,dico_phrasis_0001132,en,en,in flight,flying,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.38596308,0.30176482,0.38596308,0.12852615,0.18374597
+dico_phrasis_0001132__en-en__original,dico_phrasis_0001132,en,en,flying,in flight,EQUIVALENCE,0,EQUIVALENCE,0.39697263,0.39697263,0.29471704,0.1263854,0.18192488
+dico_phrasis_0001140__en-en__flipped,dico_phrasis_0001140,en,en,inside a cooking area,in the kitchen,EQUIVALENCE,0,EQUIVALENCE,0.4273504,0.4273504,0.12243795,0.114124715,0.33608696
+dico_phrasis_0001140__en-en__original,dico_phrasis_0001140,en,en,in the kitchen,inside a cooking area,EQUIVALENCE,0,EQUIVALENCE,0.38827348,0.38827348,0.08012476,0.15965864,0.3719432
+dico_phrasis_0001148__en-en__flipped,dico_phrasis_0001148,en,en,is perched,is sitting,EQUIVALENCE,0,EQUIVALENCE,0.7765792,0.7765792,0.11176764,0.033854984,0.077798136
+dico_phrasis_0001148__en-en__original,dico_phrasis_0001148,en,en,is sitting,is perched,EQUIVALENCE,0,EQUIVALENCE,0.8757457,0.8757457,0.033169746,0.040010355,0.05107417
+dico_phrasis_0001177__en-en__flipped,dico_phrasis_0001177,en,en,Bird,an avian animal,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.5467347,0.21037371,0.14096265,0.5467347,0.101928964
+dico_phrasis_0001177__en-en__original,dico_phrasis_0001177,en,en,an avian animal,Bird,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.32805464,0.2362889,0.32805464,0.264631,0.17102554
+dico_phrasis_0001181__en-en__flipped,dico_phrasis_0001181,en,en,moving its wings up and down,is flapping,EQUIVALENCE,0,EQUIVALENCE,0.515156,0.515156,0.17777255,0.10548115,0.20159027
+dico_phrasis_0001181__en-en__original,dico_phrasis_0001181,en,en,is flapping,moving its wings up and down,EQUIVALENCE,0,EQUIVALENCE,0.49331155,0.49331155,0.1452541,0.16540012,0.19603424
+dico_phrasis_0001187__en-en__flipped,dico_phrasis_0001187,en,en,A women,A woman,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.59306407,0.09988829,0.59306407,0.18175966,0.12528798
+dico_phrasis_0001187__en-en__original,dico_phrasis_0001187,en,en,A woman,A women,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.5477888,0.05596015,0.5477888,0.287539,0.10871202
+dico_phrasis_0001190__en-en__flipped,dico_phrasis_0001190,en,en,Brown and white cows,the bovines with brown-and-white coloring,EQUIVALENCE,0,EQUIVALENCE,0.43518728,0.43518728,0.15854062,0.2649875,0.14128463
+dico_phrasis_0001190__en-en__original,dico_phrasis_0001190,en,en,the bovines with brown-and-white coloring,Brown and white cows,EQUIVALENCE,0,EQUIVALENCE,0.43064696,0.43064696,0.15627491,0.25465202,0.15842617
+dico_phrasis_0001201__en-en__flipped,dico_phrasis_0001201,en,en,brown horse,a brown-colored equine,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.4088284,0.22297592,0.1853563,0.4088284,0.18283936
+dico_phrasis_0001201__en-en__original,dico_phrasis_0001201,en,en,a brown-colored equine,brown horse,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.49348387,0.20331803,0.49348387,0.14361198,0.15958615
+dico_phrasis_0001202__en-en__flipped,dico_phrasis_0001202,en,en,reclining,is laying down,EQUIVALENCE,0,EQUIVALENCE,0.78085643,0.78085643,0.053137947,0.0954716,0.070533976
+dico_phrasis_0001202__en-en__original,dico_phrasis_0001202,en,en,is laying down,reclining,EQUIVALENCE,0,EQUIVALENCE,0.64005864,0.64005864,0.20472491,0.069603145,0.08561333
+dico_phrasis_0001207__en-en__flipped,dico_phrasis_0001207,en,en,Four people,A group of four people,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.46117723,0.12124884,0.20205683,0.46117723,0.21551709
+dico_phrasis_0001207__en-en__original,dico_phrasis_0001207,en,en,A group of four people,Four people,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.51336265,0.15413943,0.51336265,0.18484141,0.14765652
+dico_phrasis_0001227__en-en__flipped,dico_phrasis_0001227,en,en,Black train,a train painted black,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.59255433,0.21231593,0.1013741,0.59255433,0.09375571
+dico_phrasis_0001227__en-en__original,dico_phrasis_0001227,en,en,a train painted black,Black train,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.38353646,0.29205084,0.38353646,0.16853932,0.15587339
+dico_phrasis_0001230__en-en__flipped,dico_phrasis_0001230,en,en,A tan dog,The brown dog,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.54733974,0.08295937,0.24146158,0.54733974,0.12823927
+dico_phrasis_0001230__en-en__original,dico_phrasis_0001230,en,en,The brown dog,A tan dog,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.6210484,0.078957446,0.18821055,0.6210484,0.111783646
+dico_phrasis_0001235__en-en__flipped,dico_phrasis_0001235,en,en,Every red sports car,All red-painted sports automobile,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.51239747,0.1791672,0.51239747,0.21548466,0.09295071
+dico_phrasis_0001235__en-en__original,dico_phrasis_0001235,en,en,All red-painted sports automobile,Every red sports car,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.37677374,0.19971257,0.3054188,0.37677374,0.118094906
+dico_phrasis_0001240__en-en__flipped,dico_phrasis_0001240,en,en,at the dinner table,beside the dining table,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.29572096,0.25380957,0.20969757,0.29572096,0.24077187
+dico_phrasis_0001240__en-en__original,dico_phrasis_0001240,en,en,beside the dining table,at the dinner table,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.2611911,0.2558892,0.2611911,0.25118503,0.23173463
+dico_phrasis_0001244__en-en__flipped,dico_phrasis_0001244,en,en,at a table,beside a table,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.46655834,0.20902745,0.14680909,0.46655834,0.17760512
+dico_phrasis_0001244__en-en__original,dico_phrasis_0001244,en,en,beside a table,at a table,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.4486299,0.23331505,0.4486299,0.15204354,0.16601159
+dico_phrasis_0001247__en-en__flipped,dico_phrasis_0001247,en,en,A black and white photo,a photograph rendered in monochrome,EQUIVALENCE,0,EQUIVALENCE,0.37371284,0.37371284,0.26695013,0.18142302,0.17791398
+dico_phrasis_0001247__en-en__original,dico_phrasis_0001247,en,en,a photograph rendered in monochrome,A black and white photo,EQUIVALENCE,0,EQUIVALENCE,0.37658617,0.37658617,0.1141813,0.3510169,0.15821572
+dico_phrasis_0001253__en-en__flipped,dico_phrasis_0001253,en,en,in an enclosure,in a pen,EQUIVALENCE,0,NEGATIVE_OTHER,0.29435086,0.22205211,0.27540538,0.20819165,0.29435086
+dico_phrasis_0001253__en-en__original,dico_phrasis_0001253,en,en,in a pen,in an enclosure,EQUIVALENCE,0,NEGATIVE_OTHER,0.29291615,0.2236018,0.2790934,0.2043886,0.29291615
+dico_phrasis_0001261__en-en__flipped,dico_phrasis_0001261,en,en,at the train station,at the rail-transport terminal,EQUIVALENCE,0,EQUIVALENCE,0.39858463,0.39858463,0.12014522,0.21210055,0.26916963
+dico_phrasis_0001261__en-en__original,dico_phrasis_0001261,en,en,at the rail-transport terminal,at the train station,EQUIVALENCE,0,EQUIVALENCE,0.4069741,0.4069741,0.08139994,0.25318998,0.25843596
+dico_phrasis_0001299__en-en__flipped,dico_phrasis_0001299,en,en,The boy,the young male child,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.53998727,0.21135883,0.15699187,0.53998727,0.09166201
+dico_phrasis_0001299__en-en__original,dico_phrasis_0001299,en,en,the young male child,The boy,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.57962984,0.13239995,0.57962984,0.17067027,0.11729985
+dico_phrasis_0001301__en-en__flipped,dico_phrasis_0001301,en,en,A large airplane,A large jet,EQUIVALENCE,0,BACKWARD_ENTAILMENT,0.45888546,0.0616201,0.35598707,0.45888546,0.12350735
+dico_phrasis_0001301__en-en__original,dico_phrasis_0001301,en,en,A large jet,A large airplane,EQUIVALENCE,0,FORWARD_ENTAILMENT,0.452366,0.06003696,0.452366,0.35925156,0.12834552
+dico_phrasis_0001304__en-en__flipped,dico_phrasis_0001304,en,en,are sitting,sit,EQUIVALENCE,0,EQUIVALENCE,0.5562648,0.5562648,0.2473236,0.07797597,0.118435614
+dico_phrasis_0001304__en-en__original,dico_phrasis_0001304,en,en,sit,are sitting,EQUIVALENCE,0,EQUIVALENCE,0.64069223,0.64069223,0.124689974,0.100583345,0.13403435
+dico_phrasis_0001305__en-en__flipped,dico_phrasis_0001305,en,en,sitting,are seated,EQUIVALENCE,0,EQUIVALENCE,0.58765495,0.58765495,0.1948317,0.0948144,0.12269894
+dico_phrasis_0001305__en-en__original,dico_phrasis_0001305,en,en,are seated,sitting,EQUIVALENCE,0,EQUIVALENCE,0.5647429,0.5647429,0.2570476,0.084931016,0.093278475
+dico_phrasis_0001326__en-en__flipped,dico_phrasis_0001326,en,en,in Ukraine,in east Ukraine,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.47186428,0.123574935,0.1846945,0.47186428,0.21986628
+dico_phrasis_0001326__en-en__original,dico_phrasis_0001326,en,en,in east Ukraine,in Ukraine,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.51901126,0.1402367,0.51901126,0.13329312,0.20745893
+dico_phrasis_0001377__en-en__flipped,dico_phrasis_0001377,en,en,resign,of resignation,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.39625004,0.39625004,0.33760926,0.1079064,0.15823428
+dico_phrasis_0001377__en-en__original,dico_phrasis_0001377,en,en,of resignation,resign,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.41703302,0.41703302,0.3111256,0.1359207,0.1359207
+dico_phrasis_0001384__en-en__flipped,dico_phrasis_0001384,en,en,in ferry trial,in South Korea ferry trial,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.32753766,0.13494729,0.28736228,0.32753766,0.25015277
+dico_phrasis_0001384__en-en__original,dico_phrasis_0001384,en,en,in South Korea ferry trial,in ferry trial,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.34213692,0.115500346,0.34213692,0.28810817,0.25425455
+dico_phrasis_0001390__en-en__flipped,dico_phrasis_0001390,en,en,in Egypt,in Egypt clashes,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.2811437,0.20528778,0.2811437,0.26179895,0.2517696
+dico_phrasis_0001390__en-en__original,dico_phrasis_0001390,en,en,in Egypt clashes,in Egypt,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.5412084,0.14368631,0.5412084,0.11658821,0.19851698
+dico_phrasis_0001407__en-en__flipped,dico_phrasis_0001407,en,en,Five dead,6 Killed,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.4774744,0.13639851,0.21563533,0.4774744,0.1704918
+dico_phrasis_0001407__en-en__original,dico_phrasis_0001407,en,en,6 Killed,Five dead,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.5240071,0.17145446,0.5240071,0.13274875,0.17178966
+dico_phrasis_0001415__en-en__flipped,dico_phrasis_0001415,en,en,jet,Malaysian jet,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.4233602,0.18066795,0.24264094,0.4233602,0.1533309
+dico_phrasis_0001415__en-en__original,dico_phrasis_0001415,en,en,Malaysian jet,jet,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.6615209,0.13077101,0.6615209,0.10344839,0.104259744
+dico_phrasis_0001418__en-en__flipped,dico_phrasis_0001418,en,en,Margaret Thatcher,"Margaret Thatcher , former U.K. PM",BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.42858437,0.42858437,0.1220741,0.30869776,0.1406437
+dico_phrasis_0001418__en-en__original,dico_phrasis_0001418,en,en,"Margaret Thatcher , former U.K. PM",Margaret Thatcher,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.44121552,0.44121552,0.1296611,0.30442956,0.12469386
+dico_phrasis_0001419__en-en__flipped,dico_phrasis_0001419,en,en,double mastectomy,after double mastectomy,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.409771,0.32797658,0.13381495,0.409771,0.12843747
+dico_phrasis_0001419__en-en__original,dico_phrasis_0001419,en,en,after double mastectomy,double mastectomy,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.36787537,0.35865238,0.15215985,0.36787537,0.12131242
+dico_phrasis_0001426__en-en__flipped,dico_phrasis_0001426,en,en,2 explosions,Explosions,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.3932505,0.233107,0.16076048,0.3932505,0.21288206
+dico_phrasis_0001426__en-en__original,dico_phrasis_0001426,en,en,Explosions,2 explosions,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.31067607,0.30526268,0.31067607,0.16023499,0.22382621
+dico_phrasis_0001435__en-en__flipped,dico_phrasis_0001435,en,en,with a toy,with a ball,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.675622,0.12522183,0.675622,0.09695312,0.10220308
+dico_phrasis_0001435__en-en__original,dico_phrasis_0001435,en,en,with a ball,with a toy,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.6349803,0.13116363,0.6349803,0.1200104,0.1138457
+dico_phrasis_0001436__en-en__flipped,dico_phrasis_0001436,en,en,two boys,into two boys,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.39485,0.12303763,0.39485,0.37310702,0.1090053
+dico_phrasis_0001436__en-en__original,dico_phrasis_0001436,en,en,into two boys,two boys,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.71483773,0.09088142,0.71483773,0.117150776,0.07713006
+dico_phrasis_0001449__en-en__flipped,dico_phrasis_0001449,en,en,a block of ice,an ice sculpture,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.5318297,0.22751184,0.5318297,0.09498007,0.1456784
+dico_phrasis_0001449__en-en__original,dico_phrasis_0001449,en,en,an ice sculpture,a block of ice,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.34072074,0.21192017,0.20504309,0.34072074,0.24231604
+dico_phrasis_0001471__en-en__flipped,dico_phrasis_0001471,en,en,Three children,three little boys,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5360894,0.061814915,0.28750896,0.5360894,0.11458675
+dico_phrasis_0001471__en-en__original,dico_phrasis_0001471,en,en,three little boys,Three children,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.69449234,0.06459785,0.69449234,0.119278654,0.12163121
+dico_phrasis_0001495__en-en__flipped,dico_phrasis_0001495,en,en,a girl,A female DJ,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.36400014,0.16503188,0.2801809,0.36400014,0.1907871
+dico_phrasis_0001495__en-en__original,dico_phrasis_0001495,en,en,A female DJ,a girl,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.5799125,0.1399104,0.5799125,0.11419154,0.16598552
+dico_phrasis_0001496__en-en__flipped,dico_phrasis_0001496,en,en,Two people,Two teenagers,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.5568956,0.06548053,0.5568956,0.27460855,0.10301533
+dico_phrasis_0001496__en-en__original,dico_phrasis_0001496,en,en,Two teenagers,Two people,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.58298725,0.060493764,0.58298725,0.26535165,0.09116733
+dico_phrasis_0001502__en-en__flipped,dico_phrasis_0001502,en,en,play,playing around,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.5415494,0.5415494,0.24793936,0.0853515,0.1251597
+dico_phrasis_0001502__en-en__original,dico_phrasis_0001502,en,en,playing around,play,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.3932846,0.3932846,0.36231074,0.096002795,0.1484019
+dico_phrasis_0001513__en-en__flipped,dico_phrasis_0001513,en,en,Four children,Four hooded children,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.557104,0.13840356,0.17190993,0.557104,0.13258249
+dico_phrasis_0001513__en-en__original,dico_phrasis_0001513,en,en,Four hooded children,Four children,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.5387687,0.15740429,0.5387687,0.16050881,0.14331824
+dico_phrasis_0001516__en-en__flipped,dico_phrasis_0001516,en,en,a red coat,a red winter coat,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.6744889,0.09057178,0.1540678,0.6744889,0.0808715
+dico_phrasis_0001516__en-en__original,dico_phrasis_0001516,en,en,a red winter coat,a red coat,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.5401992,0.14147094,0.5401992,0.21237302,0.10595683
+dico_phrasis_0001558__en-en__flipped,dico_phrasis_0001558,en,en,Bradley Cooper,Bradley Cooper and JJ Abrams,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5275904,0.10388871,0.14772774,0.5275904,0.22079319
+dico_phrasis_0001558__en-en__original,dico_phrasis_0001558,en,en,Bradley Cooper and JJ Abrams,Bradley Cooper,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.41560522,0.1541482,0.16710177,0.41560522,0.26314485
+dico_phrasis_0001560__en-en__flipped,dico_phrasis_0001560,en,en,election boycott,to boycott general election,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.41618487,0.28997695,0.16029695,0.41618487,0.1335413
+dico_phrasis_0001560__en-en__original,dico_phrasis_0001560,en,en,to boycott general election,election boycott,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.4469533,0.32445326,0.4469533,0.08904777,0.13954563
+dico_phrasis_0001572__en-en__flipped,dico_phrasis_0001572,en,en,over settlements,over settlement plans,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.33091193,0.33091193,0.19114345,0.25316212,0.22478256
+dico_phrasis_0001572__en-en__original,dico_phrasis_0001572,en,en,over settlement plans,over settlements,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.46800455,0.23463905,0.46800455,0.11604138,0.18131499
+dico_phrasis_0001579__en-en__flipped,dico_phrasis_0001579,en,en,Swedish Consulate,at Swedish consulate,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.4302889,0.20721233,0.18452357,0.4302889,0.17797522
+dico_phrasis_0001579__en-en__original,dico_phrasis_0001579,en,en,at Swedish consulate,Swedish Consulate,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.39333913,0.20951375,0.21706346,0.39333913,0.18008377
+dico_phrasis_0001588__en-en__flipped,dico_phrasis_0001588,en,en,250 militants,Militants,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.41132462,0.19774155,0.22938421,0.41132462,0.16154963
+dico_phrasis_0001588__en-en__original,dico_phrasis_0001588,en,en,Militants,250 militants,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.42535198,0.13944672,0.29520872,0.42535198,0.1399925
+dico_phrasis_0001613__en-en__flipped,dico_phrasis_0001613,en,en,in Spain crash,in Spanish train crash,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.52342504,0.13234258,0.21188982,0.52342504,0.13234258
+dico_phrasis_0001613__en-en__original,dico_phrasis_0001613,en,en,in Spanish train crash,in Spain crash,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.43485245,0.18376884,0.43485245,0.22449961,0.15687913
+dico_phrasis_0001617__en-en__flipped,dico_phrasis_0001617,en,en,US Capitol,US Capitol Hill,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.46932805,0.12195422,0.23188089,0.46932805,0.1768369
+dico_phrasis_0001617__en-en__original,dico_phrasis_0001617,en,en,US Capitol Hill,US Capitol,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.63533616,0.10742689,0.63533616,0.09800452,0.15923245
+dico_phrasis_0001624__en-en__flipped,dico_phrasis_0001624,en,en,to lure investors,to lure Gulf investors,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.32664028,0.32664028,0.20986757,0.29828194,0.16521023
+dico_phrasis_0001624__en-en__original,dico_phrasis_0001624,en,en,to lure Gulf investors,to lure investors,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.31233343,0.28089818,0.31233343,0.23267385,0.17409457
+dico_phrasis_0001634__en-en__flipped,dico_phrasis_0001634,en,en,against student,against student gunman,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.37203854,0.21988805,0.2759361,0.37203854,0.13213725
+dico_phrasis_0001634__en-en__original,dico_phrasis_0001634,en,en,against student gunman,against student,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.63381577,0.16761677,0.63381577,0.11143897,0.08712844
+dico_phrasis_0001668__en-en__flipped,dico_phrasis_0001668,en,en,with terrorism,with terrorism offences,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.5313094,0.5313094,0.15828656,0.23877934,0.071624584
+dico_phrasis_0001668__en-en__original,dico_phrasis_0001668,en,en,with terrorism offences,with terrorism,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.41939038,0.41939038,0.33502087,0.13830027,0.107288435
+dico_phrasis_0001671__en-en__flipped,dico_phrasis_0001671,en,en,Taliban,38 Taliban militants,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5986663,0.101028994,0.17524566,0.5986663,0.1250591
+dico_phrasis_0001671__en-en__original,dico_phrasis_0001671,en,en,38 Taliban militants,Taliban,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.37697443,0.15455899,0.37697443,0.29937848,0.16908805
+dico_phrasis_0001677__en-en__flipped,dico_phrasis_0001677,en,en,firewall Stonesoft,"Cloud-Based , Networked Firewall Specialist Stonesoft",BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.38894388,0.38894388,0.2156359,0.2570762,0.13834405
+dico_phrasis_0001677__en-en__original,dico_phrasis_0001677,en,en,"Cloud-Based , Networked Firewall Specialist Stonesoft",firewall Stonesoft,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.42757702,0.42757702,0.16646333,0.2760645,0.12989523
+dico_phrasis_0001692__en-en__flipped,dico_phrasis_0001692,en,en,Pakistan,in Pakistan,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.33158225,0.20790453,0.33158225,0.2701015,0.19041167
+dico_phrasis_0001692__en-en__original,dico_phrasis_0001692,en,en,in Pakistan,Pakistan,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.42258283,0.22509053,0.42258283,0.116433814,0.23589285
+dico_phrasis_0001705__en-en__flipped,dico_phrasis_0001705,en,en,insurance premium rise,higher car insurance premiums,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.34200034,0.19420102,0.3231676,0.34200034,0.14063105
+dico_phrasis_0001705__en-en__original,dico_phrasis_0001705,en,en,higher car insurance premiums,insurance premium rise,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.40262514,0.28217775,0.40262514,0.18875268,0.12644443
+dico_phrasis_0001707__en-en__flipped,dico_phrasis_0001707,en,en,Suu Kyi,Myanmar 's Suu Kyi,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.34318316,0.26963073,0.34318316,0.23667367,0.15051241
+dico_phrasis_0001707__en-en__original,dico_phrasis_0001707,en,en,Myanmar 's Suu Kyi,Suu Kyi,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.33634698,0.2681592,0.33634698,0.24565652,0.14983724
+dico_phrasis_0001709__en-en__flipped,dico_phrasis_0001709,en,en,key town,key Mali town,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.38349986,0.19711985,0.23511656,0.38349986,0.18426374
+dico_phrasis_0001709__en-en__original,dico_phrasis_0001709,en,en,key Mali town,key town,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.60659367,0.16705254,0.60659367,0.08670805,0.1396458
+dico_phrasis_0001730__en-en__flipped,dico_phrasis_0001730,en,en,Only two bombs,Bombs,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.37232447,0.2098774,0.28658837,0.37232447,0.13120972
+dico_phrasis_0001730__en-en__original,dico_phrasis_0001730,en,en,Bombs,Only two bombs,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.6429347,0.11265656,0.15602675,0.6429347,0.08838198
+dico_phrasis_0001733__en-en__flipped,dico_phrasis_0001733,en,en,Oklahoma City area,towards Oklahoma City,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.3029051,0.24032071,0.24008612,0.3029051,0.21668802
+dico_phrasis_0001733__en-en__original,dico_phrasis_0001733,en,en,towards Oklahoma City,Oklahoma City area,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.31025696,0.31025696,0.247842,0.247842,0.19405906
+dico_phrasis_0001735__en-en__flipped,dico_phrasis_0001735,en,en,in Pakistan,in southwest Pakistan,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.32692632,0.20872223,0.25041845,0.32692632,0.21393295
+dico_phrasis_0001735__en-en__original,dico_phrasis_0001735,en,en,in southwest Pakistan,in Pakistan,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.47233844,0.16874672,0.47233844,0.118960254,0.23995458
+dico_phrasis_0001741__en-en__flipped,dico_phrasis_0001741,en,en,Cow,Black cow,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.5132987,0.14792676,0.5132987,0.18644992,0.15232466
+dico_phrasis_0001741__en-en__original,dico_phrasis_0001741,en,en,Black cow,Cow,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.39647377,0.09380364,0.39647377,0.35263106,0.15709153
+dico_phrasis_0001765__en-en__flipped,dico_phrasis_0001765,en,en,are,are rowing,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.64846224,0.64846224,0.121012375,0.135263,0.095262386
+dico_phrasis_0001765__en-en__original,dico_phrasis_0001765,en,en,are rowing,are,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.5936787,0.5936787,0.24796593,0.0687233,0.08963208
+dico_phrasis_0001780__en-en__flipped,dico_phrasis_0001780,en,en,with wooden cabinets and furniture,with wood cabinets and dining table,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.3269372,0.23502454,0.3269372,0.2949308,0.14310752
+dico_phrasis_0001780__en-en__original,dico_phrasis_0001780,en,en,with wood cabinets and dining table,with wooden cabinets and furniture,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.3557482,0.23285013,0.27950278,0.3557482,0.1318989
+dico_phrasis_0001793__en-en__flipped,dico_phrasis_0001793,en,en,A black dog,A black and tan dog,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.52633435,0.103237316,0.24144453,0.52633435,0.12898378
+dico_phrasis_0001793__en-en__original,dico_phrasis_0001793,en,en,A black and tan dog,A black dog,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.38499114,0.12329113,0.34241822,0.38499114,0.14929956
+dico_phrasis_0001799__en-en__flipped,dico_phrasis_0001799,en,en,A woman,A young girl,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.6318045,0.054776844,0.21877266,0.6318045,0.0946459
+dico_phrasis_0001799__en-en__original,dico_phrasis_0001799,en,en,A young girl,A woman,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.6880554,0.06059315,0.6880554,0.14807762,0.10327393
+dico_phrasis_0001807__en-en__flipped,dico_phrasis_0001807,en,en,with bright green walls,with bright green walls and artwork,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.4174347,0.19679745,0.4174347,0.25895393,0.12681405
+dico_phrasis_0001807__en-en__original,dico_phrasis_0001807,en,en,with bright green walls and artwork,with bright green walls,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.34239906,0.25358114,0.34239906,0.26967224,0.13434754
+dico_phrasis_0001808__en-en__flipped,dico_phrasis_0001808,en,en,with a blue table cloth,on the blue clothed dining table,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.41280138,0.26753512,0.41280138,0.15546243,0.16420105
+dico_phrasis_0001808__en-en__original,dico_phrasis_0001808,en,en,on the blue clothed dining table,with a blue table cloth,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.3347873,0.3347873,0.21374099,0.29115245,0.16031928
+dico_phrasis_0001814__en-en__flipped,dico_phrasis_0001814,en,en,Motorcyclist,A man on a motorcycle,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.3955876,0.20084146,0.22939613,0.3955876,0.17417486
+dico_phrasis_0001814__en-en__original,dico_phrasis_0001814,en,en,A man on a motorcycle,Motorcyclist,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.4658817,0.16357979,0.19026616,0.4658817,0.18027237
+dico_phrasis_0001832__en-en__flipped,dico_phrasis_0001832,en,en,A woman,Two women,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5510601,0.047035675,0.33685625,0.5510601,0.06504797
+dico_phrasis_0001832__en-en__original,dico_phrasis_0001832,en,en,Two women,A woman,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.62711304,0.085202694,0.62711304,0.1983926,0.08929166
+dico_phrasis_0001878__en-en__flipped,dico_phrasis_0001878,en,en,on the sofa,on blue sofa,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.50833327,0.18338835,0.50833327,0.10449153,0.20378688
+dico_phrasis_0001878__en-en__original,dico_phrasis_0001878,en,en,on blue sofa,on the sofa,FORWARD_ENTAILMENT,1,FORWARD_ENTAILMENT,0.41611603,0.16747062,0.41611603,0.16042702,0.2559864
+dico_phrasis_0001907__en-en__flipped,dico_phrasis_0001907,en,en,moving,going down,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.39563826,0.39563826,0.27351588,0.19169219,0.1391536
+dico_phrasis_0001907__en-en__original,dico_phrasis_0001907,en,en,going down,moving,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.4112732,0.4112732,0.3955176,0.07788203,0.1153272
+dico_phrasis_0001928__en-en__flipped,dico_phrasis_0001928,en,en,on a blue car,of a blue old-fashioned car,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.5518897,0.13471912,0.5518897,0.190728,0.12266315
+dico_phrasis_0001928__en-en__original,dico_phrasis_0001928,en,en,of a blue old-fashioned car,on a blue car,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.4090356,0.12896039,0.2634332,0.4090356,0.19857083
+dico_phrasis_0001932__en-en__flipped,dico_phrasis_0001932,en,en,A brown horse,A dark brown horse,BACKWARD_ENTAILMENT,2,BACKWARD_ENTAILMENT,0.5992793,0.04409528,0.26180574,0.5992793,0.09481975
+dico_phrasis_0001932__en-en__original,dico_phrasis_0001932,en,en,A dark brown horse,A brown horse,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.45383847,0.050129835,0.3762453,0.45383847,0.11978638
+dico_phrasis_0001933__en-en__flipped,dico_phrasis_0001933,en,en,on concrete,on a concrete slab,BACKWARD_ENTAILMENT,2,EQUIVALENCE,0.356504,0.356504,0.12141289,0.30732566,0.2147575
+dico_phrasis_0001933__en-en__original,dico_phrasis_0001933,en,en,on a concrete slab,on concrete,FORWARD_ENTAILMENT,1,EQUIVALENCE,0.39882612,0.39882612,0.19551456,0.1766327,0.22902659
+dico_phrasis_0001939__en-en__flipped,dico_phrasis_0001939,en,en,of four people,of people,BACKWARD_ENTAILMENT,2,FORWARD_ENTAILMENT,0.61853004,0.108751394,0.61853004,0.08772621,0.18499234
+dico_phrasis_0001939__en-en__original,dico_phrasis_0001939,en,en,of people,of four people,FORWARD_ENTAILMENT,1,BACKWARD_ENTAILMENT,0.35368577,0.16512291,0.24272121,0.35368577,0.23847006
+dico_phrasis_0001983__en-en__original,dico_phrasis_0001983,en,en,in missing Malaysian plane search,from missing Malaysia plane,NEGATIVE_OTHER,3,EQUIVALENCE,0.29095408,0.29095408,0.27372673,0.250558,0.18476115
+dico_phrasis_0002019__en-en__original,dico_phrasis_0002019,en,en,one man,eleven,NEGATIVE_OTHER,3,FORWARD_ENTAILMENT,0.50449777,0.19488147,0.50449777,0.14341621,0.15720454
+dico_phrasis_0002049__en-en__original,dico_phrasis_0002049,en,en,in the park,by the shore,NEGATIVE_OTHER,3,EQUIVALENCE,0.3866119,0.3866119,0.16922843,0.20234221,0.24181744
+dico_phrasis_0002109__en-en__original,dico_phrasis_0002109,en,en,on a skateboard,down a ramp,NEGATIVE_OTHER,3,EQUIVALENCE,0.2622027,0.2622027,0.25788566,0.22892071,0.25099093
+dico_phrasis_0002114__en-en__original,dico_phrasis_0002114,en,en,a skateboard,A skateboarder,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.32491922,0.26779377,0.2443057,0.32491922,0.16298126
+dico_phrasis_0002161__en-en__original,dico_phrasis_0002161,en,en,with Mandela family,to Mandela,NEGATIVE_OTHER,3,EQUIVALENCE,0.43802655,0.43802655,0.16862708,0.25252196,0.14082442
+dico_phrasis_0002164__en-en__original,dico_phrasis_0002164,en,en,kills wounds,hits,NEGATIVE_OTHER,3,FORWARD_ENTAILMENT,0.4867772,0.2746619,0.4867772,0.100452155,0.13810867
+dico_phrasis_0002200__en-en__original,dico_phrasis_0002200,en,en,into North,North Korea,NEGATIVE_OTHER,3,FORWARD_ENTAILMENT,0.62243,0.1348731,0.62243,0.09771633,0.14498061
+dico_phrasis_0002213__en-en__original,dico_phrasis_0002213,en,en,Braces,issues red alert,NEGATIVE_OTHER,3,EQUIVALENCE,0.41392854,0.41392854,0.13810815,0.35267153,0.09529176
+dico_phrasis_0002225__en-en__original,dico_phrasis_0002225,en,en,Nato airstrike,Nato solider,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.39513493,0.19829863,0.25511828,0.39513493,0.15144809
+dico_phrasis_0002274__en-en__original,dico_phrasis_0002274,en,en,Morsi supporters,Protesters,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.5999481,0.17019162,0.110330865,0.5999481,0.11952935
+dico_phrasis_0002293__en-en__original,dico_phrasis_0002293,en,en,lined up,A row,NEGATIVE_OTHER,3,EQUIVALENCE,0.44015506,0.44015506,0.19665737,0.21077664,0.15241091
+dico_phrasis_0002297__en-en__original,dico_phrasis_0002297,en,en,is parked,stand,NEGATIVE_OTHER,3,EQUIVALENCE,0.6897739,0.6897739,0.16129562,0.044790182,0.10414028
+dico_phrasis_0002316__en-en__original,dico_phrasis_0002316,en,en,towards a wooden telephone pole,above the telephone wires,NEGATIVE_OTHER,3,EQUIVALENCE,0.47134796,0.47134796,0.14802682,0.23910089,0.14152433
+dico_phrasis_0002329__en-en__original,dico_phrasis_0002329,en,en,to a metal gate,to a wire fence,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.31865674,0.23117885,0.23299201,0.31865674,0.21717241
+dico_phrasis_0002347__en-en__original,dico_phrasis_0002347,en,en,the bottom of a door,at a closed door,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.37249172,0.32299495,0.12648664,0.37249172,0.1780267
+dico_phrasis_0002389__en-en__original,dico_phrasis_0002389,en,en,after India buildings collapse,from Bangladesh building collapse,NEGATIVE_OTHER,3,EQUIVALENCE,0.52235,0.52235,0.14113884,0.20850377,0.12800737
+dico_phrasis_0002415__en-en__original,dico_phrasis_0002415,en,en,no tsunami risk,no tsunami warning,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.3842967,0.26104587,0.23537512,0.3842967,0.119282305
+dico_phrasis_0002451__en-en__original,dico_phrasis_0002451,en,en,southwest Pakistan,southern Pakistan,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.36338195,0.20644309,0.23831171,0.36338195,0.1918632
+dico_phrasis_0002511__en-en__original,dico_phrasis_0002511,en,en,outspoken Rice,Susan Rice,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.4630414,0.18884666,0.24234334,0.4630414,0.10576863
+dico_phrasis_0002530__en-en__original,dico_phrasis_0002530,en,en,beside a pool,along the side of a pool,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.3428947,0.24008141,0.18871829,0.3428947,0.22830562
+dico_phrasis_0002545__en-en__original,dico_phrasis_0002545,en,en,a set of stairs,steps,NEGATIVE_OTHER,3,EQUIVALENCE,0.36264026,0.36264026,0.351483,0.122421965,0.16345477
+dico_phrasis_0002555__en-en__original,dico_phrasis_0002555,en,en,water skis,kite surfing,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.3264288,0.2897653,0.25472003,0.3264288,0.12908582
+dico_phrasis_0002556__en-en__original,dico_phrasis_0002556,en,en,a white dog,The dogs,NEGATIVE_OTHER,3,FORWARD_ENTAILMENT,0.63639015,0.13496704,0.63639015,0.10718559,0.12145719
+dico_phrasis_0002593__en-en__original,dico_phrasis_0002593,en,en,with a gemmed collar,with a blue collar,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.3991843,0.23103015,0.2161866,0.3991843,0.15359896
+dico_phrasis_0002594__en-en__original,dico_phrasis_0002594,en,en,on a street,along a street,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.319838,0.13884273,0.30743504,0.319838,0.23388425
+dico_phrasis_0002621__en-en__original,dico_phrasis_0002621,en,en,from a tree swing,by a tree from a swing,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.39917856,0.16065395,0.33844778,0.39917856,0.10171974
+dico_phrasis_0002633__en-en__original,dico_phrasis_0002633,en,en,in a doorway,on a doorstep,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.34041083,0.25859183,0.18292193,0.34041083,0.21807536
+dico_phrasis_0002638__en-en__original,dico_phrasis_0002638,en,en,A light brown dog,A pale dog,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.39966634,0.046627596,0.36390033,0.39966634,0.18980575
+dico_phrasis_0002642__en-en__original,dico_phrasis_0002642,en,en,near a forest,in the forest,NEGATIVE_OTHER,3,EQUIVALENCE,0.4078334,0.4078334,0.22478752,0.15846698,0.20891207
+dico_phrasis_0002652__en-en__original,dico_phrasis_0002652,en,en,playing around,are wrestling,NEGATIVE_OTHER,3,EQUIVALENCE,0.70182467,0.70182467,0.10012485,0.09063211,0.1074183
+dico_phrasis_0002660__en-en__original,dico_phrasis_0002660,en,en,are playing on,are standing,NEGATIVE_OTHER,3,EQUIVALENCE,0.66046596,0.66046596,0.17338999,0.07210345,0.094040625
+dico_phrasis_0002685__en-en__original,dico_phrasis_0002685,en,en,A white dog,a wet black dog,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.58291215,0.06289546,0.19049545,0.58291215,0.16369697
+dico_phrasis_0002746__en-en__original,dico_phrasis_0002746,en,en,'s presidential candidates,as presidential candidate,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.26660573,0.2614491,0.26349968,0.26660573,0.2084454
+dico_phrasis_0002777__en-en__original,dico_phrasis_0002777,en,en,in violent attacks,in fresh attacks,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.32096347,0.20682524,0.21781194,0.32096347,0.2543994
+dico_phrasis_0002783__en-en__original,dico_phrasis_0002783,en,en,Nato troops,NATO strike,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.46863723,0.13244364,0.22104453,0.46863723,0.17787462
+dico_phrasis_0002797__en-en__original,dico_phrasis_0002797,en,en,loud booms,two explosions,NEGATIVE_OTHER,3,FORWARD_ENTAILMENT,0.49550545,0.23914325,0.49550545,0.12775439,0.13759689
+dico_phrasis_0002805__en-en__original,dico_phrasis_0002805,en,en,5,up to six,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.5219381,0.13722357,0.1000035,0.5219381,0.24083486
+dico_phrasis_0002808__en-en__original,dico_phrasis_0002808,en,en,Iranian president,Iranian minister,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.3323601,0.31962758,0.18105432,0.3323601,0.16695803
+dico_phrasis_0002820__en-en__original,dico_phrasis_0002820,en,en,in Iraq,across Iraq,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.60721064,0.1601111,0.08445506,0.60721064,0.14822324
+dico_phrasis_0002849__en-en__original,dico_phrasis_0002849,en,en,as firefighters,fire crews,NEGATIVE_OTHER,3,EQUIVALENCE,0.49042565,0.49042565,0.17727382,0.17555106,0.15674946
+dico_phrasis_0002869__en-en__original,dico_phrasis_0002869,en,en,of Abu Qatada,radical cleric Abu Qatada,NEGATIVE_OTHER,3,EQUIVALENCE,0.38379982,0.38379982,0.2852158,0.19989203,0.1310924
+dico_phrasis_0002892__en-en__original,dico_phrasis_0002892,en,en,France,Most French,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.56644493,0.15245658,0.18606548,0.56644493,0.095032945
+dico_phrasis_0002922__en-en__original,dico_phrasis_0002922,en,en,after kidnapping,seized,NEGATIVE_OTHER,3,EQUIVALENCE,0.45808223,0.45808223,0.33253202,0.0877687,0.12161701
+dico_phrasis_0002926__en-en__original,dico_phrasis_0002926,en,en,on new Italian government,Italy new coalition government,NEGATIVE_OTHER,3,FORWARD_ENTAILMENT,0.26878005,0.24845956,0.26878005,0.2649362,0.21782419
+dico_phrasis_0002931__en-en__original,dico_phrasis_0002931,en,en,on new constitution,on divisive constitution,NEGATIVE_OTHER,3,EQUIVALENCE,0.38007343,0.38007343,0.16219543,0.25646615,0.20126496
+dico_phrasis_0002944__en-en__original,dico_phrasis_0002944,en,en,Hit,shot at,NEGATIVE_OTHER,3,EQUIVALENCE,0.5347248,0.5347248,0.096622795,0.21311465,0.15553783
+dico_phrasis_0002945__en-en__original,dico_phrasis_0002945,en,en,after affair allegations,over affair claims,NEGATIVE_OTHER,3,EQUIVALENCE,0.34246147,0.34246147,0.28585798,0.19608377,0.17559677
+dico_phrasis_0002954__en-en__original,dico_phrasis_0002954,en,en,over sex claims,Over ` Sex Abuse ',NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.4609865,0.17394851,0.26575837,0.4609865,0.09930665
+dico_phrasis_0002965__en-en__original,dico_phrasis_0002965,en,en,In Election,Snap Elections,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.43311742,0.13029967,0.2546166,0.43311742,0.18196627
+dico_phrasis_0002982__en-en__original,dico_phrasis_0002982,en,en,arrested Boston bomber,for Boston bomb suspect,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.3532568,0.337739,0.19719388,0.3532568,0.11181041
+dico_phrasis_0003039__en-en__original,dico_phrasis_0003039,en,en,at sunset,near the sunset,NEGATIVE_OTHER,3,EQUIVALENCE,0.47783676,0.47783676,0.12636708,0.21706714,0.17872901
+dico_phrasis_0003058__en-en__original,dico_phrasis_0003058,en,en,a white horse,a brown horse,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.5082231,0.090410285,0.24576063,0.5082231,0.15560594
+dico_phrasis_0003069__en-en__original,dico_phrasis_0003069,en,en,toward the camera,at the camera,NEGATIVE_OTHER,3,EQUIVALENCE,0.4459221,0.4459221,0.33138117,0.105915785,0.116781026
+dico_phrasis_0003082__en-en__original,dico_phrasis_0003082,en,en,at a black sheep,at a brown sheep,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.37797898,0.14658023,0.33000124,0.37797898,0.14543954
+dico_phrasis_0003088__en-en__original,dico_phrasis_0003088,en,en,on a carpeted floor,on white carpeting,NEGATIVE_OTHER,3,EQUIVALENCE,0.39792624,0.39792624,0.13328859,0.3111182,0.15766704
+dico_phrasis_0003091__en-en__original,dico_phrasis_0003091,en,en,atop a red an yellow motorcycle,on a red and yellow motorcycle,NEGATIVE_OTHER,3,FORWARD_ENTAILMENT,0.43363896,0.15890492,0.43363896,0.25523457,0.1522216
+dico_phrasis_0003137__en-en__original,dico_phrasis_0003137,en,en,A young woman,A man,NEGATIVE_OTHER,3,FORWARD_ENTAILMENT,0.6857666,0.08583375,0.6857666,0.12199436,0.10640537
+dico_phrasis_0003151__en-en__original,dico_phrasis_0003151,en,en,A longed-haired cat,of a cat,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.29997614,0.29561397,0.22511098,0.29997614,0.17929894
+dico_phrasis_0003153__en-en__original,dico_phrasis_0003153,en,en,with computer monitor,with two monitors,NEGATIVE_OTHER,3,FORWARD_ENTAILMENT,0.47922164,0.20991942,0.47922164,0.1896927,0.12116621
+dico_phrasis_0003154__en-en__original,dico_phrasis_0003154,en,en,at a coffee house,of a coffee shop,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.35588428,0.22401544,0.17514624,0.35588428,0.244954
+dico_phrasis_0003156__en-en__original,dico_phrasis_0003156,en,en,of a Chevrolet sports car,of a red Chevrolet concept car,NEGATIVE_OTHER,3,FORWARD_ENTAILMENT,0.42247504,0.11459943,0.42247504,0.28033185,0.18259364
+dico_phrasis_0003198__en-en__original,dico_phrasis_0003198,en,en,A Victory Liner bus,A white tour bus,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.41450545,0.059715174,0.30563718,0.41450545,0.22014219
+dico_phrasis_0003206__en-en__original,dico_phrasis_0003206,en,en,from a bird feeder,on the bird feeder,NEGATIVE_OTHER,3,EQUIVALENCE,0.3409572,0.3409572,0.19694586,0.30384648,0.15825044
+dico_phrasis_0003208__en-en__original,dico_phrasis_0003208,en,en,a gray jacket,in a pet jacket,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.29218546,0.179659,0.27367985,0.29218546,0.25447565
+dico_phrasis_0003228__en-en__original,dico_phrasis_0003228,en,en,a small bicycle,on a bike,NEGATIVE_OTHER,3,FORWARD_ENTAILMENT,0.38971338,0.13441855,0.38971338,0.2568313,0.21903677
+dico_phrasis_0003238__en-en__original,dico_phrasis_0003238,en,en,taking on,is picking up,NEGATIVE_OTHER,3,EQUIVALENCE,0.81306636,0.81306636,0.04677477,0.07315713,0.06700177
+dico_phrasis_0003240__en-en__original,dico_phrasis_0003240,en,en,with two men,with two other people,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.39093125,0.14103393,0.35111362,0.39093125,0.11692122
+dico_phrasis_0003255__en-en__original,dico_phrasis_0003255,en,en,A black and white photo,A black and white scene,NEGATIVE_OTHER,3,BACKWARD_ENTAILMENT,0.31666595,0.2431818,0.2771466,0.31666595,0.16300566
+dico_phrasis_0003266__en-en__original,dico_phrasis_0003266,en,en,a sweater,a jacket,NEGATIVE_OTHER,3,FORWARD_ENTAILMENT,0.40005317,0.23091204,0.40005317,0.16290383,0.20613094
+dico_phrasis_0003292__en-en__original,dico_phrasis_0003292,en,en,one white,the other white,NEGATIVE_OTHER,3,FORWARD_ENTAILMENT,0.5536398,0.19012213,0.5536398,0.12161853,0.13461944
+dico_phrasis_0003315__en-en__original,dico_phrasis_0003315,en,en,on a brown chair,on a yellow chair,NEGATIVE_OTHER,3,NEGATIVE_OTHER,0.34570688,0.12064555,0.25640625,0.27724126,0.34570688

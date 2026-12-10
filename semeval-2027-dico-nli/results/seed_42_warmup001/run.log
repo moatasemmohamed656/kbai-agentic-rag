@@ -1,0 +1,18 @@
+Loading weights:   0%|          | 0/136 [00:00<?, ?it/s]Loading weights: 100%|██████████| 136/136 [00:00<00:00, 7270.18it/s]
+[transformers] [1mModernBertForSequenceClassification LOAD REPORT[0m from: answerdotai/ModernBERT-base
+Key               | Status     | 
+------------------+------------+-
+decoder.bias      | UNEXPECTED | 
+classifier.bias   | MISSING    | 
+classifier.weight | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1831.57it/s]
+Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1611.72it/s]
+epoch 1/3 train_loss=1.3871 dev_f1=0.3321 dev_soft=0.3357 dev_hard=0.2094
+epoch 2/3 train_loss=1.1050 dev_f1=0.4530 dev_soft=0.4729 dev_hard=0.3285
+epoch 3/3 train_loss=0.5877 dev_f1=0.5874 dev_soft=0.7184 dev_hard=0.5884
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.35it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00,  2.35it/s]
+RESULT_JSON {'run_name': 'optimized', 'config': {'run_name': 'optimized', 'model_name': 'answerdotai/ModernBERT-base', 'max_length': 32, 'learning_rate': 0.0001, 'per_device_train_batch_size': 16, 'gradient_accumulation_steps': 1, 'num_train_epochs': 3, 'weight_decay': 0.01, 'dropout': 0.0, 'warmup_ratio': 0.01, 'max_grad_norm': 1.0, 'seed': 42, 'precision': 'bf16', 'num_workers': 2, 'eval_batch_size': 64, 'effective_batch_size': 16}, 'runtime_seconds': 125.05, 'peak_gpu_memory_gb': 2.881, 'val_final': None, 'dev_final': {'weighted_f1': 0.5874218013549763, 'soft_cons': 0.7184115523465704, 'hard_cons': 0.5884476534296029, 'macro_f1': 0.5571985078401376, 'accuracy': 0.5878787878787879, 'total_instances': 660, 'reversible_pairs': 277, 'soft_consistent_pairs': 199, 'hard_correct_pairs': 163}, 'output_dir': 'results/optimized'}

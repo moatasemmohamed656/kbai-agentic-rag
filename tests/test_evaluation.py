@@ -133,7 +133,7 @@ def test_runner_returns_and_persists_each_mode_question_pair(tmp_path: Path) -> 
     ]
     output_path = tmp_path / "results.json"
     results = run_comparison(
-        Settings(),
+        Settings(nli_verifier_enabled=False),
         llm=FakeGemini(),
         knowledge_base=FakeKnowledgeBase(),
         questions=questions,

@@ -1,0 +1,36 @@
+{
+  "config": {
+    "dropout": 0.1,
+    "effective_batch_size": 64,
+    "eval_batch_size": 64,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 5e-05,
+    "max_grad_norm": 1.0,
+    "max_length": 32,
+    "model_name": "answerdotai/ModernBERT-base",
+    "num_train_epochs": 3,
+    "num_workers": 2,
+    "per_device_train_batch_size": 16,
+    "precision": "bf16",
+    "run_name": "baseline_warmup",
+    "seed": 42,
+    "warmup_ratio": 0.1,
+    "weight_decay": 1e-05
+  },
+  "dev_final": {
+    "accuracy": 0.6909090909090909,
+    "hard_cons": 0.6750902527075813,
+    "hard_correct_pairs": 187,
+    "macro_f1": 0.6609044276237525,
+    "reversible_pairs": 277,
+    "soft_cons": 0.779783393501805,
+    "soft_consistent_pairs": 216,
+    "total_instances": 660,
+    "weighted_f1": 0.6864071883399949
+  },
+  "output_dir": "results/baseline_warmup",
+  "peak_gpu_memory_gb": 2.881,
+  "run_name": "baseline_warmup",
+  "runtime_seconds": 93.69,
+  "val_final": null
+}

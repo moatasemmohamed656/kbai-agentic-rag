@@ -3,3 +3,8 @@ pytest
 numpy
 reportlab
 google-genai==2.9.0
+
+# NLI verifier (optional semantic support check; enabled by default).
+# The Verifier falls back to the LLM check when these are unavailable.
+transformers>=4.48
+torch>=2.2

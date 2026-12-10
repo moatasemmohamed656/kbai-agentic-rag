@@ -5,11 +5,12 @@ from pathlib import Path
 from time import perf_counter
 from typing import Any
 
+from agents.nli_verifier import ModernBertNLISupport
 from agents.retriever import SearchBackend
 from app.llm_factory import make_llm_client
 from config.settings import Settings
 from core.errors import LLMError
-from evaluation.metrics import answer_correctness, faithfulness
+from evaluation.metrics import answer_correctness, faithfulness, semantic_faithfulness
 from evaluation.modes import agentic_rag, direct_llm, traditional_rag
 from llm.client import GeminiClientProtocol
 
@@ -29,6 +30,7 @@ def run_comparison(
     knowledge_base: SearchBackend | None = None,
     questions: list[dict[str, Any]] | None = None,
     results_path: Path | None = None,
+    nli_support: Any | None = None,
 ) -> list[dict[str, Any]]:
     """Run each question in all three modes and save the results as JSON."""
     client = llm if llm is not None else make_llm_client(settings)
@@ -38,6 +40,12 @@ def run_comparison(
     if not question_set:
         raise ValueError("The evaluation question dataset is empty.")
     index = knowledge_base if knowledge_base is not None else _load_evaluation_index(settings)
+    semantic_support = nli_support
+    if semantic_support is None and settings.nli_verifier_enabled:
+        semantic_support = ModernBertNLISupport(
+            settings.nli_model_name,
+            confidence_threshold=settings.nli_confidence_threshold,
+        )
 
     runners = {
         "direct_llm": lambda item: direct_llm.run(item, settings, client),
@@ -70,6 +78,7 @@ def run_comparison(
                         {chunk.chunk_id for chunk in mode_result.evidence},
                     )
                 ),
+                "semantic_faithfulness": _semantic_metric(semantic_support, mode_name, mode_result),
                 "latency_ms": round(latency_ms, 3),
                 "agent_calls": mode_result.agent_calls,
                 "retrieval_rounds": mode_result.retrieval_rounds,
@@ -157,3 +166,13 @@ def _usage_delta(
     previous = before or {}
     delta = {key: value - previous.get(key, 0) for key, value in after.items()}
     return delta if delta else "N/A"
+
+
+def _semantic_metric(nli_support: Any | None, mode_name: str, mode_result: Any) -> dict[str, Any] | str:
+    """Compute the optional claim-level entailment metric, or report it unavailable."""
+    if mode_name == "direct_llm" or nli_support is None:
+        return "N/A"
+    try:
+        return semantic_faithfulness(nli_support, mode_result.actual, mode_result.evidence)
+    except Exception as error:
+        return {"score": "N/A", "reason": f"NLI support model unavailable: {error}"}

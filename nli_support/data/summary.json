@@ -1,0 +1,53 @@
+{
+  "seed": 42,
+  "validation_documents": [
+    "attendance_policy.txt",
+    "course_load.txt",
+    "registration_deadlines.txt",
+    "withdrawal_refunds.txt"
+  ],
+  "train": {
+    "documents": [
+      "academic_appeals.txt",
+      "academic_integrity.txt",
+      "academic_probation.txt",
+      "accommodations_policy.txt",
+      "exam_rules.txt",
+      "grading_policy.txt",
+      "graduation_requirements.txt",
+      "housing_policy.txt",
+      "international_enrollment.txt",
+      "lab_safety_policy.txt",
+      "leave_of_absence.txt",
+      "library_rules.txt",
+      "research_ethics.txt",
+      "scholarship_rules.txt",
+      "thesis_requirements.txt",
+      "tuition_payment.txt"
+    ],
+    "sentences": 220,
+    "rows": 1188,
+    "labels": {
+      "EQUIVALENCE": 440,
+      "NEGATIVE_OTHER": 432,
+      "FORWARD_ENTAILMENT": 158,
+      "BACKWARD_ENTAILMENT": 158
+    }
+  },
+  "dev": {
+    "documents": [
+      "attendance_policy.txt",
+      "course_load.txt",
+      "registration_deadlines.txt",
+      "withdrawal_refunds.txt"
+    ],
+    "sentences": 59,
+    "rows": 306,
+    "labels": {
+      "EQUIVALENCE": 118,
+      "NEGATIVE_OTHER": 124,
+      "FORWARD_ENTAILMENT": 32,
+      "BACKWARD_ENTAILMENT": 32
+    }
+  }
+}
