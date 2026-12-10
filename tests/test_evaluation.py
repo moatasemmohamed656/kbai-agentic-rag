@@ -3,11 +3,17 @@
 import json
 from pathlib import Path
 from typing import Any
+import pytest
 
 from config.settings import Settings
 from core.state import EvidenceChunk
 from evaluation.metrics import answer_correctness, faithfulness
-from evaluation.runner import MODES, _load_evaluation_index, run_comparison
+from evaluation.runner import (
+    MODES,
+    RateLimitReachedError,
+    _load_evaluation_index,
+    run_comparison,
+)
 
 
 class FakeGemini:
@@ -111,6 +117,132 @@ def test_faithfulness_rejects_unknown_citation_ids() -> None:
     assert "missing" in result["reason"]
 
 
+def test_runner_respects_max_questions(tmp_path: Path) -> None:
+    """Run only the first requested number of questions in every mode."""
+    questions = [
+        {
+            "id": "subset-1",
+            "question": "What GPA triggers academic warning?",
+            "category": "answerable",
+            "history": [],
+            "expected_answer": "A GPA below 2.00 triggers academic warning.",
+            "expected_docs": ["academic_probation.txt"],
+        },
+        {
+            "id": "subset-2",
+            "question": "How many credits must be completed in residence?",
+            "category": "answerable",
+            "history": [],
+            "expected_answer": "At least 30 credits.",
+            "expected_docs": ["graduation_requirements.txt"],
+        },
+    ]
+    results = run_comparison(
+        Settings(EVAL_MAX_QUESTIONS=1, EVAL_DELAY_SECONDS=0),
+        llm=FakeGemini(),
+        knowledge_base=FakeKnowledgeBase(),
+        questions=questions,
+        results_path=tmp_path / "results.json",
+    )
+
+    assert len(results) == len(MODES)
+    assert {item["question_id"] for item in results} == {"subset-1"}
+
+
+def test_second_runner_run_skips_completed_pairs(tmp_path: Path) -> None:
+    """Skip saved mode/question pairs instead of calling the LLM again."""
+    class CountingGemini(FakeGemini):
+        def __init__(self) -> None:
+            self.calls = 0
+
+        def generate_text(self, prompt: str, system_instruction: str | None = None) -> str:
+            self.calls += 1
+            return super().generate_text(prompt, system_instruction)
+
+        def generate_json(self, prompt: str, system_instruction: str | None = None) -> dict[str, Any]:
+            self.calls += 1
+            return super().generate_json(prompt, system_instruction)
+
+        def complete(self, prompt: str) -> str:
+            self.calls += 1
+            return super().complete(prompt)
+
+    questions = [
+        {
+            "id": "resume-1",
+            "question": "What GPA triggers academic warning?",
+            "category": "answerable",
+            "history": [],
+            "expected_answer": "A GPA below 2.00 triggers academic warning.",
+            "expected_docs": ["academic_probation.txt"],
+        },
+    ]
+    output_path = tmp_path / "results.json"
+    first = CountingGemini()
+    first_results = run_comparison(
+        Settings(EVAL_MAX_QUESTIONS=1, EVAL_DELAY_SECONDS=0),
+        llm=first,
+        knowledge_base=FakeKnowledgeBase(),
+        questions=questions,
+        results_path=output_path,
+    )
+    assert len(first_results) == len(MODES)
+    assert first.calls > 0
+
+    second = CountingGemini()
+    second_results = run_comparison(
+        Settings(EVAL_MAX_QUESTIONS=1, EVAL_DELAY_SECONDS=0),
+        llm=second,
+        knowledge_base=FakeKnowledgeBase(),
+        questions=questions,
+        results_path=output_path,
+    )
+    assert len(second_results) == len(MODES)
+    assert second.calls == 0
+
+
+def test_rate_limit_stops_run_and_keeps_saved_results(tmp_path: Path) -> None:
+    """Persist prior pairs and stop with the requested user-facing message."""
+    class RateLimitGemini(FakeGemini):
+        def generate_json(self, prompt: str, system_instruction: str | None = None) -> dict[str, Any]:
+            raise RuntimeError("429 RESOURCE_EXHAUSTED")
+
+    question = {
+        "id": "resume-limit",
+        "question": "What GPA triggers academic warning?",
+        "category": "answerable",
+        "history": [],
+        "expected_answer": "A GPA below 2.00 triggers academic warning.",
+        "expected_docs": ["academic_probation.txt"],
+    }
+    output_path = tmp_path / "results.json"
+    saved_pair = {
+        "mode": "direct_llm",
+        "question_id": "resume-limit",
+        "question": question["question"],
+        "expected": question["expected_answer"],
+        "actual": "Saved answer.",
+        "passed": True,
+        "metrics": {},
+    }
+    output_path.write_text(json.dumps([saved_pair]), encoding="utf-8")
+
+    with pytest.raises(
+        RateLimitReachedError,
+        match=r"^Rate limit reached\. Saved 1 results\. Run again later to continue\.$",
+    ):
+        run_comparison(
+            Settings(EVAL_MAX_QUESTIONS=1, EVAL_DELAY_SECONDS=0),
+            llm=RateLimitGemini(),
+            knowledge_base=FakeKnowledgeBase(),
+            questions=[question],
+            results_path=output_path,
+        )
+
+    persisted = json.loads(output_path.read_text(encoding="utf-8"))
+    assert persisted == [saved_pair]
+
+
 def test_runner_returns_and_persists_each_mode_question_pair(tmp_path: Path) -> None:
     """Run all three modes with fakes and persist one record per pair."""
     questions = [
@@ -133,7 +265,7 @@ def test_runner_returns_and_persists_each_mode_question_pair(tmp_path: Path) -> 
     ]
     output_path = tmp_path / "results.json"
     results = run_comparison(
-        Settings(),
+        Settings(EVAL_DELAY_SECONDS=0),
         llm=FakeGemini(),
         knowledge_base=FakeKnowledgeBase(),
         questions=questions,

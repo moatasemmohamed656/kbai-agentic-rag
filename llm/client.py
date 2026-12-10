@@ -52,7 +52,10 @@ class GeminiClient:
             response = self._client.models.generate_content(**request)
             text = response.text
             self._record_token_usage(getattr(response, "usage_metadata", None))
-        except Exception:
+        except Exception as error:
+            message = str(error)
+            if "429" in message or "RESOURCE_EXHAUSTED" in message.upper():
+                raise LLMError(message) from None
             raise LLMError("Gemini API request failed.") from None
         if not isinstance(text, str) or not text.strip():
             raise LLMError("Gemini API returned an empty response.")
