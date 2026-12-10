@@ -1,0 +1,1391 @@
+{
+  "version": 1,
+  "embedding_model": "kbai-hash-fallback-v1",
+  "chunk_size": 800,
+  "chunk_overlap": 100,
+  "dimension": 384,
+  "documents": {
+    "academic_appeals-4853e7ab23": {
+      "doc_id": "academic_appeals-4853e7ab23",
+      "doc_name": "academic_appeals.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\academic_appeals-4853e7ab23_academic_appeals.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.462044+00:00",
+      "error": null
+    },
+    "academic_integrity-e6b7d895d9": {
+      "doc_id": "academic_integrity-e6b7d895d9",
+      "doc_name": "academic_integrity.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\academic_integrity-e6b7d895d9_academic_integrity.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.475083+00:00",
+      "error": null
+    },
+    "academic_probation-59f9b6e454": {
+      "doc_id": "academic_probation-59f9b6e454",
+      "doc_name": "academic_probation.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\academic_probation-59f9b6e454_academic_probation.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.475083+00:00",
+      "error": null
+    },
+    "accommodations_policy-81217fed00": {
+      "doc_id": "accommodations_policy-81217fed00",
+      "doc_name": "accommodations_policy.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\accommodations_policy-81217fed00_accommodations_policy.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.491210+00:00",
+      "error": null
+    },
+    "attendance_policy-357781acaf": {
+      "doc_id": "attendance_policy-357781acaf",
+      "doc_name": "attendance_policy.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\attendance_policy-357781acaf_attendance_policy.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.491210+00:00",
+      "error": null
+    },
+    "course_load-76c24b0b37": {
+      "doc_id": "course_load-76c24b0b37",
+      "doc_name": "course_load.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\course_load-76c24b0b37_course_load.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.491210+00:00",
+      "error": null
+    },
+    "exam_rules-2efbacfa69": {
+      "doc_id": "exam_rules-2efbacfa69",
+      "doc_name": "exam_rules.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\exam_rules-2efbacfa69_exam_rules.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.508194+00:00",
+      "error": null
+    },
+    "grading_policy-27f2325c0d": {
+      "doc_id": "grading_policy-27f2325c0d",
+      "doc_name": "grading_policy.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\grading_policy-27f2325c0d_grading_policy.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.513142+00:00",
+      "error": null
+    },
+    "graduation_requirements-9462e1963c": {
+      "doc_id": "graduation_requirements-9462e1963c",
+      "doc_name": "graduation_requirements.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\graduation_requirements-9462e1963c_graduation_requirements.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.525120+00:00",
+      "error": null
+    },
+    "housing_policy-25e8e3f438": {
+      "doc_id": "housing_policy-25e8e3f438",
+      "doc_name": "housing_policy.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\housing_policy-25e8e3f438_housing_policy.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 2,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.525120+00:00",
+      "error": null
+    },
+    "international_enrollment-b391c6da98": {
+      "doc_id": "international_enrollment-b391c6da98",
+      "doc_name": "international_enrollment.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\international_enrollment-b391c6da98_international_enrollment.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.525120+00:00",
+      "error": null
+    },
+    "lab_safety_policy-205370d803": {
+      "doc_id": "lab_safety_policy-205370d803",
+      "doc_name": "lab_safety_policy.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\lab_safety_policy-205370d803_lab_safety_policy.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.547927+00:00",
+      "error": null
+    },
+    "leave_of_absence-8660fd9732": {
+      "doc_id": "leave_of_absence-8660fd9732",
+      "doc_name": "leave_of_absence.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\leave_of_absence-8660fd9732_leave_of_absence.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.557529+00:00",
+      "error": null
+    },
+    "library_rules-a841ced2ef": {
+      "doc_id": "library_rules-a841ced2ef",
+      "doc_name": "library_rules.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\library_rules-a841ced2ef_library_rules.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.561496+00:00",
+      "error": null
+    },
+    "registration_deadlines-2ea0565bce": {
+      "doc_id": "registration_deadlines-2ea0565bce",
+      "doc_name": "registration_deadlines.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\registration_deadlines-2ea0565bce_registration_deadlines.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 2,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.561496+00:00",
+      "error": null
+    },
+    "research_ethics-fc3153965b": {
+      "doc_id": "research_ethics-fc3153965b",
+      "doc_name": "research_ethics.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\research_ethics-fc3153965b_research_ethics.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.576084+00:00",
+      "error": null
+    },
+    "scholarship_rules-964ad63d16": {
+      "doc_id": "scholarship_rules-964ad63d16",
+      "doc_name": "scholarship_rules.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\scholarship_rules-964ad63d16_scholarship_rules.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.576084+00:00",
+      "error": null
+    },
+    "thesis_requirements-ccc9fc6d65": {
+      "doc_id": "thesis_requirements-ccc9fc6d65",
+      "doc_name": "thesis_requirements.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\thesis_requirements-ccc9fc6d65_thesis_requirements.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.593017+00:00",
+      "error": null
+    },
+    "tuition_payment-860a3f5a7a": {
+      "doc_id": "tuition_payment-860a3f5a7a",
+      "doc_name": "tuition_payment.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\tuition_payment-860a3f5a7a_tuition_payment.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.611363+00:00",
+      "error": null
+    },
+    "withdrawal_refunds-ac6326c15e": {
+      "doc_id": "withdrawal_refunds-ac6326c15e",
+      "doc_name": "withdrawal_refunds.txt",
+      "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\withdrawal_refunds-ac6326c15e_withdrawal_refunds.txt",
+      "file_type": "txt",
+      "status": "indexed",
+      "chunk_count": 3,
+      "page_count": 1,
+      "indexed_at": "2026-12-10T04:26:58.612000+00:00",
+      "error": null
+    }
+  },
+  "chunks": [
+    {
+      "chunk_id": "academic_appeals-4853e7ab23::p0::c0",
+      "doc_id": "academic_appeals-4853e7ab23",
+      "doc_name": "academic_appeals.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Academic Grade Appeals\n\nA student who believes a final course grade was calculated incorrectly should first contact the instructor in writing within five business days after the grade is posted. The message should identify the course, the item in dispute, and the relevant syllabus or grading evidence. The instructor should respond within five business days. A discussion with the instructor is required before a formal appeal unless the instructor is unavailable or a conflict is documented.",
+      "start_char": 0,
+      "end_char": 517,
+      "metadata": {
+        "doc_id": "academic_appeals-4853e7ab23",
+        "doc_name": "academic_appeals.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\academic_appeals-4853e7ab23_academic_appeals.txt",
+        "start_char": 0,
+        "end_char": 517
+      }
+    },
+    {
+      "chunk_id": "academic_appeals-4853e7ab23::p0::c1",
+      "doc_id": "academic_appeals-4853e7ab23",
+      "doc_name": "academic_appeals.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "s required before a formal appeal unless the instructor is unavailable or a conflict is documented.\n\nIf the issue remains unresolved, the student may submit a formal grade appeal to the department chair within 10 business days after the final grade was posted. The appeal must include the student's original work, the grading criteria, and copies of earlier correspondence. The chair reviews the materials and normally issues a decision within 15 business days. The chair may ask the instructor for a written response.",
+      "start_char": 417,
+      "end_char": 936,
+      "metadata": {
+        "doc_id": "academic_appeals-4853e7ab23",
+        "doc_name": "academic_appeals.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\academic_appeals-4853e7ab23_academic_appeals.txt",
+        "start_char": 417,
+        "end_char": 936
+      }
+    },
+    {
+      "chunk_id": "academic_appeals-4853e7ab23::p0::c2",
+      "doc_id": "academic_appeals-4853e7ab23",
+      "doc_name": "academic_appeals.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "issues a decision within 15 business days. The chair may ask the instructor for a written response.\n\nA student may appeal the chair's decision to the Academic Appeals Committee within five business days after receiving it. The committee considers procedural error, inconsistent application of published criteria, or clear evidence that the grade was recorded incorrectly. It does not re-grade work merely because the student disagrees with academic judgment. The committee sends a final written decision within 20 business days. This process is for course grades; academic integrity decisions have their own appeal route and deadline.",
+      "start_char": 836,
+      "end_char": 1470,
+      "metadata": {
+        "doc_id": "academic_appeals-4853e7ab23",
+        "doc_name": "academic_appeals.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\academic_appeals-4853e7ab23_academic_appeals.txt",
+        "start_char": 836,
+        "end_char": 1470
+      }
+    },
+    {
+      "chunk_id": "academic_integrity-e6b7d895d9::p0::c0",
+      "doc_id": "academic_integrity-e6b7d895d9",
+      "doc_name": "academic_integrity.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Academic Integrity Procedure\n\nNorthbridge University prohibits plagiarism, unauthorized collaboration, falsifying research data, impersonation, and using prohibited materials during an assessment. Instructors who suspect a violation must notify the student in writing and provide a summary of the concern within five business days. The student has five business days after notice to submit a written response or request a meeting.",
+      "start_char": 0,
+      "end_char": 454,
+      "metadata": {
+        "doc_id": "academic_integrity-e6b7d895d9",
+        "doc_name": "academic_integrity.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\academic_integrity-e6b7d895d9_academic_integrity.txt",
+        "start_char": 0,
+        "end_char": 454
+      }
+    },
+    {
+      "chunk_id": "academic_integrity-e6b7d895d9::p0::c1",
+      "doc_id": "academic_integrity-e6b7d895d9",
+      "doc_name": "academic_integrity.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "The student has five business days after notice to submit a written response or request a meeting.\n\nFor a first confirmed classroom violation, possible outcomes include a required educational exercise, a zero on the affected work, or a course-grade penalty. A serious or repeated violation may result in course failure or suspension. The Academic Integrity Officer reviews evidence and issues a written decision, normally within 15 business days after receiving the student's response. Outcomes depend on the evidence and the severity of the conduct.",
+      "start_char": 355,
+      "end_char": 906,
+      "metadata": {
+        "doc_id": "academic_integrity-e6b7d895d9",
+        "doc_name": "academic_integrity.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\academic_integrity-e6b7d895d9_academic_integrity.txt",
+        "start_char": 355,
+        "end_char": 906
+      }
+    },
+    {
+      "chunk_id": "academic_integrity-e6b7d895d9::p0::c2",
+      "doc_id": "academic_integrity-e6b7d895d9",
+      "doc_name": "academic_integrity.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "receiving the student's response. Outcomes depend on the evidence and the severity of the conduct.\n\nA student may appeal an integrity decision to the Dean of Students within 10 business days after the decision date. The appeal must identify a procedural error, new evidence, or a penalty that is substantially disproportionate. Disagreement with the result alone is not sufficient. The Dean assigns a reviewer who was not involved in the original decision and normally responds within 20 business days. Until the appeal is decided, the original course grade may remain provisional. These steps concern integrity cases; ordinary grade calculation disputes use the separate Academic Appeals procedure.",
+      "start_char": 807,
+      "end_char": 1506,
+      "metadata": {
+        "doc_id": "academic_integrity-e6b7d895d9",
+        "doc_name": "academic_integrity.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\academic_integrity-e6b7d895d9_academic_integrity.txt",
+        "start_char": 807,
+        "end_char": 1506
+      }
+    },
+    {
+      "chunk_id": "academic_probation-59f9b6e454::p0::c0",
+      "doc_id": "academic_probation-59f9b6e454",
+      "doc_name": "academic_probation.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Academic Standing and Probation\n\nAn undergraduate student whose cumulative grade-point average falls below 2.00 is placed on academic warning for the next term. If the cumulative GPA remains below 2.00 after that warning term, the student is placed on academic probation. The Registrar sends a notice to the student's university email within five business days after final grades are posted. Students on warning or probation must meet an academic adviser before registering for the next term.",
+      "start_char": 0,
+      "end_char": 516,
+      "metadata": {
+        "doc_id": "academic_probation-59f9b6e454",
+        "doc_name": "academic_probation.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\academic_probation-59f9b6e454_academic_probation.txt",
+        "start_char": 0,
+        "end_char": 516
+      }
+    },
+    {
+      "chunk_id": "academic_probation-59f9b6e454::p0::c1",
+      "doc_id": "academic_probation-59f9b6e454",
+      "doc_name": "academic_probation.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "tudents on warning or probation must meet an academic adviser before registering for the next term.\n\nTo leave probation, a student must raise the cumulative GPA to at least 2.00 and complete at least 67% of all attempted credits. The Academic Standing Committee reviews progress at the end of each autumn and spring term. A student who does not meet the minimum progress standard after two probation terms may be suspended for one term. Suspension decisions may be appealed under the Academic Appeals procedure.",
+      "start_char": 416,
+      "end_char": 928,
+      "metadata": {
+        "doc_id": "academic_probation-59f9b6e454",
+        "doc_name": "academic_probation.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\academic_probation-59f9b6e454_academic_probation.txt",
+        "start_char": 416,
+        "end_char": 928
+      }
+    },
+    {
+      "chunk_id": "academic_probation-59f9b6e454::p0::c2",
+      "doc_id": "academic_probation-59f9b6e454",
+      "doc_name": "academic_probation.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "suspended for one term. Suspension decisions may be appealed under the Academic Appeals procedure.\n\nDuring probation, a student may register for no more than 14 credits without written approval from the adviser and department chair. The student must complete a success plan within the first ten class days. A scholarship has its own renewal standard; meeting probation requirements does not automatically satisfy scholarship conditions. Students who believe illness or another serious circumstance affected their results should submit documentation to the Academic Standing Committee within ten business days of the notice.",
+      "start_char": 829,
+      "end_char": 1452,
+      "metadata": {
+        "doc_id": "academic_probation-59f9b6e454",
+        "doc_name": "academic_probation.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\academic_probation-59f9b6e454_academic_probation.txt",
+        "start_char": 829,
+        "end_char": 1452
+      }
+    },
+    {
+      "chunk_id": "accommodations_policy-81217fed00::p0::c0",
+      "doc_id": "accommodations_policy-81217fed00",
+      "doc_name": "accommodations_policy.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Accessibility Accommodations\n\nStudents seeking academic accommodations should register with the Accessibility Office and provide documentation describing the functional impact of a disability. The office reviews a complete request within ten business days. Students are encouraged to begin the process at least four weeks before classes start; an accommodation is not retroactive to assessments completed before approval.",
+      "start_char": 0,
+      "end_char": 445,
+      "metadata": {
+        "doc_id": "accommodations_policy-81217fed00",
+        "doc_name": "accommodations_policy.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\accommodations_policy-81217fed00_accommodations_policy.txt",
+        "start_char": 0,
+        "end_char": 445
+      }
+    },
+    {
+      "chunk_id": "accommodations_policy-81217fed00::p0::c1",
+      "doc_id": "accommodations_policy-81217fed00",
+      "doc_name": "accommodations_policy.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "before classes start; an accommodation is not retroactive to assessments completed before approval.\n\nFor an examination accommodation, the student must submit the exam request at least two weeks before the scheduled date. The office confirms the arrangements with the instructor and testing center. Approved arrangements may include extended time, a reduced-distraction room, or assistive technology listed in the student's letter. An instructor may not change an approved accommodation without written review by the Accessibility Office.",
+      "start_char": 345,
+      "end_char": 884,
+      "metadata": {
+        "doc_id": "accommodations_policy-81217fed00",
+        "doc_name": "accommodations_policy.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\accommodations_policy-81217fed00_accommodations_policy.txt",
+        "start_char": 345,
+        "end_char": 884
+      }
+    },
+    {
+      "chunk_id": "accommodations_policy-81217fed00::p0::c2",
+      "doc_id": "accommodations_policy-81217fed00",
+      "doc_name": "accommodations_policy.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "ructor may not change an approved accommodation without written review by the Accessibility Office.\n\nStudents should share their accommodation letter with each instructor during the first two weeks of the term and discuss how approved adjustments will work in that course. The letter does not require the student to disclose a diagnosis to instructors. Short-term illness or injury may qualify for temporary adjustments; the student should contact the office as soon as possible. Attendance accommodations do not automatically excuse every absence, and students must follow the course syllabus and attendance policy. Appeals of an accommodation decision must be submitted in writing to the Director within 15 business days of the decision.",
+      "start_char": 784,
+      "end_char": 1523,
+      "metadata": {
+        "doc_id": "accommodations_policy-81217fed00",
+        "doc_name": "accommodations_policy.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\accommodations_policy-81217fed00_accommodations_policy.txt",
+        "start_char": 784,
+        "end_char": 1523
+      }
+    },
+    {
+      "chunk_id": "attendance_policy-357781acaf::p0::c0",
+      "doc_id": "attendance_policy-357781acaf",
+      "doc_name": "attendance_policy.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Class Attendance Policy\n\nStudents are expected to attend scheduled classes and arrive ready to participate. In a course meeting three times each week, three unexcused absences may lower the final course grade by one letter. Each additional group of two unexcused absences may lower it by another letter. In a course meeting once each week, two unexcused absences may lower the grade by one letter. Instructors must explain any stricter course-specific attendance rule in the syllabus during the first week.",
+      "start_char": 0,
+      "end_char": 530,
+      "metadata": {
+        "doc_id": "attendance_policy-357781acaf",
+        "doc_name": "attendance_policy.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\attendance_policy-357781acaf_attendance_policy.txt",
+        "start_char": 0,
+        "end_char": 530
+      }
+    },
+    {
+      "chunk_id": "attendance_policy-357781acaf::p0::c1",
+      "doc_id": "attendance_policy-357781acaf",
+      "doc_name": "attendance_policy.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "rs must explain any stricter course-specific attendance rule in the syllabus during the first week.\n\nTwo late arrivals of more than ten minutes count as one absence. A student who arrives after half of a class has passed may be marked absent. Excused absences include documented illness, a university-sponsored event, jury service, or a family emergency. The student should notify the instructor within 48 hours and provide documentation within five business days when documentation is available.",
+      "start_char": 430,
+      "end_char": 927,
+      "metadata": {
+        "doc_id": "attendance_policy-357781acaf",
+        "doc_name": "attendance_policy.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\attendance_policy-357781acaf_attendance_policy.txt",
+        "start_char": 430,
+        "end_char": 927
+      }
+    },
+    {
+      "chunk_id": "attendance_policy-357781acaf::p0::c2",
+      "doc_id": "attendance_policy-357781acaf",
+      "doc_name": "attendance_policy.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "ithin 48 hours and provide documentation within five business days when documentation is available.\n\nInstructors may offer a reasonable make-up activity for an excused absence, but they are not required to repeat a lecture. Students must arrange make-up work directly with the instructor. A student who expects to miss more than five consecutive class days should contact Student Support and the Registrar because an extended absence may require a leave-of-absence request. Attendance rules do not change examination dates automatically. Students with approved disability accommodations should coordinate attendance-related adjustments through the Accessibility Office before the relevant class or assessment.",
+      "start_char": 827,
+      "end_char": 1536,
+      "metadata": {
+        "doc_id": "attendance_policy-357781acaf",
+        "doc_name": "attendance_policy.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\attendance_policy-357781acaf_attendance_policy.txt",
+        "start_char": 827,
+        "end_char": 1536
+      }
+    },
+    {
+      "chunk_id": "course_load-76c24b0b37::p0::c0",
+      "doc_id": "course_load-76c24b0b37",
+      "doc_name": "course_load.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Course Load Limits\n\nThe standard undergraduate course load at Northbridge University is 12 to 18 credits per autumn or spring term. Students enrolled in at least 12 credits are considered full-time for ordinary university enrollment purposes. A student may take fewer than 12 credits with adviser approval, but should first check scholarship, housing, and other program rules that may require full-time enrollment.",
+      "start_char": 0,
+      "end_char": 438,
+      "metadata": {
+        "doc_id": "course_load-76c24b0b37",
+        "doc_name": "course_load.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\course_load-76c24b0b37_course_load.txt",
+        "start_char": 0,
+        "end_char": 438
+      }
+    },
+    {
+      "chunk_id": "course_load-76c24b0b37::p0::c1",
+      "doc_id": "course_load-76c24b0b37",
+      "doc_name": "course_load.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "ld first check scholarship, housing, and other program rules that may require full-time enrollment.\n\nRegistration for more than 18 credits requires written approval from the student's academic adviser and department chair. The maximum permitted load is 21 credits in a term. Approval is normally granted only when the student has a cumulative GPA of at least 3.0 and no unresolved academic standing notice. The overload request must be filed before the regular registration deadline. Additional tuition may apply to credits above 18; the Billing Office publishes the rate each academic year.",
+      "start_char": 338,
+      "end_char": 930,
+      "metadata": {
+        "doc_id": "course_load-76c24b0b37",
+        "doc_name": "course_load.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\course_load-76c24b0b37_course_load.txt",
+        "start_char": 338,
+        "end_char": 930
+      }
+    },
+    {
+      "chunk_id": "course_load-76c24b0b37::p0::c2",
+      "doc_id": "course_load-76c24b0b37",
+      "doc_name": "course_load.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "al tuition may apply to credits above 18; the Billing Office publishes the rate each academic year.\n\nSummer enrollment is limited to 10 credits across all sessions unless the Dean approves an exception. Credits taken in separate summer sessions are added together for this limit. A course may have prerequisites or seat restrictions that reduce the available load. Students should check their degree audit before enrolling because repeated or withdrawn courses may not count toward the 120 credits needed for graduation. Graduate students follow the separate limits stated in their program handbook.",
+      "start_char": 830,
+      "end_char": 1429,
+      "metadata": {
+        "doc_id": "course_load-76c24b0b37",
+        "doc_name": "course_load.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\course_load-76c24b0b37_course_load.txt",
+        "start_char": 830,
+        "end_char": 1429
+      }
+    },
+    {
+      "chunk_id": "exam_rules-2efbacfa69::p0::c0",
+      "doc_id": "exam_rules-2efbacfa69",
+      "doc_name": "exam_rules.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Examination Rules\n\nStudents must bring a current Northbridge University photo identification card to every in-person final examination. A student without an ID should arrive 30 minutes early and obtain a temporary verification slip from the Registrar's desk. The standard final examination period is two hours. Students may leave only after the first 30 minutes and may not re-enter after leaving the room.",
+      "start_char": 0,
+      "end_char": 430,
+      "metadata": {
+        "doc_id": "exam_rules-2efbacfa69",
+        "doc_name": "exam_rules.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\exam_rules-2efbacfa69_exam_rules.txt",
+        "start_char": 0,
+        "end_char": 430
+      }
+    },
+    {
+      "chunk_id": "exam_rules-2efbacfa69::p0::c1",
+      "doc_id": "exam_rules-2efbacfa69",
+      "doc_name": "exam_rules.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "rs. Students may leave only after the first 30 minutes and may not re-enter after leaving the room.\n\nA basic, non-programmable calculator is permitted only when the instructor lists it on the examination notice. Phones, smart watches, earbuds, and notes are prohibited unless the instructor has issued written permission as an accommodation or course-specific aid. Bags must be placed under the seat or at the front of the room. Students should arrive 15 minutes before the scheduled start; late arrivals do not receive extra time.",
+      "start_char": 330,
+      "end_char": 862,
+      "metadata": {
+        "doc_id": "exam_rules-2efbacfa69",
+        "doc_name": "exam_rules.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\exam_rules-2efbacfa69_exam_rules.txt",
+        "start_char": 330,
+        "end_char": 862
+      }
+    },
+    {
+      "chunk_id": "exam_rules-2efbacfa69::p0::c2",
+      "doc_id": "exam_rules-2efbacfa69",
+      "doc_name": "exam_rules.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "dents should arrive 15 minutes before the scheduled start; late arrivals do not receive extra time.\n\nA student who becomes ill during an exam should notify the proctor before leaving. The proctor records the time and may refer the student to the Dean of Students for a make-up decision. A make-up examination is not automatic and may use a different question set. Requests for an exam accommodation must be approved through the Accessibility Office at least two weeks before the examination date. Suspected academic misconduct is documented by the proctor and handled under the Academic Integrity procedure. The Registrar publishes the final examination timetable at least four weeks before the examination period begins.",
+      "start_char": 762,
+      "end_char": 1483,
+      "metadata": {
+        "doc_id": "exam_rules-2efbacfa69",
+        "doc_name": "exam_rules.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\exam_rules-2efbacfa69_exam_rules.txt",
+        "start_char": 762,
+        "end_char": 1483
+      }
+    },
+    {
+      "chunk_id": "grading_policy-27f2325c0d::p0::c0",
+      "doc_id": "grading_policy-27f2325c0d",
+      "doc_name": "grading_policy.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Grading Policy\n\nNorthbridge University uses a 100-point grading scale. A grade of A requires at least 90 points, B at least 80, C at least 70, and D at least 60. A score below 60 receives F. In courses with plus and minus grades, the instructor publishes the intermediate boundaries in the syllabus before the second week of class. Final course grades are rounded to the nearest whole point only when the decimal portion is 0.50 or higher.",
+      "start_char": 0,
+      "end_char": 463,
+      "metadata": {
+        "doc_id": "grading_policy-27f2325c0d",
+        "doc_name": "grading_policy.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\grading_policy-27f2325c0d_grading_policy.txt",
+        "start_char": 0,
+        "end_char": 463
+      }
+    },
+    {
+      "chunk_id": "grading_policy-27f2325c0d::p0::c1",
+      "doc_id": "grading_policy-27f2325c0d",
+      "doc_name": "grading_policy.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "urse grades are rounded to the nearest whole point only when the decimal portion is 0.50 or higher.\n\nUndergraduate students may elect Pass/No Pass for one elective course per term. A score equivalent to C or higher is recorded as Pass; a lower score is recorded as No Pass. Pass and No Pass do not change the grade-point average, but the course credits count toward the 120-credit graduation total only when the result is Pass. Required courses cannot be taken Pass/No Pass without written approval from the department chair.",
+      "start_char": 363,
+      "end_char": 889,
+      "metadata": {
+        "doc_id": "grading_policy-27f2325c0d",
+        "doc_name": "grading_policy.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\grading_policy-27f2325c0d_grading_policy.txt",
+        "start_char": 363,
+        "end_char": 889
+      }
+    },
+    {
+      "chunk_id": "grading_policy-27f2325c0d::p0::c2",
+      "doc_id": "grading_policy-27f2325c0d",
+      "doc_name": "grading_policy.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": ". Required courses cannot be taken Pass/No Pass without written approval from the department chair.\n\nAn Incomplete may be granted when serious circumstances prevent completion of a small portion of coursework. The student and instructor must file a completion plan before grades are due. All missing work must be submitted within 30 calendar days after the term ends; otherwise the Incomplete converts to F. Grade disputes follow the separate Academic Appeals procedure. Instructors must post final grades within seven calendar days after the final examination period. Students should check the portal and contact the instructor promptly about a missing grade.",
+      "start_char": 789,
+      "end_char": 1449,
+      "metadata": {
+        "doc_id": "grading_policy-27f2325c0d",
+        "doc_name": "grading_policy.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\grading_policy-27f2325c0d_grading_policy.txt",
+        "start_char": 789,
+        "end_char": 1449
+      }
+    },
+    {
+      "chunk_id": "graduation_requirements-9462e1963c::p0::c0",
+      "doc_id": "graduation_requirements-9462e1963c",
+      "doc_name": "graduation_requirements.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Undergraduate Graduation Requirements\n\nTo earn a Northbridge University bachelor's degree, a student must complete at least 120 approved credits, maintain a cumulative GPA of 2.00 or higher, and complete at least 30 credits in residence at Northbridge. At least 45 credits must be at the upper-division level. Some majors require additional courses or a higher GPA, as stated in the current degree audit. Transfer credits count only after the Registrar evaluates the official transcript.",
+      "start_char": 0,
+      "end_char": 511,
+      "metadata": {
+        "doc_id": "graduation_requirements-9462e1963c",
+        "doc_name": "graduation_requirements.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\graduation_requirements-9462e1963c_graduation_requirements.txt",
+        "start_char": 0,
+        "end_char": 511
+      }
+    },
+    {
+      "chunk_id": "graduation_requirements-9462e1963c::p0::c1",
+      "doc_id": "graduation_requirements-9462e1963c",
+      "doc_name": "graduation_requirements.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "nt degree audit. Transfer credits count only after the Registrar evaluates the official transcript.\n\nStudents planning to graduate in May must submit an online graduation petition by February 1. Students planning to graduate in December must submit the petition by October 1. A late petition may be reviewed if space permits, but the university does not guarantee that the student's name will appear in the printed program. The petition is required even if the student has already met every academic requirement.",
+      "start_char": 411,
+      "end_char": 924,
+      "metadata": {
+        "doc_id": "graduation_requirements-9462e1963c",
+        "doc_name": "graduation_requirements.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\graduation_requirements-9462e1963c_graduation_requirements.txt",
+        "start_char": 411,
+        "end_char": 924
+      }
+    },
+    {
+      "chunk_id": "graduation_requirements-9462e1963c::p0::c2",
+      "doc_id": "graduation_requirements-9462e1963c",
+      "doc_name": "graduation_requirements.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "d program. The petition is required even if the student has already met every academic requirement.\n\nThe Registrar performs a final degree audit after grades are posted. Students should check the audit at least one term before their expected completion date and resolve missing transfer records or substitutions with the department. A course marked No Pass does not count toward the 120-credit total. An approved thesis may supply six credits but does not replace the 30-credit residency minimum. Diplomas are mailed within eight weeks after the degree is formally awarded.",
+      "start_char": 824,
+      "end_char": 1397,
+      "metadata": {
+        "doc_id": "graduation_requirements-9462e1963c",
+        "doc_name": "graduation_requirements.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\graduation_requirements-9462e1963c_graduation_requirements.txt",
+        "start_char": 824,
+        "end_char": 1397
+      }
+    },
+    {
+      "chunk_id": "housing_policy-25e8e3f438::p0::c0",
+      "doc_id": "housing_policy-25e8e3f438",
+      "doc_name": "housing_policy.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Residence Hall Policy\n\nStudents applying for a Northbridge University residence hall must pay a $300 housing deposit by June 1. The deposit is credited to the first housing bill for students who move in. A student who cancels a confirmed room by June 30 receives the full deposit back. Cancellations received from July 1 through July 15 receive a $150 refund; cancellations after July 15 forfeit the deposit unless the Housing Director approves an exception for documented hardship.\n\nAutumn residence halls open at 9:00 a.m. on August 28. Students must check in by 8:00 p.m. on September 1 or notify Housing in writing. The standard contract covers ten months and ends at noon on June 15. Students may not transfer a room contract to another person without written approval.",
+      "start_char": 0,
+      "end_char": 798,
+      "metadata": {
+        "doc_id": "housing_policy-25e8e3f438",
+        "doc_name": "housing_policy.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\housing_policy-25e8e3f438_housing_policy.txt",
+        "start_char": 0,
+        "end_char": 798
+      }
+    },
+    {
+      "chunk_id": "housing_policy-25e8e3f438::p0::c1",
+      "doc_id": "housing_policy-25e8e3f438",
+      "doc_name": "housing_policy.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "n on June 15. Students may not transfer a room contract to another person without written approval.\n\nHousing charges are billed separately from tuition. The first monthly installment is due September 1, and later installments are due on the first day of each month. Quiet hours run from 10:00 p.m. to 8:00 a.m. Sunday through Thursday and midnight to 9:00 a.m. on Friday and Saturday. Overnight guests may stay no more than three nights in any seven-day period and must be registered at the front desk. Students who withdraw from the university should contact Housing directly; the tuition refund schedule does not determine housing refunds.",
+      "start_char": 698,
+      "end_char": 1339,
+      "metadata": {
+        "doc_id": "housing_policy-25e8e3f438",
+        "doc_name": "housing_policy.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\housing_policy-25e8e3f438_housing_policy.txt",
+        "start_char": 698,
+        "end_char": 1339
+      }
+    },
+    {
+      "chunk_id": "international_enrollment-b391c6da98::p0::c0",
+      "doc_id": "international_enrollment-b391c6da98",
+      "doc_name": "international_enrollment.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University International Student Enrollment Guidance\n\nFor university enrollment records, an international undergraduate student is expected to register for at least 12 credits in each autumn and spring term. No more than 3 online credits may be counted toward that 12-credit institutional full-time minimum. The university's rule is an academic enrollment policy and does not replace advice from a qualified immigration professional or a government authority.",
+      "start_char": 0,
+      "end_char": 472,
+      "metadata": {
+        "doc_id": "international_enrollment-b391c6da98",
+        "doc_name": "international_enrollment.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\international_enrollment-b391c6da98_international_enrollment.txt",
+        "start_char": 0,
+        "end_char": 472
+      }
+    },
+    {
+      "chunk_id": "international_enrollment-b391c6da98::p0::c1",
+      "doc_id": "international_enrollment-b391c6da98",
+      "doc_name": "international_enrollment.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "cy and does not replace advice from a qualified immigration professional or a government authority.\n\nAn international student who needs to drop below 12 credits must speak with the International Student Office before changing registration. The office reviews documented medical, academic, or other permitted circumstances and provides written guidance. Approval must be recorded before the student drops a course; asking after the change may not resolve a status concern. Students should allow five business days for routine enrollment reviews.",
+      "start_char": 372,
+      "end_char": 917,
+      "metadata": {
+        "doc_id": "international_enrollment-b391c6da98",
+        "doc_name": "international_enrollment.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\international_enrollment-b391c6da98_international_enrollment.txt",
+        "start_char": 372,
+        "end_char": 917
+      }
+    },
+    {
+      "chunk_id": "international_enrollment-b391c6da98::p0::c2",
+      "doc_id": "international_enrollment-b391c6da98",
+      "doc_name": "international_enrollment.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "resolve a status concern. Students should allow five business days for routine enrollment reviews.\n\nStudents must keep their local address and contact information current in the student portal and update it within 10 calendar days after a change. The International Student Office holds a group orientation during the week before autumn classes begin. Students should bring their university ID and current enrollment confirmation. Questions about minimum credits should specify whether the student is an international undergraduate because general course-load rules may not answer every international enrollment question. The office cannot promise an outcome from an external immigration agency.",
+      "start_char": 818,
+      "end_char": 1512,
+      "metadata": {
+        "doc_id": "international_enrollment-b391c6da98",
+        "doc_name": "international_enrollment.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\international_enrollment-b391c6da98_international_enrollment.txt",
+        "start_char": 818,
+        "end_char": 1512
+      }
+    },
+    {
+      "chunk_id": "lab_safety_policy-205370d803::p0::c0",
+      "doc_id": "lab_safety_policy-205370d803",
+      "doc_name": "lab_safety_policy.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Teaching Laboratory Safety\n\nAnyone entering a Northbridge University teaching laboratory must complete the online safety orientation before handling equipment or materials. Students must wear closed-toe shoes, long trousers, and protective eyewear whenever the posted room sign requires them. Food, drinks, cosmetics, and headphones are prohibited in laboratory work areas. Long hair must be tied back near open flames or moving equipment.",
+      "start_char": 0,
+      "end_char": 463,
+      "metadata": {
+        "doc_id": "lab_safety_policy-205370d803",
+        "doc_name": "lab_safety_policy.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\lab_safety_policy-205370d803_lab_safety_policy.txt",
+        "start_char": 0,
+        "end_char": 463
+      }
+    },
+    {
+      "chunk_id": "lab_safety_policy-205370d803::p0::c1",
+      "doc_id": "lab_safety_policy-205370d803",
+      "doc_name": "lab_safety_policy.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "hibited in laboratory work areas. Long hair must be tied back near open flames or moving equipment.\n\nLaboratory instructors provide task-specific instructions and identify the correct protective equipment. Students may not work alone after 8:00 p.m. or use equipment without documented training. Chemicals must remain labeled and may not be poured into a sink unless the instructor gives written direction. Broken glass goes into the marked rigid container, not ordinary waste.",
+      "start_char": 363,
+      "end_char": 841,
+      "metadata": {
+        "doc_id": "lab_safety_policy-205370d803",
+        "doc_name": "lab_safety_policy.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\lab_safety_policy-205370d803_lab_safety_policy.txt",
+        "start_char": 363,
+        "end_char": 841
+      }
+    },
+    {
+      "chunk_id": "lab_safety_policy-205370d803::p0::c2",
+      "doc_id": "lab_safety_policy-205370d803",
+      "doc_name": "lab_safety_policy.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "tor gives written direction. Broken glass goes into the marked rigid container, not ordinary waste.\n\nAn accident, spill, exposure, or equipment failure must be reported to the instructor immediately and entered in the incident log before the student leaves the room. For an urgent injury, call campus safety at extension 2222. The laboratory supervisor must submit an incident report to Environmental Health and Safety within 24 hours. Students who ignore a safety instruction may be removed from the laboratory and referred to the department chair. Re-entry after a serious incident requires completion of any assigned retraining.",
+      "start_char": 741,
+      "end_char": 1372,
+      "metadata": {
+        "doc_id": "lab_safety_policy-205370d803",
+        "doc_name": "lab_safety_policy.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\lab_safety_policy-205370d803_lab_safety_policy.txt",
+        "start_char": 741,
+        "end_char": 1372
+      }
+    },
+    {
+      "chunk_id": "leave_of_absence-8660fd9732::p0::c0",
+      "doc_id": "leave_of_absence-8660fd9732",
+      "doc_name": "leave_of_absence.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Leave of Absence Rules\n\nAn enrolled student may request a leave of absence for medical, family, military, or other serious personal reasons. The request should be submitted to the Registrar at least 30 calendar days before the next term begins. A student who has an emergency may submit the form later and explain the delay, but approval is not automatic. A leave may cover up to two consecutive academic terms. Additional time requires a new petition to the Dean of Students.",
+      "start_char": 0,
+      "end_char": 500,
+      "metadata": {
+        "doc_id": "leave_of_absence-8660fd9732",
+        "doc_name": "leave_of_absence.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\leave_of_absence-8660fd9732_leave_of_absence.txt",
+        "start_char": 0,
+        "end_char": 500
+      }
+    },
+    {
+      "chunk_id": "leave_of_absence-8660fd9732::p0::c1",
+      "doc_id": "leave_of_absence-8660fd9732",
+      "doc_name": "leave_of_absence.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "to two consecutive academic terms. Additional time requires a new petition to the Dean of Students.\n\nStudents must meet with Financial Aid, Housing, and their academic adviser before the leave is finalized because each office applies separate rules to scholarships, residence contracts, and course plans. A leave does not itself cancel tuition charges; the withdrawal and refund schedule determines any tuition adjustment. The university sends an approval or denial within ten business days after receiving a complete request.",
+      "start_char": 400,
+      "end_char": 927,
+      "metadata": {
+        "doc_id": "leave_of_absence-8660fd9732",
+        "doc_name": "leave_of_absence.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\leave_of_absence-8660fd9732_leave_of_absence.txt",
+        "start_char": 400,
+        "end_char": 927
+      }
+    },
+    {
+      "chunk_id": "leave_of_absence-8660fd9732::p0::c2",
+      "doc_id": "leave_of_absence-8660fd9732",
+      "doc_name": "leave_of_absence.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "university sends an approval or denial within ten business days after receiving a complete request.\n\nTo return, a student must notify the Registrar at least 30 calendar days before the intended term and clear any outstanding account holds. Medical leaves may require a brief fitness-to-return statement from a qualified provider. A student who does not return by the approved date must request an extension or apply for readmission. Credits earned elsewhere during a leave require prior approval to count toward the Northbridge degree. The Registrar records the approved leave dates on the student's academic file.",
+      "start_char": 827,
+      "end_char": 1441,
+      "metadata": {
+        "doc_id": "leave_of_absence-8660fd9732",
+        "doc_name": "leave_of_absence.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\leave_of_absence-8660fd9732_leave_of_absence.txt",
+        "start_char": 827,
+        "end_char": 1441
+      }
+    },
+    {
+      "chunk_id": "library_rules-a841ced2ef::p0::c0",
+      "doc_id": "library_rules-a841ced2ef",
+      "doc_name": "library_rules.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Library Borrowing Rules\n\nNorthbridge University students may borrow most circulating books for 21 calendar days. A student may renew a book twice, provided no other borrower has placed a hold. Each renewal adds another 21 days. Faculty members may borrow circulating books for 60 days, while staff members receive a 30-day loan. Course-reserve materials have shorter loan periods printed on the item record and cannot be renewed online.",
+      "start_char": 0,
+      "end_char": 460,
+      "metadata": {
+        "doc_id": "library_rules-a841ced2ef",
+        "doc_name": "library_rules.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\library_rules-a841ced2ef_library_rules.txt",
+        "start_char": 0,
+        "end_char": 460
+      }
+    },
+    {
+      "chunk_id": "library_rules-a841ced2ef::p0::c1",
+      "doc_id": "library_rules-a841ced2ef",
+      "doc_name": "library_rules.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "eserve materials have shorter loan periods printed on the item record and cannot be renewed online.\n\nAn overdue circulating book accrues a fine of $0.25 per day, up to a maximum of $14 per item. Course-reserve items accrue a $1.00 fine for each hour overdue, up to $20. The library blocks new borrowing when a student's total unpaid fines reach $25. Returning the item stops further fines, but does not erase the existing balance. Lost books are charged the replacement cost plus a $15 processing fee; the processing fee is waived if the item is returned before a replacement order is placed.",
+      "start_char": 360,
+      "end_char": 953,
+      "metadata": {
+        "doc_id": "library_rules-a841ced2ef",
+        "doc_name": "library_rules.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\library_rules-a841ced2ef_library_rules.txt",
+        "start_char": 360,
+        "end_char": 953
+      }
+    },
+    {
+      "chunk_id": "library_rules-a841ced2ef::p0::c2",
+      "doc_id": "library_rules-a841ced2ef",
+      "doc_name": "library_rules.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "ing fee; the processing fee is waived if the item is returned before a replacement order is placed.\n\nBooks may be returned to the library desk or an official campus return box. A receipt should be kept until the online account shows the return. Interlibrary loans follow the lending institution's due date, not the standard 21-day period. Students can appeal a fine within 30 days by submitting a written explanation to the Library Circulation Office. Library fines are separate from tuition and housing charges.",
+      "start_char": 853,
+      "end_char": 1365,
+      "metadata": {
+        "doc_id": "library_rules-a841ced2ef",
+        "doc_name": "library_rules.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\library_rules-a841ced2ef_library_rules.txt",
+        "start_char": 853,
+        "end_char": 1365
+      }
+    },
+    {
+      "chunk_id": "registration_deadlines-2ea0565bce::p0::c0",
+      "doc_id": "registration_deadlines-2ea0565bce",
+      "doc_name": "registration_deadlines.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Registration Deadlines\n\nNorthbridge University opens autumn registration on July 1. Students must submit their course selections by August 20 at 5:00 p.m. to avoid a late fee. Late registration is available from August 21 through September 3 and costs $75. The registration portal closes at 11:59 p.m. on September 3; after that time, students need written permission from the Registrar to add a course. Autumn classes begin September 1, but students who register late are responsible for work assigned before their enrollment is confirmed.\n\nSpring registration opens on November 15. The regular deadline is January 10 at 5:00 p.m. Late registration runs from January 11 through January 24 and carries the same $75 fee. The spring portal closes at 11:59 p.m. on January 24.",
+      "start_char": 0,
+      "end_char": 797,
+      "metadata": {
+        "doc_id": "registration_deadlines-2ea0565bce",
+        "doc_name": "registration_deadlines.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\registration_deadlines-2ea0565bce_registration_deadlines.txt",
+        "start_char": 0,
+        "end_char": 797
+      }
+    },
+    {
+      "chunk_id": "registration_deadlines-2ea0565bce::p0::c1",
+      "doc_id": "registration_deadlines-2ea0565bce",
+      "doc_name": "registration_deadlines.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "ough January 24 and carries the same $75 fee. The spring portal closes at 11:59 p.m. on January 24.\n\nThe add/drop period lasts through September 3 in autumn and January 24 in spring. Courses dropped by the applicable deadline do not appear on the academic transcript. A student who cannot access the portal should email the Registrar before the deadline; the timestamp of that message is used to establish when help was requested. Email does not itself enroll the student. Departments may set earlier internal deadlines for courses with limited seats, and students should check those course notices. Registration deadlines do not change automatically for weekends or holidays; the dates above remain in force unless the Registrar publishes a written revision.",
+      "start_char": 697,
+      "end_char": 1456,
+      "metadata": {
+        "doc_id": "registration_deadlines-2ea0565bce",
+        "doc_name": "registration_deadlines.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\registration_deadlines-2ea0565bce_registration_deadlines.txt",
+        "start_char": 697,
+        "end_char": 1456
+      }
+    },
+    {
+      "chunk_id": "research_ethics-fc3153965b::p0::c0",
+      "doc_id": "research_ethics-fc3153965b",
+      "doc_name": "research_ethics.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Research Ethics and Data Handling\n\nNorthbridge University students and staff must obtain written approval from the Research Ethics Committee before beginning a project that collects information from human participants. A complete application should be filed at least 15 business days before the planned start date. The committee may request revisions, and the project may not recruit participants or collect identifiable responses while review is pending. Classroom exercises that do not collect or retain participant data may qualify for an exemption, but the committee must confirm the exemption in writing.",
+      "start_char": 0,
+      "end_char": 633,
+      "metadata": {
+        "doc_id": "research_ethics-fc3153965b",
+        "doc_name": "research_ethics.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\research_ethics-fc3153965b_research_ethics.txt",
+        "start_char": 0,
+        "end_char": 633
+      }
+    },
+    {
+      "chunk_id": "research_ethics-fc3153965b::p0::c1",
+      "doc_id": "research_ethics-fc3153965b",
+      "doc_name": "research_ethics.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "icipant data may qualify for an exemption, but the committee must confirm the exemption in writing.\n\nResearchers must explain the purpose of the project, foreseeable risks, data access, and withdrawal process in plain language. Consent forms must state how to contact the project supervisor. Names and contact details should be stored separately from research responses whenever practical. Access to identifiable project files is limited to approved team members.",
+      "start_char": 533,
+      "end_char": 997,
+      "metadata": {
+        "doc_id": "research_ethics-fc3153965b",
+        "doc_name": "research_ethics.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\research_ethics-fc3153965b_research_ethics.txt",
+        "start_char": 533,
+        "end_char": 997
+      }
+    },
+    {
+      "chunk_id": "research_ethics-fc3153965b::p0::c2",
+      "doc_id": "research_ethics-fc3153965b",
+      "doc_name": "research_ethics.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "onses whenever practical. Access to identifiable project files is limited to approved team members.\n\nResearch records must be retained for five years after the final report is submitted, then securely deleted unless a longer period is required by a funded agreement. A suspected data loss or unauthorized access must be reported to the Research Office within 24 hours. Students must include their faculty adviser on the application. Ethics approval does not certify the scientific quality of a project and does not replace laboratory safety training where that is required.",
+      "start_char": 897,
+      "end_char": 1470,
+      "metadata": {
+        "doc_id": "research_ethics-fc3153965b",
+        "doc_name": "research_ethics.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\research_ethics-fc3153965b_research_ethics.txt",
+        "start_char": 897,
+        "end_char": 1470
+      }
+    },
+    {
+      "chunk_id": "scholarship_rules-964ad63d16::p0::c0",
+      "doc_id": "scholarship_rules-964ad63d16",
+      "doc_name": "scholarship_rules.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Merit Scholarship Rules\n\nThe Northbridge Merit Scholarship provides $4,000 toward tuition for one academic year. New applicants must have a cumulative high-school or university grade-point average of at least 3.2 on a 4.0 scale and submit the online application by March 15. The scholarship committee publishes decisions by May 1. Applications received after March 15 are considered only if funds remain, and late consideration is not guaranteed.",
+      "start_char": 0,
+      "end_char": 470,
+      "metadata": {
+        "doc_id": "scholarship_rules-964ad63d16",
+        "doc_name": "scholarship_rules.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\scholarship_rules-964ad63d16_scholarship_rules.txt",
+        "start_char": 0,
+        "end_char": 470
+      }
+    },
+    {
+      "chunk_id": "scholarship_rules-964ad63d16::p0::c1",
+      "doc_id": "scholarship_rules-964ad63d16",
+      "doc_name": "scholarship_rules.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "eived after March 15 are considered only if funds remain, and late consideration is not guaranteed.\n\nTo renew the award, a student must maintain a university cumulative GPA of at least 3.0 and complete at least 12 credits in each autumn and spring term. A student who earns fewer than 12 credits because of an approved medical leave may request one term of renewal review; approval is decided by the Financial Aid Committee. Summer credits do not replace the 12-credit autumn or spring requirement.",
+      "start_char": 370,
+      "end_char": 869,
+      "metadata": {
+        "doc_id": "scholarship_rules-964ad63d16",
+        "doc_name": "scholarship_rules.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\scholarship_rules-964ad63d16_scholarship_rules.txt",
+        "start_char": 370,
+        "end_char": 869
+      }
+    },
+    {
+      "chunk_id": "scholarship_rules-964ad63d16::p0::c2",
+      "doc_id": "scholarship_rules-964ad63d16",
+      "doc_name": "scholarship_rules.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "Financial Aid Committee. Summer credits do not replace the 12-credit autumn or spring requirement.\n\nThe award is divided equally between autumn and spring tuition bills. It cannot be converted to cash, applied to housing, or carried into a later academic year. Students must report any other tuition-only award that would cause total tuition grants to exceed billed tuition. A student placed on academic probation is not automatically removed from the scholarship, but renewal still requires the 3.0 GPA and completed-credit standards. Questions about eligibility must be sent to the Scholarship Office by February 15 so applicants have time to correct missing materials.",
+      "start_char": 770,
+      "end_char": 1441,
+      "metadata": {
+        "doc_id": "scholarship_rules-964ad63d16",
+        "doc_name": "scholarship_rules.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\scholarship_rules-964ad63d16_scholarship_rules.txt",
+        "start_char": 770,
+        "end_char": 1441
+      }
+    },
+    {
+      "chunk_id": "thesis_requirements-ccc9fc6d65::p0::c0",
+      "doc_id": "thesis_requirements-ccc9fc6d65",
+      "doc_name": "thesis_requirements.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Undergraduate Thesis Requirements\n\nAn undergraduate thesis at Northbridge University is a six-credit project completed across two consecutive terms. Before beginning research, a student must identify a faculty adviser and submit a two-page proposal to the department. The department must approve the proposal by January 15 for a thesis defended in the spring. A student may not collect participant data before receiving any required research ethics approval.",
+      "start_char": 0,
+      "end_char": 482,
+      "metadata": {
+        "doc_id": "thesis_requirements-ccc9fc6d65",
+        "doc_name": "thesis_requirements.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\thesis_requirements-ccc9fc6d65_thesis_requirements.txt",
+        "start_char": 0,
+        "end_char": 482
+      }
+    },
+    {
+      "chunk_id": "thesis_requirements-ccc9fc6d65::p0::c1",
+      "doc_id": "thesis_requirements-ccc9fc6d65",
+      "doc_name": "thesis_requirements.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "A student may not collect participant data before receiving any required research ethics approval.\n\nThe final thesis draft is due to the adviser by May 1. The adviser may require revisions, but the final approved document must be uploaded to the Academic Repository by May 10. Each candidate must give an oral defense no later than May 20. The defense committee contains three faculty members, including the adviser, and the student must receive approval from at least two members. A failed defense may be repeated once, by May 30, if the committee grants permission.",
+      "start_char": 383,
+      "end_char": 951,
+      "metadata": {
+        "doc_id": "thesis_requirements-ccc9fc6d65",
+        "doc_name": "thesis_requirements.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\thesis_requirements-ccc9fc6d65_thesis_requirements.txt",
+        "start_char": 383,
+        "end_char": 951
+      }
+    },
+    {
+      "chunk_id": "thesis_requirements-ccc9fc6d65::p0::c2",
+      "doc_id": "thesis_requirements-ccc9fc6d65",
+      "doc_name": "thesis_requirements.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "two members. A failed defense may be repeated once, by May 30, if the committee grants permission.\n\nThe thesis must include an abstract of no more than 300 words, a bibliography, page numbers, and a signed originality statement. Departments may publish additional formatting requirements, but they cannot waive the proposal, final draft, or defense dates without written approval from the Dean of Undergraduate Studies. Students who miss a deadline should contact the department immediately; an extension is not automatic. Thesis credits count toward the 120 credits required for graduation, but they do not replace the university's 30-credit residency requirement.",
+      "start_char": 852,
+      "end_char": 1517,
+      "metadata": {
+        "doc_id": "thesis_requirements-ccc9fc6d65",
+        "doc_name": "thesis_requirements.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\thesis_requirements-ccc9fc6d65_thesis_requirements.txt",
+        "start_char": 852,
+        "end_char": 1517
+      }
+    },
+    {
+      "chunk_id": "tuition_payment-860a3f5a7a::p0::c0",
+      "doc_id": "tuition_payment-860a3f5a7a",
+      "doc_name": "tuition_payment.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Tuition Payment Dates and Plans\n\nAutumn tuition and mandatory university fees are due September 10. Spring tuition and fees are due January 20. The Billing Office posts each student's statement at least 30 days before the due date. A student who has not paid by the due date and has no approved payment plan is charged a late fee of 1.5% of the unpaid balance for each month or part of a month that the balance remains outstanding.",
+      "start_char": 0,
+      "end_char": 455,
+      "metadata": {
+        "doc_id": "tuition_payment-860a3f5a7a",
+        "doc_name": "tuition_payment.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\tuition_payment-860a3f5a7a_tuition_payment.txt",
+        "start_char": 0,
+        "end_char": 455
+      }
+    },
+    {
+      "chunk_id": "tuition_payment-860a3f5a7a::p0::c1",
+      "doc_id": "tuition_payment-860a3f5a7a",
+      "doc_name": "tuition_payment.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "1.5% of the unpaid balance for each month or part of a month that the balance remains outstanding.\n\nStudents may request a four-installment payment plan for a term. The plan divides the billed balance into four equal payments due on the first day of each month, beginning September 1 for autumn or January 1 for spring. A $40 enrollment fee is charged once per term. The plan request and first installment must be submitted before the term's tuition due date. A missed installment may cancel the plan and restore the standard late fee.",
+      "start_char": 356,
+      "end_char": 892,
+      "metadata": {
+        "doc_id": "tuition_payment-860a3f5a7a",
+        "doc_name": "tuition_payment.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\tuition_payment-860a3f5a7a_tuition_payment.txt",
+        "start_char": 356,
+        "end_char": 892
+      }
+    },
+    {
+      "chunk_id": "tuition_payment-860a3f5a7a::p0::c2",
+      "doc_id": "tuition_payment-860a3f5a7a",
+      "doc_name": "tuition_payment.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "erm's tuition due date. A missed installment may cancel the plan and restore the standard late fee.\n\nScholarship awards are credited to tuition before the remaining balance is divided into installments. Housing and library charges are not tuition and may be billed separately. Students who anticipate difficulty paying should contact Student Accounts at least five business days before the due date. A pending financial-aid application does not pause a bill automatically; students must obtain written confirmation of any extension. Payments made by bank transfer may take three business days to appear in the student portal.",
+      "start_char": 792,
+      "end_char": 1417,
+      "metadata": {
+        "doc_id": "tuition_payment-860a3f5a7a",
+        "doc_name": "tuition_payment.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\tuition_payment-860a3f5a7a_tuition_payment.txt",
+        "start_char": 792,
+        "end_char": 1417
+      }
+    },
+    {
+      "chunk_id": "withdrawal_refunds-ac6326c15e::p0::c0",
+      "doc_id": "withdrawal_refunds-ac6326c15e",
+      "doc_name": "withdrawal_refunds.txt",
+      "page": null,
+      "chunk_index": 0,
+      "text": "Northbridge University Withdrawal and Tuition Refund Schedule\n\nThe autumn term begins September 1. A student who withdraws from all courses by 11:59 p.m. on September 10 receives a 100% refund of tuition charges. A withdrawal submitted from September 11 through September 17 receives a 75% tuition refund. A withdrawal submitted from September 18 through September 24 receives a 50% tuition refund. Withdrawals submitted after September 24 receive no tuition refund. The Registrar records the timestamp when the completed withdrawal form is received; speaking with an adviser does not complete the withdrawal.",
+      "start_char": 0,
+      "end_char": 610,
+      "metadata": {
+        "doc_id": "withdrawal_refunds-ac6326c15e",
+        "doc_name": "withdrawal_refunds.txt",
+        "page": null,
+        "chunk_index": 0,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\withdrawal_refunds-ac6326c15e_withdrawal_refunds.txt",
+        "start_char": 0,
+        "end_char": 610
+      }
+    },
+    {
+      "chunk_id": "withdrawal_refunds-ac6326c15e::p0::c1",
+      "doc_id": "withdrawal_refunds-ac6326c15e",
+      "doc_name": "withdrawal_refunds.txt",
+      "page": null,
+      "chunk_index": 1,
+      "text": "e completed withdrawal form is received; speaking with an adviser does not complete the withdrawal.\n\nFor spring term, the first day of classes is January 15. The corresponding 100%, 75%, and 50% refund deadlines are January 24, January 31, and February 7. A request received after February 7 receives no tuition refund.\n\nRefunds apply to tuition only. Housing, meal, laboratory, and library charges are governed by their own schedules and may not be refunded at the same percentage. A student who drops one course but remains enrolled is subject to the course-change rules, not this full-withdrawal schedule. Financial aid may be recalculated after withdrawal, so the amount a student owes can differ from the tuition refund. The Billing Office posts approved refunds to the original payment method",
+      "start_char": 510,
+      "end_char": 1308,
+      "metadata": {
+        "doc_id": "withdrawal_refunds-ac6326c15e",
+        "doc_name": "withdrawal_refunds.txt",
+        "page": null,
+        "chunk_index": 1,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\withdrawal_refunds-ac6326c15e_withdrawal_refunds.txt",
+        "start_char": 510,
+        "end_char": 1308
+      }
+    },
+    {
+      "chunk_id": "withdrawal_refunds-ac6326c15e::p0::c2",
+      "doc_id": "withdrawal_refunds-ac6326c15e",
+      "doc_name": "withdrawal_refunds.txt",
+      "page": null,
+      "chunk_index": 2,
+      "text": "er from the tuition refund. The Billing Office posts approved refunds to the original payment method within 15 business days. Students should keep the confirmation email as proof of the recorded date.",
+      "start_char": 1208,
+      "end_char": 1408,
+      "metadata": {
+        "doc_id": "withdrawal_refunds-ac6326c15e",
+        "doc_name": "withdrawal_refunds.txt",
+        "page": null,
+        "chunk_index": 2,
+        "file_type": "txt",
+        "source_path": "C:\\kbai-agentic-rag\\data\\eval\\knowledge_base\\raw_documents\\withdrawal_refunds-ac6326c15e_withdrawal_refunds.txt",
+        "start_char": 1208,
+        "end_char": 1408
+      }
+    }
+  ]
+}

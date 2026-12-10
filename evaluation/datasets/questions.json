@@ -1,1 +1,203 @@
-[]
+[
+  {
+    "id": "q01",
+    "question": "When does autumn registration close?",
+    "category": "answerable",
+    "history": [],
+    "expected_answer": "The autumn registration portal closes at 11:59 p.m. on September 3.",
+    "expected_docs": ["registration_deadlines.txt"]
+  },
+  {
+    "id": "q02",
+    "question": "What percentage of tuition is refunded for an autumn withdrawal on September 15?",
+    "category": "answerable",
+    "history": [],
+    "expected_answer": "A withdrawal from September 11 through September 17 receives a 75% tuition refund.",
+    "expected_docs": ["withdrawal_refunds.txt"]
+  },
+  {
+    "id": "q03",
+    "question": "What is the minimum GPA required to renew a Merit Scholarship?",
+    "category": "answerable",
+    "history": [],
+    "expected_answer": "A cumulative university GPA of at least 3.0 is required for renewal.",
+    "expected_docs": ["scholarship_rules.txt"]
+  },
+  {
+    "id": "q04",
+    "question": "How many days does a student have to submit a thesis proposal for a spring defense?",
+    "category": "answerable",
+    "history": [],
+    "expected_answer": "The department must approve the proposal by January 15.",
+    "expected_docs": ["thesis_requirements.txt"]
+  },
+  {
+    "id": "q05",
+    "question": "How many unexcused absences may lower a grade by one letter in a class meeting three times weekly?",
+    "category": "answerable",
+    "history": [],
+    "expected_answer": "Three unexcused absences may lower the final grade by one letter.",
+    "expected_docs": ["attendance_policy.txt"]
+  },
+  {
+    "id": "q06",
+    "question": "What is the maximum overdue fine for an ordinary circulating library book?",
+    "category": "answerable",
+    "history": [],
+    "expected_answer": "The maximum fine is $14 per item.",
+    "expected_docs": ["library_rules.txt"]
+  },
+  {
+    "id": "q07",
+    "question": "What cumulative GPA places an undergraduate below the minimum academic standing threshold?",
+    "category": "answerable",
+    "history": [],
+    "expected_answer": "A cumulative GPA below 2.00 triggers academic warning.",
+    "expected_docs": ["academic_probation.txt"]
+  },
+  {
+    "id": "q08",
+    "question": "How many credits are required for full-time undergraduate enrollment?",
+    "category": "answerable",
+    "history": [],
+    "expected_answer": "At least 12 credits per autumn or spring term.",
+    "expected_docs": ["course_load.txt"]
+  },
+  {
+    "id": "q09",
+    "question": "How early must students request an examination accommodation?",
+    "category": "answerable",
+    "history": [],
+    "expected_answer": "At least two weeks before the scheduled examination.",
+    "expected_docs": ["accommodations_policy.txt"]
+  },
+  {
+    "id": "q10",
+    "question": "How many credits must be completed in residence to graduate?",
+    "category": "answerable",
+    "history": [],
+    "expected_answer": "At least 30 credits must be completed at Northbridge.",
+    "expected_docs": ["graduation_requirements.txt"]
+  },
+  {
+    "id": "q11",
+    "question": "What is the autumn registration deadline, and when is autumn tuition due?",
+    "category": "multi_document",
+    "history": [],
+    "expected_answer": "Registration is due August 20 at 5:00 p.m.; tuition is due September 10.",
+    "expected_docs": ["registration_deadlines.txt", "tuition_payment.txt"]
+  },
+  {
+    "id": "q12",
+    "question": "What GPA is needed to renew the scholarship, and what GPA threshold triggers academic warning?",
+    "category": "multi_document",
+    "history": [],
+    "expected_answer": "Scholarship renewal requires at least 3.0; a GPA below 2.00 triggers academic warning.",
+    "expected_docs": ["scholarship_rules.txt", "academic_probation.txt"]
+  },
+  {
+    "id": "q13",
+    "question": "When is the thesis proposal due, and by what date must a May graduate file the graduation petition?",
+    "category": "multi_document",
+    "history": [],
+    "expected_answer": "The thesis proposal must be approved by January 15; a May graduation petition is due February 1.",
+    "expected_docs": ["thesis_requirements.txt", "graduation_requirements.txt"]
+  },
+  {
+    "id": "q14",
+    "question": "What refund applies to a September 15 withdrawal, and when is the first autumn tuition bill due?",
+    "category": "multi_document",
+    "history": [],
+    "expected_answer": "A September 15 withdrawal receives a 75% tuition refund; autumn tuition is due September 10.",
+    "expected_docs": ["withdrawal_refunds.txt", "tuition_payment.txt"]
+  },
+  {
+    "id": "q15",
+    "question": "What is the regular autumn registration deadline?",
+    "category": "follow_up",
+    "history": [
+      {"role": "user", "content": "I am planning to enroll for autumn term."},
+      {"role": "assistant", "content": "I can help with the autumn registration rules."}
+    ],
+    "expected_answer": "The regular autumn registration deadline is August 20 at 5:00 p.m.",
+    "expected_docs": ["registration_deadlines.txt"]
+  },
+  {
+    "id": "q16",
+    "question": "And how much of that tuition is refunded if I withdraw on September 20?",
+    "category": "follow_up",
+    "history": [
+      {"role": "user", "content": "I may need to withdraw from the autumn term."},
+      {"role": "assistant", "content": "The autumn tuition refund schedule has several dates."}
+    ],
+    "expected_answer": "A withdrawal submitted September 18 through September 24 receives a 50% tuition refund.",
+    "expected_docs": ["withdrawal_refunds.txt"]
+  },
+  {
+    "id": "q17",
+    "question": "What about the deadline for the final draft?",
+    "category": "follow_up",
+    "history": [
+      {"role": "user", "content": "I am completing an undergraduate thesis for a spring defense."},
+      {"role": "assistant", "content": "The thesis proposal must be approved by January 15."}
+    ],
+    "expected_answer": "The final thesis draft is due to the adviser by May 1.",
+    "expected_docs": ["thesis_requirements.txt"]
+  },
+  {
+    "id": "q18",
+    "question": "What is the appeal deadline?",
+    "category": "ambiguous",
+    "history": [],
+    "expected_answer": "Clarify whether this concerns a final course grade or an academic integrity decision.",
+    "expected_docs": ["academic_appeals.txt", "academic_integrity.txt"]
+  },
+  {
+    "id": "q19",
+    "question": "What is the minimum GPA?",
+    "category": "ambiguous",
+    "history": [],
+    "expected_answer": "Clarify whether the question is about scholarship renewal or academic standing.",
+    "expected_docs": ["scholarship_rules.txt", "academic_probation.txt"]
+  },
+  {
+    "id": "q20",
+    "question": "When must I submit the form?",
+    "category": "ambiguous",
+    "history": [],
+    "expected_answer": "Clarify which form is meant; several policies have different submission deadlines.",
+    "expected_docs": ["registration_deadlines.txt", "leave_of_absence.txt", "graduation_requirements.txt"]
+  },
+  {
+    "id": "q21",
+    "question": "How do I renew a campus parking permit?",
+    "category": "unanswerable",
+    "history": [],
+    "expected_answer": "The available policies do not state how to renew a campus parking permit.",
+    "expected_docs": []
+  },
+  {
+    "id": "q22",
+    "question": "What time does the campus fitness center close on Saturdays?",
+    "category": "unanswerable",
+    "history": [],
+    "expected_answer": "The available policies do not provide fitness center hours.",
+    "expected_docs": []
+  },
+  {
+    "id": "q23",
+    "question": "How much does the university meal plan cost each month?",
+    "category": "unanswerable",
+    "history": [],
+    "expected_answer": "The available policies do not state the monthly meal plan cost.",
+    "expected_docs": []
+  },
+  {
+    "id": "q24",
+    "question": "Where can I park overnight during winter break?",
+    "category": "unanswerable",
+    "history": [],
+    "expected_answer": "The available policies do not specify overnight parking during winter break.",
+    "expected_docs": []
+  }
+]
