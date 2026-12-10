@@ -289,11 +289,12 @@ def _hashing_embedder() -> CallableEmbedder:
 
 
 class EvaluationService:
-    """TEMPORARY evaluation stub until an evaluation runner is available."""
+    """Run the configured comparison across the supported evaluation modes."""
 
-    connected: bool = False
+    connected: bool = True
 
     def run_comparison(self, settings: Settings) -> list[dict[str, Any]]:
-        """Return no comparisons while evaluation is not connected."""
-        del settings
-        return []
+        """Execute all evaluation modes and return their per-question results."""
+        from evaluation.runner import run_comparison
+
+        return run_comparison(settings)

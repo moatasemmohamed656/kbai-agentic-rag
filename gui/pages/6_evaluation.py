@@ -2,6 +2,8 @@
 
 import streamlit as st
 
+from core.errors import RagError
+
 
 def render() -> None:
     """Render evaluation connectivity and comparison results."""
@@ -11,7 +13,10 @@ def render() -> None:
         st.info("The evaluation runner is not connected yet.")
 
     if st.button("Run comparison"):
-        st.session_state.eval_results = evaluation.run_comparison(st.session_state.settings)
+        try:
+            st.session_state.eval_results = evaluation.run_comparison(st.session_state.settings)
+        except (OSError, RagError, RuntimeError, ValueError) as exc:
+            st.error(str(exc))
 
     results = st.session_state.eval_results
     if not results:

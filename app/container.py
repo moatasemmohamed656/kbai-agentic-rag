@@ -12,6 +12,7 @@ from agents.verifier import VerifierAgent
 from app.services import KnowledgeBaseService
 from config.settings import Settings
 from core.base_agent import BaseAgent
+from llm.client import GeminiClientProtocol
 from orchestration.retry_policy import RetryPolicy
 from orchestration.supervisor import Supervisor
 
@@ -20,11 +21,12 @@ def build_supervisor(
     settings: Settings | None = None,
     agents: dict[str, BaseAgent] | None = None,
     knowledge_base: KnowledgeBaseService | None = None,
+    llm: GeminiClientProtocol | None = None,
 ) -> Supervisor:
     """Build a Supervisor from settings and registered agents."""
     configured_settings = settings if settings is not None else Settings()
     if agents is None:
-        llm = make_llm_client(configured_settings)
+        configured_llm = llm if llm is not None else make_llm_client(configured_settings)
         configured_knowledge_base = knowledge_base or KnowledgeBaseService(settings=configured_settings)
         configured_agents: dict[str, BaseAgent] = {
             "router": stubs.Router(),
@@ -44,17 +46,17 @@ def build_supervisor(
             "planner": PlannerAgent(),
             "query_rewriter": QueryRewriterAgent(),
         })
-        if llm is not None:
+        if configured_llm is not None:
             configured_agents.update({
                 "router": RouterAgent(
-                    llm,
+                    configured_llm,
                     document_names_provider=configured_knowledge_base.document_names,
                 ),
-                "planner": PlannerAgent(llm),
-                "query_rewriter": QueryRewriterAgent(llm),
-                "grader": GraderAgent(llm),
-                "generator": GeneratorAgent(llm),
-                "verifier": VerifierAgent(llm),
+                "planner": PlannerAgent(configured_llm),
+                "query_rewriter": QueryRewriterAgent(configured_llm),
+                "grader": GraderAgent(configured_llm),
+                "generator": GeneratorAgent(configured_llm),
+                "verifier": VerifierAgent(configured_llm),
             })
         # Plug in RerankerAgent when its implementation is available on this branch.
     else:
