@@ -20,11 +20,12 @@ Agents return an `AgentResult` and must not mutate `AgentState` directly. Only t
 
 ## Query Rewriter
 
-- Responsibility: form a retrieval query for a question or subquestion.
-- Reads from state: `question`, `subquestions`, `executed_queries`, `chat_history`.
-- Writes to state: `executed_queries: list[str]`.
-- Possible decision values: query generated, duplicate query avoided.
-- Failure behavior: returns an error result; Supervisor makes retry decisions.
+- Responsibility: resolve follow-up references and propose retrieval queries for the question or subquestions.
+- Reads from state: `question`, `subquestions`, `executed_queries`, `chat_history`, `grading["missing_information"]`.
+- Writes to state: `resolved_question: str`, `pending_queries: list[str]`.
+- Does not write `executed_queries`. The Retriever moves queries from `pending_queries` to `executed_queries` after running them.
+- Possible decision values: initial queries generated, reformulated after failure, no new query (exhausted).
+- Failure behavior: never returns an error for LLM failure. It falls back to a deterministic keyword rewrite and reports `via fallback` in the decision summary.
 
 ## Retriever
 
