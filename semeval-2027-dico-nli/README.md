@@ -155,6 +155,13 @@ tokenizer = AutoTokenizer.from_pretrained(name)
 model = AutoModelForSequenceClassification.from_pretrained(name)
 ```
 
+To restore the local `models/` layout used by the commands above:
+
+```shell
+hf download sayfeldinn/modernbert-base-dico-nli-optimized --local-dir models/modernbert-base-optimized
+hf download sayfeldinn/modernbert-base-dico-nli-baseline --local-dir models/modernbert-base-baseline
+```
+
 ## KBAI integration
 
 The optimized checkpoint is also wired into this repository as the semantic

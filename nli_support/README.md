@@ -52,7 +52,9 @@ python -m src.train \
 ```
 
 `train_config_domain_adapted.json` continues from the phrase-level checkpoint
-instead of the base model (`model_name` points at the local checkpoint), with a
+instead of the base model (`model_name` points at
+`models/modernbert-base-optimized`, so download that checkpoint first, see
+[`semeval-2027-dico-nli/README.md`](../semeval-2027-dico-nli/README.md)), with a
 lower learning rate (2e-5) and two epochs.
 
 | Run | Start | LR | Epochs | Synthetic val weighted F1 |
