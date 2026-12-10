@@ -1,0 +1,377 @@
+[
+  {
+    "mode": "direct_llm",
+    "question_id": "q01",
+    "question": "When does autumn registration close?",
+    "expected": "The autumn registration portal closes at 11:59 p.m. on September 3.",
+    "actual": "I cannot answer this question as it depends entirely on the specific school, university, or organization you are referring to, and you have not provided any context.",
+    "passed": false,
+    "metrics": {
+      "answer_correctness": {
+        "score": 0,
+        "reason": "The reference answer provides a specific date and time for autumn registration closure, while the actual answer abstains from answering due to lack of context."
+      },
+      "faithfulness": "N/A",
+      "latency_ms": 537.795,
+      "agent_calls": 1,
+      "retrieval_rounds": 0,
+      "token_usage": {
+        "prompt_tokens": 255,
+        "response_tokens": 81,
+        "total_tokens": 336
+      }
+    }
+  },
+  {
+    "mode": "traditional_rag",
+    "question_id": "q01",
+    "question": "When does autumn registration close?",
+    "expected": "The autumn registration portal closes at 11:59 p.m. on September 3.",
+    "actual": "The autumn registration portal closes at 11:59 p.m. on September 3.",
+    "passed": true,
+    "metrics": {
+      "answer_correctness": {
+        "score": 1,
+        "reason": "The actual answer matches the reference answer and correctly provides all key facts regarding the autumn registration closing time."
+      },
+      "faithfulness": {
+        "score": 1,
+        "reason": "Every citation ID exists in retrieved evidence."
+      },
+      "latency_ms": 15662.495,
+      "agent_calls": 2,
+      "retrieval_rounds": 1,
+      "token_usage": {
+        "prompt_tokens": 1195,
+        "response_tokens": 109,
+        "total_tokens": 1304
+      }
+    }
+  },
+  {
+    "mode": "agentic_rag",
+    "question_id": "q01",
+    "question": "When does autumn registration close?",
+    "expected": "The autumn registration portal closes at 11:59 p.m. on September 3.",
+    "actual": "The autumn registration portal closes at 11:59 p.m. on September 3.",
+    "passed": true,
+    "metrics": {
+      "answer_correctness": {
+        "score": 1,
+        "reason": "The actual answer matches the reference answer exactly, correctly conveying the date and time when autumn registration closes."
+      },
+      "faithfulness": {
+        "score": 1,
+        "reason": "Every citation ID exists in retrieved evidence."
+      },
+      "latency_ms": 94407.793,
+      "agent_calls": 8,
+      "retrieval_rounds": 2,
+      "token_usage": {
+        "prompt_tokens": 3913,
+        "response_tokens": 641,
+        "total_tokens": 4554
+      }
+    }
+  },
+  {
+    "mode": "direct_llm",
+    "question_id": "q02",
+    "question": "What percentage of tuition is refunded for an autumn withdrawal on September 15?",
+    "expected": "A withdrawal from September 11 through September 17 receives a 75% tuition refund.",
+    "actual": "I cannot answer this reliably because tuition refund percentages vary entirely by institution and their specific academic calendars.",
+    "passed": false,
+    "metrics": {
+      "answer_correctness": {
+        "score": 0,
+        "reason": "The reference answer states that a withdrawal on September 15 receives a 75% tuition refund, but the actual answer abstained from answering."
+      },
+      "faithfulness": "N/A",
+      "latency_ms": 15611.564,
+      "agent_calls": 1,
+      "retrieval_rounds": 0,
+      "token_usage": {
+        "prompt_tokens": 263,
+        "response_tokens": 71,
+        "total_tokens": 334
+      }
+    }
+  },
+  {
+    "mode": "traditional_rag",
+    "question_id": "q02",
+    "question": "What percentage of tuition is refunded for an autumn withdrawal on September 15?",
+    "expected": "A withdrawal from September 11 through September 17 receives a 75% tuition refund.",
+    "actual": "A 75% tuition refund is received for an autumn withdrawal submitted from September 11 through September 17.",
+    "passed": true,
+    "metrics": {
+      "answer_correctness": {
+        "score": 1,
+        "reason": "The actual answer correctly states that a 75% tuition refund is received for a withdrawal during the September 11-17 period, which includes September 15, matching the key facts of the reference answer."
+      },
+      "faithfulness": {
+        "score": 1,
+        "reason": "Every citation ID exists in retrieved evidence."
+      },
+      "latency_ms": 15640.515,
+      "agent_calls": 2,
+      "retrieval_rounds": 1,
+      "token_usage": {
+        "prompt_tokens": 1249,
+        "response_tokens": 139,
+        "total_tokens": 1388
+      }
+    }
+  },
+  {
+    "mode": "agentic_rag",
+    "question_id": "q02",
+    "question": "What percentage of tuition is refunded for an autumn withdrawal on September 15?",
+    "expected": "A withdrawal from September 11 through September 17 receives a 75% tuition refund.",
+    "actual": "A withdrawal submitted on September 15 receives a 75% tuition refund.",
+    "passed": true,
+    "metrics": {
+      "answer_correctness": {
+        "score": 1,
+        "reason": "The actual answer correctly conveys the key fact from the reference answer that a withdrawal on September 15 receives a 75% tuition refund, using a concise and accurate paraphrase."
+      },
+      "faithfulness": {
+        "score": 1,
+        "reason": "Every citation ID exists in retrieved evidence."
+      },
+      "latency_ms": 94309.918,
+      "agent_calls": 8,
+      "retrieval_rounds": 2,
+      "token_usage": {
+        "prompt_tokens": 3048,
+        "response_tokens": 630,
+        "total_tokens": 3678
+      }
+    }
+  },
+  {
+    "mode": "direct_llm",
+    "question_id": "q03",
+    "question": "What is the minimum GPA required to renew a Merit Scholarship?",
+    "expected": "A cumulative university GPA of at least 3.0 is required for renewal.",
+    "actual": "I cannot answer this question reliably because the minimum GPA required to renew a Merit Scholarship varies entirely depending on the specific college, university, or scholarship program. Please check the financial aid guidelines of the specific institution offering the scholarship.",
+    "passed": false,
+    "metrics": {
+      "answer_correctness": {
+        "score": 0,
+        "reason": "The reference answer states a specific GPA requirement (3.0), while the actual answer claims the question cannot be answered reliably, thus missing the required fact."
+      },
+      "faithfulness": "N/A",
+      "latency_ms": 15680.934,
+      "agent_calls": 1,
+      "retrieval_rounds": 0,
+      "token_usage": {
+        "prompt_tokens": 275,
+        "response_tokens": 97,
+        "total_tokens": 372
+      }
+    }
+  },
+  {
+    "mode": "traditional_rag",
+    "question_id": "q03",
+    "question": "What is the minimum GPA required to renew a Merit Scholarship?",
+    "expected": "A cumulative university GPA of at least 3.0 is required for renewal.",
+    "actual": "",
+    "passed": false,
+    "metrics": {
+      "answer_correctness": {
+        "score": 0,
+        "reason": "The actual answer is completely empty and fails to provide the required information from the reference answer."
+      },
+      "faithfulness": {
+        "score": 1,
+        "reason": "Every citation ID exists in retrieved evidence."
+      },
+      "latency_ms": 15566.733,
+      "agent_calls": 2,
+      "retrieval_rounds": 1,
+      "token_usage": {
+        "prompt_tokens": 1016,
+        "response_tokens": 60,
+        "total_tokens": 1076
+      }
+    }
+  },
+  {
+    "mode": "agentic_rag",
+    "question_id": "q03",
+    "question": "What is the minimum GPA required to renew a Merit Scholarship?",
+    "expected": "A cumulative university GPA of at least 3.0 is required for renewal.",
+    "actual": "To renew a Merit Scholarship, a student must maintain a university cumulative GPA of at least 3.0.",
+    "passed": true,
+    "metrics": {
+      "answer_correctness": {
+        "score": 1,
+        "reason": "The actual answer correctly conveys the key fact from the reference answer (a cumulative university GPA of at least 3.0) without any contradictions."
+      },
+      "faithfulness": {
+        "score": 1,
+        "reason": "Every citation ID exists in retrieved evidence."
+      },
+      "latency_ms": 94265.475,
+      "agent_calls": 8,
+      "retrieval_rounds": 2,
+      "token_usage": {
+        "prompt_tokens": 3804,
+        "response_tokens": 537,
+        "total_tokens": 4341
+      }
+    }
+  },
+  {
+    "mode": "direct_llm",
+    "question_id": "q04",
+    "question": "How many days does a student have to submit a thesis proposal for a spring defense?",
+    "expected": "The department must approve the proposal by January 15.",
+    "actual": "I cannot answer this question reliably because deadlines for thesis proposal submissions vary significantly depending on the specific university, department, and degree program. Please consult your institution's academic calendar or graduate handbook for the exact requirements.",
+    "passed": false,
+    "metrics": {
+      "answer_correctness": {
+        "score": 0,
+        "reason": "The actual answer fails to provide the required fact from the reference answer and instead states that it cannot answer the question."
+      },
+      "faithfulness": "N/A",
+      "latency_ms": 15689.599,
+      "agent_calls": 1,
+      "retrieval_rounds": 0,
+      "token_usage": {
+        "prompt_tokens": 279,
+        "response_tokens": 87,
+        "total_tokens": 366
+      }
+    }
+  },
+  {
+    "mode": "traditional_rag",
+    "question_id": "q04",
+    "question": "How many days does a student have to submit a thesis proposal for a spring defense?",
+    "expected": "The department must approve the proposal by January 15.",
+    "actual": "",
+    "passed": false,
+    "metrics": {
+      "answer_correctness": {
+        "score": 0,
+        "reason": "The actual answer is missing entirely."
+      },
+      "faithfulness": {
+        "score": 1,
+        "reason": "Every citation ID exists in retrieved evidence."
+      },
+      "latency_ms": 15798.631,
+      "agent_calls": 2,
+      "retrieval_rounds": 1,
+      "token_usage": {
+        "prompt_tokens": 969,
+        "response_tokens": 49,
+        "total_tokens": 1018
+      }
+    }
+  },
+  {
+    "mode": "agentic_rag",
+    "question_id": "q04",
+    "question": "How many days does a student have to submit a thesis proposal for a spring defense?",
+    "expected": "The department must approve the proposal by January 15.",
+    "actual": "",
+    "passed": false,
+    "metrics": {
+      "answer_correctness": {
+        "score": 0,
+        "reason": "The actual answer is completely empty and fails to provide the required information from the reference."
+      },
+      "faithfulness": {
+        "score": 1,
+        "reason": "Every citation ID exists in retrieved evidence."
+      },
+      "latency_ms": 111607.591,
+      "agent_calls": 10,
+      "retrieval_rounds": 4,
+      "token_usage": {
+        "prompt_tokens": 5480,
+        "response_tokens": 1142,
+        "total_tokens": 6622
+      }
+    }
+  },
+  {
+    "mode": "direct_llm",
+    "question_id": "q05",
+    "question": "How many unexcused absences may lower a grade by one letter in a class meeting three times weekly?",
+    "expected": "Three unexcused absences may lower the final grade by one letter.",
+    "actual": "I cannot answer reliably because attendance and grading policies vary entirely by the specific school, instructor, and course syllabus. There is no universal standard for how many unexcused absences lower a grade.",
+    "passed": false,
+    "metrics": {
+      "answer_correctness": {
+        "score": 0,
+        "reason": "The question is answerable based on a specific context (presumably a syllabus or course policy provided in the background), but the actual answer abstains by stating it cannot be answered universally."
+      },
+      "faithfulness": "N/A",
+      "latency_ms": 15712.022,
+      "agent_calls": 1,
+      "retrieval_rounds": 0,
+      "token_usage": {
+        "prompt_tokens": 285,
+        "response_tokens": 96,
+        "total_tokens": 381
+      }
+    }
+  },
+  {
+    "mode": "traditional_rag",
+    "question_id": "q05",
+    "question": "How many unexcused absences may lower a grade by one letter in a class meeting three times weekly?",
+    "expected": "Three unexcused absences may lower the final grade by one letter.",
+    "actual": "Three unexcused absences may lower the final course grade by one letter.",
+    "passed": true,
+    "metrics": {
+      "answer_correctness": {
+        "score": 1,
+        "reason": "The actual answer correctly conveys the key fact from the reference answer that three unexcused absences may lower a grade by one letter, with a minor, equivalent paraphrase ('course grade' instead of 'grade')."
+      },
+      "faithfulness": {
+        "score": 1,
+        "reason": "Every citation ID exists in retrieved evidence."
+      },
+      "latency_ms": 16139.825,
+      "agent_calls": 2,
+      "retrieval_rounds": 1,
+      "token_usage": {
+        "prompt_tokens": 975,
+        "response_tokens": 124,
+        "total_tokens": 1099
+      }
+    }
+  },
+  {
+    "mode": "agentic_rag",
+    "question_id": "q05",
+    "question": "How many unexcused absences may lower a grade by one letter in a class meeting three times weekly?",
+    "expected": "Three unexcused absences may lower the final grade by one letter.",
+    "actual": "Three unexcused absences may lower a final course grade by one letter in a course meeting three times each week.",
+    "passed": true,
+    "metrics": {
+      "answer_correctness": {
+        "score": 1,
+        "reason": "The actual answer correctly conveys the key fact from the reference answer without contradicting it."
+      },
+      "faithfulness": {
+        "score": 1,
+        "reason": "Every citation ID exists in retrieved evidence."
+      },
+      "latency_ms": 94683.21,
+      "agent_calls": 8,
+      "retrieval_rounds": 2,
+      "token_usage": {
+        "prompt_tokens": 2909,
+        "response_tokens": 615,
+        "total_tokens": 3524
+      }
+    }
+  }
+]
