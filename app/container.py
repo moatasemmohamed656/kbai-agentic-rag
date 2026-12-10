@@ -46,7 +46,10 @@ def build_supervisor(
         })
         if llm is not None:
             configured_agents.update({
-                "router": RouterAgent(llm),
+                "router": RouterAgent(
+                    llm,
+                    document_names_provider=configured_knowledge_base.document_names,
+                ),
                 "planner": PlannerAgent(llm),
                 "query_rewriter": QueryRewriterAgent(llm),
                 "grader": GraderAgent(llm),

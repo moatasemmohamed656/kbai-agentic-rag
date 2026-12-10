@@ -106,6 +106,47 @@ def test_router_returns_error_for_invalid_route() -> None:
     assert "unsupported route" in (result.error or "")
 
 
+def test_router_prompt_includes_document_names() -> None:
+    """Include the live document names in the routing prompt."""
+    fake = FakeGemini([{
+        "route": "knowledge",
+        "decision_summary": "Relevant document available.",
+        "clarification_question": "",
+    }])
+    document_name = "f87bde85-project_elon_llm.pdf"
+    result = RouterAgent(
+        fake,
+        document_names_provider=lambda: [document_name],
+    ).execute(make_state())
+    assert result.ok
+    assert document_name in fake.json_calls[0][0]
+
+
+def test_router_prompt_says_no_documents_when_provider_empty() -> None:
+    """Make the lack of indexed documents explicit in the routing prompt."""
+    fake = FakeGemini([{
+        "route": "general",
+        "decision_summary": "General question.",
+        "clarification_question": "",
+    }])
+    result = RouterAgent(fake, document_names_provider=lambda: []).execute(make_state())
+    assert result.ok
+    assert "No documents are indexed." in fake.json_calls[0][0]
+
+
+def test_router_without_provider_keeps_previous_behavior() -> None:
+    """Run and validate a route when no document-name provider is configured."""
+    fake = FakeGemini([{
+        "route": "knowledge",
+        "decision_summary": "Document-related question.",
+        "clarification_question": "",
+    }])
+    result = RouterAgent(fake).execute(make_state())
+    assert result.ok
+    assert result.output["route"] == "knowledge"
+    assert len(fake.json_calls) == 1
+
+
 def test_grader_without_evidence_does_not_call_llm() -> None:
     """Report the question as missing information without an LLM request."""
     fake = FakeGemini()

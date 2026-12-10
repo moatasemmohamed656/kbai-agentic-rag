@@ -99,6 +99,14 @@ class KnowledgeBaseService:
             for record in self._pipeline.list_documents()
         ]
 
+    def document_names(self) -> list[str]:
+        """Return names of indexed or uploaded documents for routing context."""
+        return [
+            document["name"]
+            for document in self.list_documents()
+            if document["status"] in {"indexed", "uploaded (not indexed)"}
+        ]
+
     def add_document(self, filename: str, content: bytes) -> dict[str, Any]:
         """Parse, chunk, embed, persist, and return one uploaded document."""
         pipeline = self._ensure_pipeline()
