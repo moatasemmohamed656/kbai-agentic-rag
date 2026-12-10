@@ -65,6 +65,7 @@ Agents return an `AgentResult` and must not mutate `AgentState` directly. Only t
 - Reads from state: `question`, `answer`, `citations`, `ranked_evidence`.
 - Writes to state: `verification: dict[str, Any]`.
 - Possible decision values: verified, unsupported, revise.
+- Semantic check: when enabled, every answer claim is paired with the best-matching evidence sentences and classified by the fine-tuned DiCo-NLI model (see `docs/nli_verifier.md`). The report is stored under `verification.semantic_check`; with `nli_verifier_action=enforce` a confident unsupported claim returns `revise` before the LLM check runs.
 - Failure behavior: returns an error result; Supervisor selects terminal status.
 
 ## Supervisor

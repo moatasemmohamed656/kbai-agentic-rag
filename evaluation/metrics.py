@@ -1,5 +1,6 @@
 """Calculate answer correctness, citation faithfulness, and execution metrics."""
 
+from collections.abc import Sequence
 from typing import Any, Protocol
 
 
@@ -84,3 +85,22 @@ def faithfulness(citations: list[str], retrieved_chunk_ids: set[str]) -> dict[st
             "reason": f"Citation IDs absent from retrieved evidence: {', '.join(invalid)}.",
         }
     return {"score": 1, "reason": "Every citation ID exists in retrieved evidence."}
+
+
+def semantic_faithfulness(nli_support: Any, answer: str, evidence: Sequence[Any]) -> dict[str, Any]:
+    """Check that the evidence actually entails every claim of the answer.
+
+    This complements ``faithfulness``: the citation check verifies that cited IDs
+    exist in the retrieved set, while this check uses the fine-tuned directional
+    NLI model to verify that the evidence supports what the answer says.
+    """
+    if not answer.strip():
+        return {"score": 0, "reason": "The answer is empty."}
+    report = nli_support.check_claims(answer, evidence)
+    if not report.checks:
+        return {"score": "N/A", "reason": report.reason}
+    return {
+        "score": 1 if report.status == "pass" else 0,
+        "reason": report.reason,
+        "semantic_check": report.to_dict(),
+    }
