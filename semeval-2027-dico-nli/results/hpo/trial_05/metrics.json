@@ -1,0 +1,1298 @@
+{
+  "config": {
+    "dropout": 0.0,
+    "effective_batch_size": 16,
+    "eval_batch_size": 64,
+    "gradient_accumulation_steps": 1,
+    "learning_rate": 7e-05,
+    "max_grad_norm": 1.0,
+    "max_length": 32,
+    "model_name": "answerdotai/ModernBERT-base",
+    "num_train_epochs": 5,
+    "num_workers": 2,
+    "per_device_train_batch_size": 16,
+    "precision": "bf16",
+    "run_name": "hpo_trial_05",
+    "seed": 42,
+    "warmup_ratio": 0.01,
+    "weight_decay": 0.001
+  },
+  "dev_final": {
+    "classification": {
+      "accuracy": 0.753030303030303,
+      "confusion_matrix": {
+        "BACKWARD_ENTAILMENT": {
+          "BACKWARD_ENTAILMENT": 152,
+          "EQUIVALENCE": 18,
+          "FORWARD_ENTAILMENT": 1,
+          "NEGATIVE_OTHER": 19
+        },
+        "EQUIVALENCE": {
+          "BACKWARD_ENTAILMENT": 8,
+          "EQUIVALENCE": 106,
+          "FORWARD_ENTAILMENT": 17,
+          "NEGATIVE_OTHER": 43
+        },
+        "FORWARD_ENTAILMENT": {
+          "BACKWARD_ENTAILMENT": 1,
+          "EQUIVALENCE": 10,
+          "FORWARD_ENTAILMENT": 162,
+          "NEGATIVE_OTHER": 17
+        },
+        "NEGATIVE_OTHER": {
+          "BACKWARD_ENTAILMENT": 11,
+          "EQUIVALENCE": 9,
+          "FORWARD_ENTAILMENT": 9,
+          "NEGATIVE_OTHER": 77
+        }
+      },
+      "macro_f1": 0.737804061911485,
+      "per_label": {
+        "BACKWARD_ENTAILMENT": {
+          "f1": 0.839779005524862,
+          "false_negative": 38,
+          "false_positive": 20,
+          "label": "BACKWARD_ENTAILMENT",
+          "precision": 0.8837209302325582,
+          "predicted": 172,
+          "recall": 0.8,
+          "support": 190,
+          "true_positive": 152
+        },
+        "EQUIVALENCE": {
+          "f1": 0.6687697160883281,
+          "false_negative": 68,
+          "false_positive": 37,
+          "label": "EQUIVALENCE",
+          "precision": 0.7412587412587412,
+          "predicted": 143,
+          "recall": 0.6091954022988506,
+          "support": 174,
+          "true_positive": 106
+        },
+        "FORWARD_ENTAILMENT": {
+          "f1": 0.854881266490765,
+          "false_negative": 28,
+          "false_positive": 27,
+          "label": "FORWARD_ENTAILMENT",
+          "precision": 0.8571428571428571,
+          "predicted": 189,
+          "recall": 0.8526315789473684,
+          "support": 190,
+          "true_positive": 162
+        },
+        "NEGATIVE_OTHER": {
+          "f1": 0.5877862595419847,
+          "false_negative": 29,
+          "false_positive": 79,
+          "label": "NEGATIVE_OTHER",
+          "precision": 0.4935897435897436,
+          "predicted": 156,
+          "recall": 0.7264150943396226,
+          "support": 106,
+          "true_positive": 77
+        }
+      },
+      "total_instances": 660,
+      "weighted_f1": 0.7585707966572555
+    },
+    "consistency": {
+      "hard_cons": 0.7184115523465704,
+      "hard_correct_pairs": 199,
+      "pair_errors": [
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000018__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000018__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000024__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000024__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000034__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000034__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000059__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000059__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000070__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000070__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000087__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000087__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000190__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000190__en-en__original",
+          "second_prediction": "BACKWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000198__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000198__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000249__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000249__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000277__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000277__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000345__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000345__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000370__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000370__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000375__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000375__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000405__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000405__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000421__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000421__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000432__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000432__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000449__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000449__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000452__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000452__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000497__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000497__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000499__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000499__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000561__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000561__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000614__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000614__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000616__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000616__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000618__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000618__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000641__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000641__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000711__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000711__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000721__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000721__en-en__original",
+          "second_prediction": "BACKWARD_ENTAILMENT",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000724__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000724__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000729__en-en__flipped",
+          "first_prediction": "BACKWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000729__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000731__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000731__en-en__original",
+          "second_prediction": "BACKWARD_ENTAILMENT",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000788__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000788__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000808__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000808__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000811__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000811__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000817__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000817__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000833__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000833__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000846__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000846__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000875__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000875__en-en__original",
+          "second_prediction": "BACKWARD_ENTAILMENT",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000895__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000895__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000896__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000896__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000931__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000931__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000936__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000936__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000942__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000942__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000948__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000948__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000950__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000950__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000952__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000952__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000953__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000953__en-en__original",
+          "second_prediction": "BACKWARD_ENTAILMENT",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000954__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000954__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000966__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000966__en-en__original",
+          "second_prediction": "BACKWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000979__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000979__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000982__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000982__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        }
+      ],
+      "reversible_pairs": 277,
+      "soft_cons": 0.776173285198556,
+      "soft_consistent_pairs": 215
+    },
+    "hard_cons": 0.7184115523465704,
+    "soft_cons": 0.776173285198556,
+    "weighted_f1": 0.7585707966572555
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "epoch_seconds": 31.85,
+      "learning_rate": 5.655860349127181e-05,
+      "train_loss": 1.0665534411579347,
+      "val_accuracy": 0.6864035087719298,
+      "val_hard_cons": 0.7083333333333334,
+      "val_hard_correct_pairs": 136,
+      "val_loss": 0.8353463976006759,
+      "val_macro_f1": 0.6260303107964601,
+      "val_reversible_pairs": 192,
+      "val_soft_cons": 0.7916666666666666,
+      "val_soft_consistent_pairs": 152,
+      "val_total_instances": 456,
+      "val_weighted_f1": 0.6688286603966259
+    },
+    {
+      "epoch": 2,
+      "epoch_seconds": 30.22,
+      "learning_rate": 4.241895261845386e-05,
+      "train_loss": 0.4082236609436796,
+      "val_accuracy": 0.7017543859649122,
+      "val_hard_cons": 0.6614583333333334,
+      "val_hard_correct_pairs": 127,
+      "val_loss": 1.0293715000152588,
+      "val_macro_f1": 0.6732108871720024,
+      "val_reversible_pairs": 192,
+      "val_soft_cons": 0.7395833333333334,
+      "val_soft_consistent_pairs": 142,
+      "val_total_instances": 456,
+      "val_weighted_f1": 0.698023240447334
+    },
+    {
+      "epoch": 3,
+      "epoch_seconds": 30.28,
+      "learning_rate": 2.8279301745635905e-05,
+      "train_loss": 0.12076657159975676,
+      "val_accuracy": 0.7368421052631579,
+      "val_hard_cons": 0.7083333333333334,
+      "val_hard_correct_pairs": 136,
+      "val_loss": 1.6818211706061112,
+      "val_macro_f1": 0.7127148349163275,
+      "val_reversible_pairs": 192,
+      "val_soft_cons": 0.7552083333333334,
+      "val_soft_consistent_pairs": 145,
+      "val_total_instances": 456,
+      "val_weighted_f1": 0.7419154228855722
+    },
+    {
+      "epoch": 4,
+      "epoch_seconds": 30.24,
+      "learning_rate": 1.4139650872817953e-05,
+      "train_loss": 0.0373528682714478,
+      "val_accuracy": 0.756578947368421,
+      "val_hard_cons": 0.71875,
+      "val_hard_correct_pairs": 138,
+      "val_loss": 1.9614919026692708,
+      "val_macro_f1": 0.7384448232126164,
+      "val_reversible_pairs": 192,
+      "val_soft_cons": 0.7708333333333334,
+      "val_soft_consistent_pairs": 148,
+      "val_total_instances": 456,
+      "val_weighted_f1": 0.7663882797704666
+    },
+    {
+      "dev_accuracy": 0.753030303030303,
+      "dev_hard_cons": 0.7184115523465704,
+      "dev_hard_correct_pairs": 199,
+      "dev_loss": 2.084633003581654,
+      "dev_macro_f1": 0.737804061911485,
+      "dev_reversible_pairs": 277,
+      "dev_soft_cons": 0.776173285198556,
+      "dev_soft_consistent_pairs": 215,
+      "dev_total_instances": 660,
+      "dev_weighted_f1": 0.7585707966572555,
+      "epoch": 5,
+      "epoch_seconds": 30.31,
+      "learning_rate": 0.0,
+      "train_loss": 0.0047338969561763235,
+      "val_accuracy": 0.7390350877192983,
+      "val_hard_cons": 0.7083333333333334,
+      "val_hard_correct_pairs": 136,
+      "val_loss": 2.1701827216566656,
+      "val_macro_f1": 0.7180461186966122,
+      "val_reversible_pairs": 192,
+      "val_soft_cons": 0.7604166666666666,
+      "val_soft_consistent_pairs": 146,
+      "val_total_instances": 456,
+      "val_weighted_f1": 0.7472070474250141
+    }
+  ],
+  "peak_gpu_memory_gb": 2.881,
+  "runtime_seconds": 192.44,
+  "val_final": {
+    "classification": {
+      "accuracy": 0.7390350877192983,
+      "confusion_matrix": {
+        "BACKWARD_ENTAILMENT": {
+          "BACKWARD_ENTAILMENT": 106,
+          "EQUIVALENCE": 6,
+          "FORWARD_ENTAILMENT": 3,
+          "NEGATIVE_OTHER": 17
+        },
+        "EQUIVALENCE": {
+          "BACKWARD_ENTAILMENT": 7,
+          "EQUIVALENCE": 75,
+          "FORWARD_ENTAILMENT": 10,
+          "NEGATIVE_OTHER": 28
+        },
+        "FORWARD_ENTAILMENT": {
+          "BACKWARD_ENTAILMENT": 1,
+          "EQUIVALENCE": 3,
+          "FORWARD_ENTAILMENT": 112,
+          "NEGATIVE_OTHER": 16
+        },
+        "NEGATIVE_OTHER": {
+          "BACKWARD_ENTAILMENT": 11,
+          "EQUIVALENCE": 6,
+          "FORWARD_ENTAILMENT": 11,
+          "NEGATIVE_OTHER": 44
+        }
+      },
+      "macro_f1": 0.7180461186966122,
+      "per_label": {
+        "BACKWARD_ENTAILMENT": {
+          "f1": 0.8249027237354084,
+          "false_negative": 26,
+          "false_positive": 19,
+          "label": "BACKWARD_ENTAILMENT",
+          "precision": 0.848,
+          "predicted": 125,
+          "recall": 0.803030303030303,
+          "support": 132,
+          "true_positive": 106
+        },
+        "EQUIVALENCE": {
+          "f1": 0.7142857142857143,
+          "false_negative": 45,
+          "false_positive": 15,
+          "label": "EQUIVALENCE",
+          "precision": 0.8333333333333334,
+          "predicted": 90,
+          "recall": 0.625,
+          "support": 120,
+          "true_positive": 75
+        },
+        "FORWARD_ENTAILMENT": {
+          "f1": 0.8358208955223881,
+          "false_negative": 20,
+          "false_positive": 24,
+          "label": "FORWARD_ENTAILMENT",
+          "precision": 0.8235294117647058,
+          "predicted": 136,
+          "recall": 0.8484848484848485,
+          "support": 132,
+          "true_positive": 112
+        },
+        "NEGATIVE_OTHER": {
+          "f1": 0.4971751412429379,
+          "false_negative": 28,
+          "false_positive": 61,
+          "label": "NEGATIVE_OTHER",
+          "precision": 0.41904761904761906,
+          "predicted": 105,
+          "recall": 0.6111111111111112,
+          "support": 72,
+          "true_positive": 44
+        }
+      },
+      "total_instances": 456,
+      "weighted_f1": 0.7472070474250141
+    },
+    "consistency": {
+      "hard_cons": 0.7083333333333334,
+      "hard_correct_pairs": 136,
+      "pair_errors": [
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000038__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000038__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000077__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000077__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000083__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000083__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000126__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000126__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000170__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000170__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000260__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000260__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000296__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000296__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000320__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000320__en-en__original",
+          "second_prediction": "BACKWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000358__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000358__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000368__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000368__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000411__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000411__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000414__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000414__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000424__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000424__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000434__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000434__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000437__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000437__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "FORWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0000594__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "BACKWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0000594__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000673__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000673__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000684__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000684__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000687__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000687__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000692__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000692__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000763__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000763__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000771__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000771__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000838__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000838__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000848__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000848__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000858__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000858__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000878__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000878__en-en__original",
+          "second_prediction": "BACKWARD_ENTAILMENT",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000974__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000974__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000978__en-en__flipped",
+          "first_prediction": "BACKWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000978__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000987__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000987__en-en__original",
+          "second_prediction": "BACKWARD_ENTAILMENT",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0000997__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0000997__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0001018__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0001018__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0001021__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0001021__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0001024__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0001024__en-en__original",
+          "second_prediction": "BACKWARD_ENTAILMENT",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0001132__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0001132__en-en__original",
+          "second_prediction": "BACKWARD_ENTAILMENT",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0001148__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0001148__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0001187__en-en__flipped",
+          "first_prediction": "FORWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0001187__en-en__original",
+          "second_prediction": "BACKWARD_ENTAILMENT",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0001202__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0001202__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0001207__en-en__flipped",
+          "first_prediction": "BACKWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0001207__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "true"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0001230__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0001230__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0001240__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0001240__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0001244__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0001244__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0001253__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0001253__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "EQUIVALENCE",
+          "first_id": "dico_phrasis_0001301__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "EQUIVALENCE",
+          "second_id": "dico_phrasis_0001301__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "BACKWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0001377__en-en__flipped",
+          "first_prediction": "EQUIVALENCE",
+          "hard_correct": "false",
+          "second_gold": "FORWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0001377__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "BACKWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0001407__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "FORWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0001407__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "BACKWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0001426__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "FORWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0001426__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "BACKWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0001435__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "FORWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0001435__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "BACKWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0001449__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "FORWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0001449__en-en__original",
+          "second_prediction": "NEGATIVE_OTHER",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "BACKWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0001502__en-en__flipped",
+          "first_prediction": "BACKWARD_ENTAILMENT",
+          "hard_correct": "false",
+          "second_gold": "FORWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0001502__en-en__original",
+          "second_prediction": "EQUIVALENCE",
+          "soft_consistent": "false"
+        },
+        {
+          "first_gold": "BACKWARD_ENTAILMENT",
+          "first_id": "dico_phrasis_0001560__en-en__flipped",
+          "first_prediction": "NEGATIVE_OTHER",
+          "hard_correct": "false",
+          "second_gold": "FORWARD_ENTAILMENT",
+          "second_id": "dico_phrasis_0001560__en-en__original",
+          "second_prediction": "FORWARD_ENTAILMENT",
+          "soft_consistent": "false"
+        }
+      ],
+      "reversible_pairs": 192,
+      "soft_cons": 0.7604166666666666,
+      "soft_consistent_pairs": 146
+    },
+    "hard_cons": 0.7083333333333334,
+    "soft_cons": 0.7604166666666666,
+    "weighted_f1": 0.7472070474250141
+  }
+}

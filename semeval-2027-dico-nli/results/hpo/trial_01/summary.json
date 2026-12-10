@@ -1,0 +1,46 @@
+{
+  "config": {
+    "dropout": 0.1,
+    "effective_batch_size": 64,
+    "eval_batch_size": 64,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 3e-05,
+    "max_grad_norm": 1.0,
+    "max_length": 32,
+    "model_name": "answerdotai/ModernBERT-base",
+    "num_train_epochs": 5,
+    "num_workers": 2,
+    "per_device_train_batch_size": 16,
+    "precision": "bf16",
+    "run_name": "hpo_trial_01",
+    "seed": 42,
+    "warmup_ratio": 0.01,
+    "weight_decay": 0.001
+  },
+  "dev_final": {
+    "accuracy": 0.7045454545454546,
+    "hard_cons": 0.6714801444043321,
+    "hard_correct_pairs": 186,
+    "macro_f1": 0.6779919856362266,
+    "reversible_pairs": 277,
+    "soft_cons": 0.7653429602888087,
+    "soft_consistent_pairs": 212,
+    "total_instances": 660,
+    "weighted_f1": 0.7019238420838122
+  },
+  "output_dir": "/home/sayfeldin/Work/Coding/SemEval-2027-DiCo-NLI/results/hpo/trial_01",
+  "peak_gpu_memory_gb": 2.881,
+  "run_name": "hpo_trial_01",
+  "runtime_seconds": 147.16,
+  "val_final": {
+    "accuracy": 0.7236842105263158,
+    "hard_cons": 0.7135416666666666,
+    "hard_correct_pairs": 137,
+    "macro_f1": 0.691010055316088,
+    "reversible_pairs": 192,
+    "soft_cons": 0.7864583333333334,
+    "soft_consistent_pairs": 151,
+    "total_instances": 456,
+    "weighted_f1": 0.7201941397171449
+  }
+}
