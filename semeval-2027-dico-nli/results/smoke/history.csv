@@ -1,2 +1,0 @@
-epoch,train_loss,learning_rate,epoch_seconds,dev_weighted_f1,dev_soft_cons,dev_hard_cons,dev_macro_f1,dev_accuracy,dev_total_instances,dev_reversible_pairs,dev_soft_consistent_pairs,dev_hard_correct_pairs,dev_loss
-1,1.270639112323307,0.0,97.39,0.4359616359874806,0.4981949458483754,0.36101083032490977,0.39557612300731404,0.4772727272727273,660,277,138,100,1.177445844447974

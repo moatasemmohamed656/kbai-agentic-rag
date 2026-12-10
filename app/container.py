@@ -4,7 +4,6 @@ from app import stubs
 from app.llm_factory import make_llm_client
 from agents.grader import GraderAgent
 from agents.generator import GeneratorAgent
-from agents.nli_verifier import ModernBertNLISupport
 from agents.planner import PlannerAgent
 from agents.query_rewriter import QueryRewriterAgent
 from agents.retriever import RetrieverAgent
@@ -49,12 +48,6 @@ def build_supervisor(
             "query_rewriter": QueryRewriterAgent(),
         })
         if configured_llm is not None:
-            semantic_support = None
-            if configured_settings.nli_verifier_enabled:
-                semantic_support = ModernBertNLISupport(
-                    configured_settings.nli_model_name,
-                    confidence_threshold=configured_settings.nli_confidence_threshold,
-                )
             configured_agents.update({
                 "router": RouterAgent(
                     configured_llm,
@@ -65,11 +58,7 @@ def build_supervisor(
                 "reranker": RerankerAgent(top_k=configured_settings.top_k, llm=configured_llm),
                 "grader": GraderAgent(configured_llm),
                 "generator": GeneratorAgent(configured_llm),
-                "verifier": VerifierAgent(
-                    configured_llm,
-                    nli_support=semantic_support,
-                    nli_action=configured_settings.nli_verifier_action,
-                ),
+                "verifier": VerifierAgent(configured_llm),
             })
         # Plug in RerankerAgent when its implementation is available on this branch.
     else:

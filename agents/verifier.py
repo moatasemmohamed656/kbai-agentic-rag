@@ -3,10 +3,9 @@
 from typing import Any, Protocol
 
 from agents._prompts import format_evidence
-from agents.nli_verifier import NLISupportProtocol, NliSupportReport
 from core.base_agent import AgentResult, BaseAgent
 from core.errors import ValidationError
-from core.state import AgentState, EvidenceChunk
+from core.state import AgentState
 from core.validation import require_keys
 
 
@@ -22,18 +21,9 @@ class VerifierAgent(BaseAgent):
     name = "verifier"
     _STATUSES = {"pass", "revise", "retrieve_more"}
 
-    def __init__(
-        self,
-        llm: VerifierLLM,
-        nli_support: NLISupportProtocol | None = None,
-        nli_action: str = "advisory",
-    ) -> None:
-        """Create a verifier with an LLM check and an optional semantic support check."""
-        if nli_action not in {"enforce", "advisory"}:
-            raise ValueError("nli_action must be 'enforce' or 'advisory'.")
+    def __init__(self, llm: VerifierLLM) -> None:
+        """Create a verifier backed by a Gemini-compatible client."""
         self._llm = llm
-        self._nli_support = nli_support
-        self._nli_action = nli_action
 
     def run(self, state: AgentState) -> AgentResult:
         """Return verification status, applying deterministic checks first."""
@@ -45,10 +35,6 @@ class VerifierAgent(BaseAgent):
         if any(citation not in known_ids for citation in state.citations):
             return self._result("revise", "The answer contains citations not present in the evidence.")
 
-        semantic_report, semantic_note = self._semantic_check(state, evidence)
-        if semantic_report is not None and self._nli_action == "enforce" and semantic_report.status in ("revise", "retrieve_more"):
-            return self._result(semantic_report.status, semantic_report.reason, semantic_report)
-
         prompt = f"""Verify whether the answer accurately responds to the question and is supported by the supplied evidence.
 
 Return ONLY a JSON object with:
@@ -59,7 +45,7 @@ Use "retrieve_more" when evidence is insufficient, "revise" when the answer need
 
 QUESTION: {state.question}
 ANSWER: {state.answer or ""}
-CITATIONS: {state.citations}{semantic_note}
+CITATIONS: {state.citations}
 
 EVIDENCE:
 {format_evidence(evidence)}
@@ -75,25 +61,12 @@ EVIDENCE:
             raise ValidationError("Verification status must be pass, revise, or retrieve_more.")
         if not isinstance(reason, str):
             raise ValidationError("Verification reason must be a string.")
-        return self._result(status, reason, semantic_report)
+        return self._result(status, reason)
 
-    def _semantic_check(self, state: AgentState, evidence: list[EvidenceChunk]) -> tuple[NliSupportReport | None, str]:
-        """Run the optional NLI support check and describe its outcome for the prompt."""
-        if self._nli_support is None or state.route == "general":
-            return None, ""
-        try:
-            report = self._nli_support.check_claims(state.answer or "", evidence, state.citations)
-        except Exception as error:
-            return None, f"\n\nSEMANTIC SUPPORT CHECK (NLI): unavailable ({error})."
-        return report, f"\n\nSEMANTIC SUPPORT CHECK (NLI):\n{report.reason}"
-
-    def _result(self, status: str, reason: str, semantic_report: NliSupportReport | None = None) -> AgentResult:
+    def _result(self, status: str, reason: str) -> AgentResult:
         """Build a standard verification result."""
-        verification: dict[str, Any] = {"status": status, "reason": reason}
-        if semantic_report is not None:
-            verification["semantic_check"] = semantic_report.to_dict()
         return AgentResult(
             agent_name=self.name,
-            output={"verification": verification},
+            output={"verification": {"status": status, "reason": reason}},
             decision_summary=f"Verification status: {status}.",
         )
