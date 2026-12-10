@@ -13,6 +13,10 @@ class ValidationError(RagError):
     """Raised when LLM output fails validation."""
 
 
+class LLMError(RagError):
+    """Raised when a language model request fails."""
+
+
 class RetrievalError(RagError):
     """Raised when retrieval fails."""
 

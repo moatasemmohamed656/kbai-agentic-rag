@@ -1,6 +1,13 @@
 """Defines application dependency wiring."""
 
 from app import stubs
+from app.llm_factory import make_llm_client
+from agents.grader import GraderAgent
+from agents.generator import GeneratorAgent
+from agents.planner import PlannerAgent
+from agents.query_rewriter import QueryRewriterAgent
+from agents.router import RouterAgent
+from agents.verifier import VerifierAgent
 from config.settings import Settings
 from core.base_agent import BaseAgent
 from orchestration.retry_policy import RetryPolicy
@@ -10,17 +17,34 @@ from orchestration.supervisor import Supervisor
 def build_supervisor(settings: Settings | None = None, agents: dict[str, BaseAgent] | None = None) -> Supervisor:
     """Build a Supervisor from settings and registered agents."""
     configured_settings = settings if settings is not None else Settings()
-    # Real agents will be registered here after their implementations merge.
-    configured_agents = agents if agents is not None else {
-        "router": stubs.Router(),
-        "planner": stubs.Planner(),
-        "query_rewriter": stubs.QueryRewriter(),
-        "retriever": stubs.Retriever(),
-        "reranker": stubs.Reranker(),
-        "grader": stubs.Grader(),
-        "generator": stubs.Generator(),
-        "verifier": stubs.Verifier(),
-    }
+    if agents is None:
+        llm = make_llm_client(configured_settings)
+        configured_agents: dict[str, BaseAgent] = {
+            "router": stubs.Router(),
+            "planner": stubs.Planner(),
+            "query_rewriter": stubs.QueryRewriter(),
+            "retriever": stubs.Retriever(),
+            "reranker": stubs.Reranker(),
+            "grader": stubs.Grader(),
+            "generator": stubs.Generator(),
+            "verifier": stubs.Verifier(),
+        }
+        configured_agents.update({
+            "planner": PlannerAgent(),
+            "query_rewriter": QueryRewriterAgent(),
+        })
+        if llm is not None:
+            configured_agents.update({
+                "router": RouterAgent(llm),
+                "planner": PlannerAgent(llm),
+                "query_rewriter": QueryRewriterAgent(llm),
+                "grader": GraderAgent(llm),
+                "generator": GeneratorAgent(llm),
+                "verifier": VerifierAgent(llm),
+            })
+        # Plug in RetrieverAgent once a search backend is configured; this branch has no RerankerAgent.
+    else:
+        configured_agents = agents
     policy = RetryPolicy(
         max_retrieval_rounds=configured_settings.max_retrieval_rounds,
         max_verification_revisions=configured_settings.max_verification_revisions,

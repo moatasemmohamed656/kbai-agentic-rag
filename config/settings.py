@@ -18,7 +18,7 @@ class Settings:
     max_agent_retries: int = 1
     max_total_steps: int = 30
     embedding_model_name: str = "sentence-transformers/all-MiniLM-L6-v2"
-    llm_model_name: str = "placeholder-model"
+    llm_model_name: str = "gemini-2.5-flash"
 
     def __post_init__(self) -> None:
         """Validate configuration values."""
