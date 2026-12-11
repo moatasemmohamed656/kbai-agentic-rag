@@ -3,9 +3,11 @@ An agentic retrieval-augmented generation project for knowledge-base intelligenc
 
 ## Run the GUI
 
-From the repository root, run:
+From the repository root, install dependencies and set your Gemini API key in `.env`
+(copy `.env.example` to `.env` and replace the placeholder), then run:
 
 ```shell
+pip install -r requirements.txt
 python -m streamlit run gui/app.py
 ```
 

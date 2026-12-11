@@ -3,3 +3,4 @@ pytest
 numpy
 reportlab
 google-genai==2.9.0
+python-dotenv>=1.0
