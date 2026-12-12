@@ -1,18 +1,0 @@
-Loading weights:   0%|          | 0/136 [00:00<?, ?it/s]Loading weights: 100%|██████████| 136/136 [00:00<00:00, 7215.00it/s]
-[transformers] [1mModernBertForSequenceClassification LOAD REPORT[0m from: answerdotai/ModernBERT-base
-Key               | Status     | 
-------------------+------------+-
-decoder.bias      | UNEXPECTED | 
-classifier.bias   | MISSING    | 
-classifier.weight | MISSING    | 
-
-Notes:
-- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
-- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
-Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Fetching 7 files: 100%|██████████| 7/7 [00:00<00:00, 1908.11it/s]
-Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]Fetching 8 files: 100%|██████████| 8/8 [00:00<00:00, 1931.86it/s]
-epoch 1/4 train_loss=1.3292 val_f1=0.3730 val_hard=0.2969 
-epoch 2/4 train_loss=1.0955 val_f1=0.5670 val_hard=0.5781 
-epoch 3/4 train_loss=0.8270 val_f1=0.5923 val_hard=0.5990 
-epoch 4/4 train_loss=0.6906 val_f1=0.6091 val_hard=0.5990 dev_f1=0.6066 dev_soft=0.7437 dev_hard=0.6065
-RESULT_JSON {'run_name': 'hpo_trial_04', 'config': {'run_name': 'hpo_trial_04', 'model_name': 'answerdotai/ModernBERT-base', 'max_length': 32, 'learning_rate': 1e-05, 'per_device_train_batch_size': 16, 'gradient_accumulation_steps': 2, 'num_train_epochs': 4, 'weight_decay': 0.01, 'dropout': 0.1, 'warmup_ratio': 0.01, 'max_grad_norm': 1.0, 'seed': 42, 'precision': 'bf16', 'num_workers': 2, 'eval_batch_size': 64, 'effective_batch_size': 32}, 'runtime_seconds': 132.76, 'peak_gpu_memory_gb': 2.881, 'val_final': {'weighted_f1': 0.6091318551818274, 'soft_cons': 0.7447916666666666, 'hard_cons': 0.5989583333333334, 'macro_f1': 0.5779285469880089, 'accuracy': 0.6162280701754386, 'total_instances': 456, 'reversible_pairs': 192, 'soft_consistent_pairs': 143, 'hard_correct_pairs': 115}, 'dev_final': {'weighted_f1': 0.6066200802060145, 'soft_cons': 0.7436823104693141, 'hard_cons': 0.6064981949458483, 'macro_f1': 0.5720931991546684, 'accuracy': 0.6196969696969697, 'total_instances': 660, 'reversible_pairs': 277, 'soft_consistent_pairs': 206, 'hard_correct_pairs': 168}, 'output_dir': '/home/sayfeldin/Work/Coding/SemEval-2027-DiCo-NLI/results/hpo/trial_04'}

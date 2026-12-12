@@ -1,3 +1,0 @@
-epoch,train_loss,learning_rate,epoch_seconds,val_weighted_f1,val_soft_cons,val_hard_cons,val_macro_f1,val_accuracy,val_total_instances,val_reversible_pairs,val_soft_consistent_pairs,val_hard_correct_pairs,val_loss
-1,0.8942162619295345,1.1176470588235295e-05,18.66,1.0,1.0,1.0,1.0,1.0,306,91,91,91,0.00411125174510518
-2,0.016173039221201682,0.0,16.92,1.0,1.0,1.0,1.0,1.0,306,91,91,91,0.0003160187623424005
