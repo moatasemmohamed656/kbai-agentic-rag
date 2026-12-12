@@ -19,10 +19,6 @@ class Settings:
     max_total_steps: int = 30
     embedding_model_name: str = "sentence-transformers/all-MiniLM-L6-v2"
     llm_model_name: str = "gemini-3.5-flash-lite"
-    nli_verifier_enabled: bool = True
-    nli_verifier_action: str = "advisory"
-    nli_model_name: str = "sayfeldinn/modernbert-base-dico-nli-optimized"
-    nli_confidence_threshold: float = 0.55
 
     def __post_init__(self) -> None:
         """Validate configuration values."""
@@ -49,16 +45,6 @@ class Settings:
             raise ValueError("context_budget_chars must be at least 1.")
         if self.retrieval_mode not in {"semantic", "keyword", "hybrid"}:
             raise ValueError("retrieval_mode must be semantic, keyword, or hybrid.")
-        if not isinstance(self.nli_verifier_enabled, bool):
-            raise ValueError("nli_verifier_enabled must be a boolean.")
-        if self.nli_verifier_action not in {"enforce", "advisory"}:
-            raise ValueError("nli_verifier_action must be enforce or advisory.")
-        if not isinstance(self.nli_model_name, str) or not self.nli_model_name.strip():
-            raise ValueError("nli_model_name must be a non-empty string.")
-        if isinstance(self.nli_confidence_threshold, bool) or not isinstance(self.nli_confidence_threshold, (int, float)):
-            raise ValueError("nli_confidence_threshold must be a number.")
-        if not 0.0 <= float(self.nli_confidence_threshold) <= 1.0:
-            raise ValueError("nli_confidence_threshold must be between 0 and 1.")
         for name in ("max_retrieval_rounds", "max_verification_revisions", "max_agent_retries", "max_total_steps"):
             if int_fields[name] < 1:
                 raise ValueError(f"{name} must be at least 1.")
